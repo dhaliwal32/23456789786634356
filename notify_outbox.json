@@ -1040,7 +1040,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-28T16:40:03Z",
+   "seen": "2026-11-28T16:46:04Z",
    "via": "morning325",
    "sent_at": "2026-11-28T14:07:29Z"
   },
@@ -1054,7 +1054,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-28T15:37:36Z",
-   "seen": "2026-11-28T16:40:03Z"
+   "seen": "2026-11-28T16:46:04Z"
   },
   {
    "k": "2026-11-28|0d8ed2d5a9ab",
@@ -1067,6 +1067,42 @@
    "via": "urgent",
    "sent_at": "2026-11-28T16:16:28Z",
    "seen": "2026-11-28T16:16:28Z"
+  },
+  {
+   "k": "2026-11-28|c512f48e2623",
+   "at": "2026-11-28T16:46:34Z",
+   "title": "Fantasy GM",
+   "text": "O'Reilly joined Kucherov's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T16:46:34Z",
+   "seen": "2026-11-28T16:46:34Z"
+  },
+  {
+   "k": "2026-11-28|391d7de0e70d",
+   "at": "2026-11-28T16:46:34Z",
+   "title": "Fantasy GM",
+   "text": "Goncalves left Guentzel's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T16:46:34Z",
+   "seen": "2026-11-28T16:46:34Z"
+  },
+  {
+   "k": "2026-11-28|1ed7a17903ef",
+   "at": "2026-11-28T16:46:34Z",
+   "title": "Fantasy GM",
+   "text": "Cirelli left Kucherov's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T16:46:34Z",
+   "seen": "2026-11-28T16:46:34Z"
   }
  ],
  "sent": {
