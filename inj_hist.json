@@ -46,6 +46,7 @@
 "2976850": {
 "d": "2026-11-28",
 "k": "later",
+"nd": "2026-11-28",
 "now": "2026-11-29",
 "was": "2026-11-25"
 },
@@ -103,6 +104,7 @@
 "3042056": {
 "d": "2026-11-28",
 "k": "dtd",
+"nd": "2026-11-28",
 "now": "2026-11-29",
 "was": "Out"
 },
@@ -221,7 +223,7 @@
 "3904098": {
 "d": "2026-11-28",
 "k": "dtd",
-"nd": "2026-11-26",
+"nd": "2026-11-28",
 "now": "2026-11-28",
 "was": "Out"
 },
@@ -774,7 +776,7 @@
 },
 "2976850": {
 "back": "2026-11-29",
-"note": "ir",
+"note": "Maatta(upper body) is expected to travel with Minnesota during the team's upcoming three-game road trip, per Michael Russo of The Athletic.",
 "status": "Injured Reserve"
 },
 "2976851": {
@@ -809,7 +811,7 @@
 },
 "3042056": {
 "back": "2026-11-29",
-"note": "day-to-day",
+"note": "Bertuzzi (illness) will be a game-time call against Minnesota on Sunday, per Ben Pope of the Chicago Sun-Times.",
 "status": "Day-To-Day"
 },
 "3042085": {
@@ -909,7 +911,7 @@
 },
 "3904098": {
 "back": "2026-11-28",
-"note": "day-to-day",
+"note": "Roslovic (upper body) will be a game-time decision against Pittsburgh on Saturday, per Mark Masters of TSN.",
 "status": "Day-To-Day"
 },
 "3904175": {
