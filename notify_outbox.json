@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-21|2087abb56d94",
-   "at": "2026-11-21T22:43:06Z",
-   "title": "Fantasy GM",
-   "text": "Lundell joined Tkachuk's line (FLA)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-21T22:43:06Z",
-   "seen": "2026-11-21T22:43:06Z"
-  },
-  {
-   "k": "2026-11-21|1a38997a9ebd",
-   "at": "2026-11-21T22:43:07Z",
-   "title": "Fantasy GM",
-   "text": "Eller joined Reinhart's line (FLA)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-21T22:43:07Z",
-   "seen": "2026-11-21T22:43:07Z"
-  },
-  {
-   "k": "2026-11-21|7b21f11a0a09",
-   "at": "2026-11-21T22:43:08Z",
-   "title": "Fantasy GM",
-   "text": "Luostarinen left Reinhart's line (FLA)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-21T22:43:08Z",
-   "seen": "2026-11-21T22:43:08Z"
-  },
-  {
    "k": "2026-11-21|63f437451d93",
    "at": "2026-11-21T22:48:47Z",
    "title": "Fantasy GM",
@@ -956,7 +920,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-28T22:40:16Z",
+   "seen": "2026-11-28T22:46:14Z",
    "via": "morning325",
    "sent_at": "2026-11-28T14:07:29Z"
   },
@@ -970,7 +934,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-28T15:37:36Z",
-   "seen": "2026-11-28T22:40:16Z"
+   "seen": "2026-11-28T22:46:14Z"
   },
   {
    "k": "2026-11-28|0d8ed2d5a9ab",
