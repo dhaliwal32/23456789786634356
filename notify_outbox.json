@@ -956,7 +956,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-28T20:59:00Z",
+   "seen": "2026-11-28T21:05:02Z",
    "via": "morning325",
    "sent_at": "2026-11-28T14:07:29Z"
   },
@@ -970,7 +970,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-28T15:37:36Z",
-   "seen": "2026-11-28T20:59:00Z"
+   "seen": "2026-11-28T21:05:02Z"
   },
   {
    "k": "2026-11-28|0d8ed2d5a9ab",
@@ -1019,6 +1019,54 @@
    "via": "urgent",
    "sent_at": "2026-11-28T16:46:34Z",
    "seen": "2026-11-28T16:46:34Z"
+  },
+  {
+   "k": "2026-11-28|5b1a77c1edbb",
+   "at": "2026-11-28T21:05:24Z",
+   "title": "Fantasy GM",
+   "text": "Evans joined Suzuki's line (MTL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T21:05:24Z",
+   "seen": "2026-11-28T21:05:24Z"
+  },
+  {
+   "k": "2026-11-28|7406bf4c0780",
+   "at": "2026-11-28T21:05:25Z",
+   "title": "Fantasy GM",
+   "text": "Texier left Suzuki's line (MTL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T21:05:25Z",
+   "seen": "2026-11-28T21:05:25Z"
+  },
+  {
+   "k": "2026-11-28|56917a03dba0",
+   "at": "2026-11-28T21:05:25Z",
+   "title": "Fantasy GM",
+   "text": "Bowman joined Eichel's line (VGK)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T21:05:25Z",
+   "seen": "2026-11-28T21:05:25Z"
+  },
+  {
+   "k": "2026-11-28|8a73909770a0",
+   "at": "2026-11-28T21:05:25Z",
+   "title": "Fantasy GM",
+   "text": "Howden left Eichel's line (VGK)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T21:05:25Z",
+   "seen": "2026-11-28T21:05:25Z"
   }
  ],
  "sent": {
