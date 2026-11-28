@@ -243,7 +243,7 @@
 "3904178": {
 "d": "2026-11-28",
 "k": "later",
-"nd": "2026-11-27",
+"nd": "2026-11-28",
 "now": "2026-12-02",
 "was": "2026-11-28"
 },
@@ -305,6 +305,11 @@
 "d": "2026-11-26",
 "k": "back",
 "was": "2026-12-03"
+},
+"4065019": {
+"d": "2026-11-28",
+"k": "news",
+"nd": "2026-11-28"
 },
 "4233563": {
 "d": "2026-11-25",
@@ -639,6 +644,13 @@
 "nd": "2026-11-26",
 "now": "2026-12-31"
 },
+"5157": {
+"d": "2026-11-28",
+"k": "later",
+"nd": "2026-11-28",
+"now": "2026-12-02",
+"was": "2026-11-28"
+},
 "5216858": {
 "d": "2026-11-26",
 "k": "back",
@@ -909,8 +921,8 @@
 },
 "3904178": {
 "back": "2026-12-02",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "Cernak (illness) won't play against Florida on Saturday, Gabby Shirley of the Lightning's official site reports.",
+"status": "Out"
 },
 "3939716": {
 "back": "2026-12-01",
@@ -949,7 +961,7 @@
 },
 "4065019": {
 "back": "2026-12-02",
-"note": "out",
+"note": "Hagel (undisclosed) won't play Saturday versus Florida, per Gabby Shirley of the Lightning's official site.",
 "status": "Out"
 },
 "4233566": {
@@ -1183,9 +1195,9 @@
 "status": "Injured Reserve"
 },
 "5157": {
-"back": "2026-11-28",
-"note": "Hedman (undisclosed) didn't finish Friday's game versus the Senators, Benjamin Pierce of the Lightning's official site reports.",
-"status": "Day-To-Day"
+"back": "2026-12-02",
+"note": "Hedman (undisclosed) will miss Saturday's game against Florida, per Gabby Shirley of the Lightning's official site.",
+"status": "Out"
 },
 "5161": {
 "back": "2027-01-12",
