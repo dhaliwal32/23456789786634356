@@ -1100,7 +1100,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-28T16:10:03Z",
+   "seen": "2026-11-28T16:16:02Z",
    "via": "morning325",
    "sent_at": "2026-11-28T14:07:29Z"
   },
@@ -1114,7 +1114,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-28T15:37:36Z",
-   "seen": "2026-11-28T16:10:03Z"
+   "seen": "2026-11-28T16:16:02Z"
+  },
+  {
+   "k": "2026-11-28|0d8ed2d5a9ab",
+   "at": "2026-11-28T16:16:28Z",
+   "title": "Fantasy GM",
+   "text": "Hagens back in the BOS lineup",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T16:16:28Z",
+   "seen": "2026-11-28T16:16:28Z"
   }
  ],
  "sent": {
