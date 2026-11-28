@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-21|rw258|news|3041970|69fe692d8f",
-   "at": "2026-11-21T16:17:01Z",
-   "title": "Fantasy GM",
-   "text": "Barkov injury news",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-21T16:17:01Z",
-   "seen": "2026-11-21T16:17:01Z"
-  },
-  {
-   "k": "2026-11-21|rw258|news|3852|8034b9a837",
-   "at": "2026-11-21T16:17:02Z",
-   "title": "Fantasy GM",
-   "text": "Marchand injury news",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-21T16:17:02Z",
-   "seen": "2026-11-21T16:17:02Z"
-  },
-  {
    "k": "2026-11-21|b0c4028f48df",
    "at": "2026-11-21T16:29:33Z",
    "title": "Fantasy GM",
@@ -1100,7 +1076,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-28T16:16:02Z",
+   "seen": "2026-11-28T16:22:03Z",
    "via": "morning325",
    "sent_at": "2026-11-28T14:07:29Z"
   },
@@ -1114,7 +1090,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-28T15:37:36Z",
-   "seen": "2026-11-28T16:16:02Z"
+   "seen": "2026-11-28T16:22:03Z"
   },
   {
    "k": "2026-11-28|0d8ed2d5a9ab",
