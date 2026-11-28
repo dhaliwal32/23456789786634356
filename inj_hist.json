@@ -427,10 +427,8 @@
 },
 "4587929": {
 "d": "2026-11-28",
-"k": "dtd",
-"nd": "2026-11-27",
-"now": "2026-11-28",
-"was": "Out"
+"k": "back",
+"was": "2026-11-28"
 },
 "4587996": {
 "d": "2026-11-27",
@@ -1043,11 +1041,6 @@
 "back": "2026-12-12",
 "note": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday.",
 "status": "Injured Reserve"
-},
-"4587929": {
-"back": "2026-11-28",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4587933": {
 "back": "2026-12-12",
