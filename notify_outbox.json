@@ -1112,9 +1112,21 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-28T15:31:34Z",
+   "seen": "2026-11-28T15:37:36Z",
    "via": "morning325",
    "sent_at": "2026-11-28T14:07:29Z"
+  },
+  {
+   "k": "2026-11-28|7122c8e5ec8e",
+   "at": "2026-11-28T15:37:36Z",
+   "title": "Fantasy GM",
+   "text": "Skinner not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-28T15:37:36Z",
+   "seen": "2026-11-28T15:37:36Z"
   }
  ],
  "sent": {
