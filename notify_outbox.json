@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-22|rw258|date|3041970|2026-11-27|2026-11-25",
-   "at": "2026-11-22T18:25:55Z",
-   "title": "Fantasy GM",
-   "text": "Barkov return moved to Nov 25 (was Nov 27)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-22T18:25:55Z",
-   "seen": "2026-11-22T18:25:55Z"
-  },
-  {
    "k": "2026-11-22|7634e8f4ba6d",
    "at": "2026-11-22T18:44:23Z",
    "title": "Fantasy GM",
@@ -1052,7 +1040,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-29T18:20:57Z",
+   "seen": "2026-11-29T18:26:58Z",
    "via": "morning325",
    "sent_at": "2026-11-29T14:07:10Z"
   },
