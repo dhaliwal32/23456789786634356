@@ -246,5 +246,13 @@
 "goal": null,
 "period": 4,
 "clock": "00:07"
+},
+{
+"sent": "2026-11-29T22:13:00Z",
+"msg": "Goal by Pavel Zacha (7)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "02:47"
 }
 ]
