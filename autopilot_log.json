@@ -1,39 +1,6 @@
 {
  "entries": [
   {
-   "at": "2026-11-20T23:23:33-07:00",
-   "day": "2026-11-21",
-   "mode": "on",
-   "text": "Start Arvidsson; bench Michkov.",
-   "gain": 1.4,
-   "before": 123.7,
-   "after": 125.1,
-   "moves": [
-    {
-     "id": 3120307,
-     "n": "Viktor Arvidsson",
-     "from": 7,
-     "to": 3,
-     "why": ""
-    },
-    {
-     "id": 3942905,
-     "n": "Troy Terry",
-     "from": 3,
-     "to": 6,
-     "why": ""
-    },
-    {
-     "id": 5149170,
-     "n": "Matvei Michkov",
-     "from": 6,
-     "to": 7,
-     "why": ""
-    }
-   ],
-   "result": "failed: Transaction type can only be executed in the current scoring period"
-  },
-  {
    "at": "2026-11-20T23:29:33-07:00",
    "day": "2026-11-21",
    "mode": "on",
@@ -3519,10 +3486,36 @@
     }
    ],
    "result": "done"
+  },
+  {
+   "at": "2026-11-28T22:03:19-07:00",
+   "day": "2026-11-29",
+   "mode": "on",
+   "text": "Start Shabanov; bench Farabee (no game).",
+   "gain": 5.0,
+   "before": 0.0,
+   "after": 5.0,
+   "moves": [
+    {
+     "id": 4352750,
+     "n": "Joel Farabee",
+     "from": 3,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 5302535,
+     "n": "Maxim Shabanov",
+     "from": 7,
+     "to": 3,
+     "why": ""
+    }
+   ],
+   "result": "done"
   }
  ],
  "state": {
-  "day": "2026-11-28",
+  "day": "2026-11-29",
   "notes": 0,
   "sent": [],
   "planned": {}

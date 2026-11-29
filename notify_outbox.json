@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-21|b8f403fd934e",
-   "at": "2026-11-22T00:47:07Z",
-   "title": "Fantasy GM",
-   "text": "Copp joined DeBrincat's line (DET)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-22T00:47:07Z",
-   "seen": "2026-11-22T00:47:07Z"
-  },
-  {
-   "k": "2026-11-21|4e6df0af5b6b",
-   "at": "2026-11-22T00:47:08Z",
-   "title": "Fantasy GM",
-   "text": "Bolduc joined MTL PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-22T00:47:08Z",
-   "seen": "2026-11-22T00:47:08Z"
-  },
-  {
-   "k": "2026-11-21|b9b5d8681dd5",
-   "at": "2026-11-22T01:49:26Z",
-   "title": "Fantasy GM",
-   "text": "Hayton joined UTA PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-22T01:49:26Z",
-   "seen": "2026-11-22T01:49:26Z"
-  },
-  {
    "k": "2026-11-22|rw258|date|3041970|2026-11-27|2026-11-25",
    "at": "2026-11-22T18:25:55Z",
    "title": "Fantasy GM",
@@ -2492,6 +2456,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (10:04 PM):\ntomorrow: Start Gostisbehere; bench Sanheim. +2.5"
+  },
+  {
+   "at": "2026-11-29T05:03:19Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (10:03 PM):\ntomorrow: Start Shabanov; bench Farabee (no game). +5.0"
   }
  ]
 }
