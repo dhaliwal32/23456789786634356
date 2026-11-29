@@ -73,6 +73,11 @@
 "k": "back",
 "was": "2026-11-25"
 },
+"3041994": {
+"d": "2026-11-29",
+"k": "new",
+"now": "2026-12-01"
+},
 "3041996": {
 "d": "2026-11-25",
 "k": "back",
@@ -801,6 +806,11 @@
 "back": "2027-02-13",
 "note": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
 "status": "Injured Reserve"
+},
+"3041994": {
+"back": "2026-12-01",
+"note": "out",
+"status": "Out"
 },
 "3042014": {
 "back": "2027-04-10",
