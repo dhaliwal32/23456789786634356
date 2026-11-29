@@ -1031,6 +1031,18 @@
    "via": "urgent",
    "sent_at": "2026-11-28T23:49:25Z",
    "seen": "2026-11-28T23:49:25Z"
+  },
+  {
+   "k": "2026-11-28|c09a7bc2ecfa",
+   "at": "2026-11-29T05:14:03Z",
+   "title": "Fantasy GM",
+   "text": "DiPietro confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-29T05:14:03Z",
+   "seen": "2026-11-29T05:14:03Z"
   }
  ],
  "sent": {
