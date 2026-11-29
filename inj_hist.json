@@ -104,11 +104,11 @@
 "was": "2026-11-30"
 },
 "3042056": {
-"d": "2026-11-28",
-"k": "dtd",
+"d": "2026-11-29",
+"k": "later",
 "nd": "2026-11-28",
-"now": "2026-11-29",
-"was": "Out"
+"now": "2026-11-30",
+"was": "2026-11-29"
 },
 "3042081": {
 "d": "2026-11-27",
@@ -214,10 +214,11 @@
 "was": ""
 },
 "3900260": {
-"d": "2026-11-27",
-"k": "new",
+"d": "2026-11-29",
+"k": "later",
 "nd": "2026-11-28",
-"now": "2026-11-29"
+"now": "2026-11-30",
+"was": "2026-11-29"
 },
 "3904098": {
 "d": "2026-11-28",
@@ -812,9 +813,9 @@
 "status": "Injured Reserve"
 },
 "3042056": {
-"back": "2026-11-29",
-"note": "Bertuzzi (illness) will be a game-time call against Minnesota on Sunday, per Ben Pope of the Chicago Sun-Times.",
-"status": "Day-To-Day"
+"back": "2026-11-30",
+"note": "out",
+"status": "Out"
 },
 "3042085": {
 "back": "2026-12-27",
@@ -912,9 +913,9 @@
 "status": "Injured Reserve"
 },
 "3900260": {
-"back": "2026-11-29",
-"note": "Greenway (upper body) is considered a game-time decision for Sunday's home clash against the Wild, per Ben Pope of the Chicago Sun-Times.",
-"status": "Day-To-Day"
+"back": "2026-11-30",
+"note": "out",
+"status": "Out"
 },
 "3904175": {
 "back": "2026-12-02",
