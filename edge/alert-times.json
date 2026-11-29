@@ -254,5 +254,21 @@
 "goal": null,
 "period": 1,
 "clock": "02:47"
+},
+{
+"sent": "2026-11-29T22:25:02Z",
+"msg": "Goal by JJ Peterka (7)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "08:10"
+},
+{
+"sent": "2026-11-29T22:25:02Z",
+"msg": "Assist by Pavel Zacha (13)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "08:10"
 }
 ]
