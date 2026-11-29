@@ -6,6 +6,13 @@
    "auth": "OkW9wQgbwig7-Wce_doNIw",
    "name": "iPhone",
    "at": "2026-11-20T22:32:07.044Z"
+  },
+  {
+   "endpoint": "https://web.push.apple.com/QDqEhfGSWu5osBMH7_kxldRRr6fjHBMOBDtPpr4SkZaVBzM0VzeYnrLrsGtl-ySWCAPDUMvDL0ldXu3731FubGjTSObrWaaZH18dZp-vP_8Gqn50ZVrB1A3NOp8b4vRT2_MLUBtzX-UaSpPIylG2pJkaLCBl193-cLDtyfyt4mk",
+   "p256dh": "BGM93n3guqTJ-wyC9RpTVdAzJsx6ow4ismSHcFZTPc5MbB3EjZwBXujo5IgQW78_x8DAqxVPkW2m_1LBJ0LEvVo",
+   "auth": "fkKrE0ZcCjaJkmIjq9-KsQ",
+   "name": "iPhone",
+   "at": "2026-11-29T01:03:42.580Z"
   }
  ]
 }
