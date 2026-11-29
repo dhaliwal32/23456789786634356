@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-22|d1733c3717ff",
-   "at": "2026-11-22T20:46:27Z",
-   "title": "Fantasy GM",
-   "text": "Dach joined McDavid's line (EDM)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-22T20:46:27Z",
-   "seen": "2026-11-22T20:46:27Z"
-  },
-  {
    "k": "2026-11-22|3e167d88b835",
    "at": "2026-11-22T22:54:43Z",
    "title": "Fantasy GM",
@@ -992,7 +980,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-11-29T20:42:59Z",
+   "seen": "2026-11-29T20:47:21Z",
    "via": "morning325",
    "sent_at": "2026-11-29T14:07:10Z"
   },
