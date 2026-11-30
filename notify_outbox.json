@@ -910,7 +910,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-30T15:03:50Z",
-   "seen": "2026-11-30T18:23:35Z"
+   "seen": "2026-11-30T18:29:54Z"
   },
   {
    "k": "2026-11-30|ec233d1d054e",
@@ -946,7 +946,55 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-30T17:59:23Z",
-   "seen": "2026-11-30T18:23:25Z"
+   "seen": "2026-11-30T18:29:26Z"
+  },
+  {
+   "k": "2026-11-30|55494103644c",
+   "at": "2026-11-30T18:29:53Z",
+   "title": "Fantasy GM",
+   "text": "Krebs joined Thompson's line (BUF)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T18:29:53Z",
+   "seen": "2026-11-30T18:29:53Z"
+  },
+  {
+   "k": "2026-11-30|6da553cb52cf",
+   "at": "2026-11-30T18:29:53Z",
+   "title": "Fantasy GM",
+   "text": "Doan left Thompson's line (BUF)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T18:29:53Z",
+   "seen": "2026-11-30T18:29:53Z"
+  },
+  {
+   "k": "2026-11-30|a53c8b35dae1",
+   "at": "2026-11-30T18:29:53Z",
+   "title": "Fantasy GM",
+   "text": "Graf joined Celebrini's line (SJ)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T18:29:53Z",
+   "seen": "2026-11-30T18:29:53Z"
+  },
+  {
+   "k": "2026-11-30|bd881ad52572",
+   "at": "2026-11-30T18:29:54Z",
+   "title": "Fantasy GM",
+   "text": "Gaudette left Celebrini's line (SJ)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T18:29:54Z",
+   "seen": "2026-11-30T18:29:54Z"
   }
  ],
  "sent": {
