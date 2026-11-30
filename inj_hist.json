@@ -6,9 +6,9 @@
 "was": "2027-01-09"
 },
 "2554903": {
-"d": "2026-11-26",
-"k": "new",
-"now": "2026-12-05"
+"d": "2026-11-30",
+"k": "back",
+"was": "2026-12-05"
 },
 "2562622": {
 "d": "2026-11-28",
@@ -733,11 +733,9 @@
 "was": ""
 },
 "5238086": {
-"d": "2026-11-29",
-"k": "dtd",
-"nd": "2026-11-29",
-"now": "2026-12-01",
-"was": "Out"
+"d": "2026-11-30",
+"k": "back",
+"was": "2026-12-01"
 },
 "5275337": {
 "d": "2026-11-29",
@@ -787,11 +785,6 @@
 }
 },
 "last": {
-"2554903": {
-"back": "2026-12-05",
-"note": "suspension",
-"status": "Suspension"
-},
 "2562606": {
 "back": "2026-12-03",
 "note": "Huberdeau (hip) was recalled from his conditioning stint with AHL Calgary on Monday.",
@@ -1211,11 +1204,6 @@
 "back": "2026-12-08",
 "note": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
 "status": "Injured Reserve"
-},
-"5238086": {
-"back": "2026-12-01",
-"note": "Head coach Manny Malhotra said after Sunday's 4-3 overtime loss to the Bruins that Pettersson is dealing with an upper-body injury, and the defenseman will need",
-"status": "Day-To-Day"
 },
 "5291944": {
 "back": "2026-12-10",
