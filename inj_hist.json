@@ -313,11 +313,6 @@
 "k": "back",
 "was": "2026-11-23"
 },
-"4024868": {
-"d": "2026-11-30",
-"k": "back",
-"was": "2026-11-30"
-},
 "4031645": {
 "d": "2026-11-23",
 "k": "sooner",
@@ -519,10 +514,10 @@
 "was": ""
 },
 "4874731": {
-"d": "2026-11-27",
+"d": "2026-11-30",
 "k": "later",
 "nd": "2026-11-13",
-"now": "2026-11-30",
+"now": "2026-12-06",
 "was": "2026-11-17"
 },
 "4874733": {
@@ -579,11 +574,6 @@
 "d": "2026-11-28",
 "k": "back",
 "was": "2026-12-01"
-},
-"5080155": {
-"d": "2026-11-30",
-"k": "back",
-"was": "2027-03-30"
 },
 "5080156": {
 "d": "2026-11-30",
@@ -934,6 +924,11 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
+"4024868": {
+"back": "2026-11-30",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "4024950": {
 "back": "2026-12-01",
 "note": "day-to-day",
@@ -1065,7 +1060,7 @@
 "status": "Injured Reserve"
 },
 "4874731": {
-"back": "2026-11-30",
+"back": "2026-12-06",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -1097,6 +1092,11 @@
 "5075840": {
 "back": "2026-12-15",
 "note": "Soderblom (upper body) is week-to-week, per Penguins PR on Monday.",
+"status": "Injured Reserve"
+},
+"5080155": {
+"back": "2027-03-30",
+"note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
 "status": "Injured Reserve"
 },
 "5080156": {
