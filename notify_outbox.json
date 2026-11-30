@@ -910,7 +910,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-30T15:03:50Z",
-   "seen": "2026-11-30T17:54:47Z"
+   "seen": "2026-11-30T17:59:52Z"
   },
   {
    "k": "2026-11-30|ec233d1d054e",
@@ -935,6 +935,18 @@
    "via": "urgent",
    "sent_at": "2026-11-30T17:26:58Z",
    "seen": "2026-11-30T17:26:58Z"
+  },
+  {
+   "k": "2026-11-30|d9411d55766d",
+   "at": "2026-11-30T17:59:23Z",
+   "title": "Fantasy GM",
+   "text": "Murashov confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T17:59:23Z",
+   "seen": "2026-11-30T17:59:23Z"
   }
  ],
  "sent": {
@@ -2378,6 +2390,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (10:02 PM):\ntomorrow: Start Zegras, Skinner (50% to start), Michkov; bench Sorokin, Farabee, Shabanov (no game). +14.1"
+  },
+  {
+   "at": "2026-11-30T17:59:24Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (10:59 AM):\ntoday: Start Murashov (100% to start); bench Sorokin (no game). +8.6"
   }
  ]
 }
