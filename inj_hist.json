@@ -82,6 +82,7 @@
 "3041994": {
 "d": "2026-11-30",
 "k": "later",
+"nd": "2026-11-30",
 "now": "2026-12-08",
 "was": "2026-12-01"
 },
@@ -165,6 +166,7 @@
 "3114778": {
 "d": "2026-11-30",
 "k": "later",
+"nd": "2026-11-30",
 "now": "2026-12-05",
 "was": "2026-12-01"
 },
@@ -296,9 +298,9 @@
 "was": "Out"
 },
 "4233643": {
-"d": "2026-11-29",
+"d": "2026-11-30",
 "k": "later",
-"now": "2026-12-04",
+"now": "2026-12-05",
 "was": "2026-11-29"
 },
 "4233668": {
@@ -322,10 +324,10 @@
 "was": "2026-11-28"
 },
 "4352803": {
-"d": "2026-11-25",
+"d": "2026-11-30",
 "k": "later",
 "nd": "2026-11-24",
-"now": "2026-12-15",
+"now": "2026-12-01",
 "was": "2026-11-25"
 },
 "4378656": {
@@ -742,7 +744,7 @@
 },
 "3041994": {
 "back": "2026-12-08",
-"note": "ir",
+"note": "Lindholm (upper body) was placed on injured reserve Monday, per Belle Fraser of the Bruins' official site.",
 "status": "Injured Reserve"
 },
 "3042014": {
@@ -827,7 +829,7 @@
 },
 "3114778": {
 "back": "2026-12-05",
-"note": "ir",
+"note": "Pastrnak (lower body) was placed on injured reserve Monday, Belle Fraser of the Bruins' official site reports.",
 "status": "Injured Reserve"
 },
 "3149633": {
@@ -946,9 +948,9 @@
 "status": "Day-To-Day"
 },
 "4233643": {
-"back": "2026-12-04",
-"note": "out",
-"status": "Out"
+"back": "2026-12-05",
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4233890": {
 "back": "2026-12-12",
@@ -961,7 +963,7 @@
 "status": "Injured Reserve"
 },
 "4352803": {
-"back": "2026-12-15",
+"back": "2026-12-01",
 "note": "Sandin (knee) has been cleared to start taking contact, Sammi Silber of The District Standard reports Tuesday.",
 "status": "Injured Reserve"
 },
