@@ -556,6 +556,11 @@
 "k": "new",
 "now": "2026-12-03"
 },
+"4874734": {
+"d": "2026-11-30",
+"k": "new",
+"now": "2026-12-02"
+},
 "4874744": {
 "d": "2026-11-27",
 "k": "later",
@@ -1084,6 +1089,11 @@
 "4874733": {
 "back": "2026-12-03",
 "note": "Othmann (upper body) will miss the remainder of Calgary's road trip, according to Eric Francis of Sportsnet on Saturday.",
+"status": "Out"
+},
+"4874734": {
+"back": "2026-12-02",
+"note": "out",
 "status": "Out"
 },
 "4874744": {
