@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-23|7ca1a114babb",
-   "at": "2026-11-23T22:04:24Z",
-   "title": "Fantasy GM",
-   "text": "Terry joined ANA PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-23T22:04:24Z",
-   "seen": "2026-11-23T22:04:24Z"
-  },
-  {
    "k": "2026-11-23|63f437451d93",
    "at": "2026-11-23T23:18:05Z",
    "title": "Fantasy GM",
@@ -946,7 +934,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-30T17:59:23Z",
-   "seen": "2026-11-30T21:40:05Z"
+   "seen": "2026-11-30T22:41:15Z"
   },
   {
    "k": "2026-11-30|55494103644c",
