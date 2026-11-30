@@ -946,7 +946,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-30T17:59:23Z",
-   "seen": "2026-11-30T19:27:31Z"
+   "seen": "2026-11-30T19:33:30Z"
   },
   {
    "k": "2026-11-30|55494103644c",
@@ -995,6 +995,30 @@
    "via": "urgent",
    "sent_at": "2026-11-30T18:29:54Z",
    "seen": "2026-11-30T18:29:54Z"
+  },
+  {
+   "k": "2026-11-30|2aee5058b03f",
+   "at": "2026-11-30T19:33:56Z",
+   "title": "Fantasy GM",
+   "text": "Evans left Suzuki's line (MTL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T19:33:56Z",
+   "seen": "2026-11-30T19:33:56Z"
+  },
+  {
+   "k": "2026-11-30|9bfb2ff74209",
+   "at": "2026-11-30T19:33:57Z",
+   "title": "Fantasy GM",
+   "text": "Lee joined UTA PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T19:33:57Z",
+   "seen": "2026-11-30T19:33:57Z"
   }
  ],
  "sent": {
