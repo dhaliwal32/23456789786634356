@@ -442,10 +442,9 @@
 "was": "2027-04-08"
 },
 "4587904": {
-"d": "2026-11-28",
-"k": "later",
-"now": "2026-12-12",
-"was": "2026-11-28"
+"d": "2026-11-30",
+"k": "back",
+"was": "2026-12-12"
 },
 "4587929": {
 "d": "2026-11-28",
@@ -547,6 +546,7 @@
 "4874940": {
 "d": "2026-11-29",
 "k": "dtd",
+"nd": "2026-11-30",
 "now": "2026-12-01",
 "was": "Out"
 },
@@ -1027,11 +1027,6 @@
 "note": "Dorofeyev (lower body) was labeled a game-time decision versus the Hurricanes on Monday, Vince Z. Mercogliano of The Athletic reports.",
 "status": "Injured Reserve"
 },
-"4587904": {
-"back": "2026-12-12",
-"note": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday.",
-"status": "Injured Reserve"
-},
 "4588205": {
 "back": "2026-12-26",
 "note": "ir",
@@ -1079,7 +1074,7 @@
 },
 "4874940": {
 "back": "2026-12-01",
-"note": "day-to-day",
+"note": "Dach (undisclosed) practiced Monday wearing a non-contact sweater, Bob Stauffer of the Oilers Radio Network reports.",
 "status": "Day-To-Day"
 },
 "4895527": {
@@ -1153,7 +1148,7 @@
 "status": "Injured Reserve"
 },
 "5149170": {
-"back": "2026-11-30",
+"back": "",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
