@@ -946,7 +946,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-11-30T15:03:50Z",
-   "seen": "2026-11-30T17:20:42Z"
+   "seen": "2026-11-30T17:26:59Z"
   },
   {
    "k": "2026-11-30|ec233d1d054e",
@@ -959,6 +959,18 @@
    "via": "urgent",
    "sent_at": "2026-11-30T15:50:30Z",
    "seen": "2026-11-30T15:50:30Z"
+  },
+  {
+   "k": "2026-11-30|66c93f54b2e6",
+   "at": "2026-11-30T17:26:58Z",
+   "title": "Fantasy GM",
+   "text": "Martone joined PHI PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-11-30T17:26:58Z",
+   "seen": "2026-11-30T17:26:58Z"
   }
  ],
  "sent": {
