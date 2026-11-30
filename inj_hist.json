@@ -139,11 +139,6 @@
 "k": "back",
 "was": "2026-11-30"
 },
-"3042056": {
-"d": "2026-11-30",
-"k": "back",
-"was": "2026-11-30"
-},
 "3042081": {
 "d": "2026-11-27",
 "k": "back",
@@ -166,6 +161,12 @@
 "d": "2026-11-30",
 "k": "back",
 "was": "2027-01-30"
+},
+"3042110": {
+"d": "2026-11-30",
+"k": "later",
+"now": "2026-12-30",
+"was": "2026-11-30"
 },
 "3042122": {
 "d": "2026-11-28",
@@ -268,11 +269,11 @@
 "was": ""
 },
 "3900260": {
-"d": "2026-11-29",
-"k": "later",
+"d": "2026-11-30",
+"k": "dtd",
 "nd": "2026-11-28",
 "now": "2026-11-30",
-"was": "2026-11-29"
+"was": "Out"
 },
 "3904098": {
 "d": "2026-11-28",
@@ -290,11 +291,6 @@
 "now": "2026-12-02",
 "was": "2026-11-25"
 },
-"3904178": {
-"d": "2026-11-30",
-"k": "back",
-"was": "2026-12-02"
-},
 "3904183": {
 "d": "2026-11-28",
 "k": "new",
@@ -305,11 +301,6 @@
 "k": "later",
 "now": "2026-12-01",
 "was": "2026-11-27"
-},
-"3941974": {
-"d": "2026-11-30",
-"k": "back",
-"was": "2026-11-30"
 },
 "3942866": {
 "d": "2026-11-29",
@@ -344,11 +335,6 @@
 "d": "2026-11-26",
 "k": "back",
 "was": "2026-12-03"
-},
-"4065019": {
-"d": "2026-11-30",
-"k": "back",
-"was": "2026-12-02"
 },
 "4233563": {
 "d": "2026-11-25",
@@ -600,10 +586,10 @@
 "was": "2027-03-30"
 },
 "5080156": {
-"d": "2026-11-28",
-"k": "dtd",
-"now": "2026-11-30",
-"was": "Out"
+"d": "2026-11-30",
+"k": "later",
+"now": "2026-12-03",
+"was": "2026-11-30"
 },
 "5080162": {
 "d": "2026-11-24",
@@ -619,9 +605,10 @@
 "was": "2026-11-27"
 },
 "5080172": {
-"d": "2026-11-29",
-"k": "new",
-"now": "2026-12-01"
+"d": "2026-11-30",
+"k": "dtd",
+"now": "2026-12-01",
+"was": "Out"
 },
 "5080212": {
 "d": "2026-11-29",
@@ -644,10 +631,10 @@
 "was": "2026-12-08"
 },
 "5136696": {
-"d": "2026-11-28",
+"d": "2026-11-30",
 "k": "later",
 "nd": "2026-11-21",
-"now": "2026-11-30",
+"now": "2026-12-03",
 "was": "2026-11-27"
 },
 "5149125": {
@@ -837,6 +824,11 @@
 "note": "Pulock (shoulder) is expected to miss 1-2 weeks, Andrew Gross of Newsday reports Tuesday.",
 "status": "Out"
 },
+"3042056": {
+"back": "2026-11-30",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3042085": {
 "back": "2026-12-27",
 "note": "Janmark (undisclosed) does not have a timetable for his return from injury.",
@@ -848,7 +840,7 @@
 "status": "Injured Reserve"
 },
 "3042110": {
-"back": "2026-11-30",
+"back": "2026-12-30",
 "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
 "status": "Injured Reserve"
 },
@@ -904,13 +896,18 @@
 },
 "3900260": {
 "back": "2026-11-30",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3904175": {
 "back": "2026-12-02",
 "note": "ir",
 "status": "Injured Reserve"
+},
+"3904178": {
+"back": "2026-12-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3904183": {
 "back": "2026-12-01",
@@ -920,6 +917,11 @@
 "3939716": {
 "back": "2026-12-01",
 "note": "Capobianco (leg) was moved to long-term injured reserve Saturday.",
+"status": "Injured Reserve"
+},
+"3941974": {
+"back": "2026-11-30",
+"note": "Marino (upper body) likely won't return during Utah's four-game road trip, per Brogan Houston of the Deseret News on Monday.",
 "status": "Injured Reserve"
 },
 "3942714": {
@@ -951,6 +953,11 @@
 "back": "2026-12-04",
 "note": "ir",
 "status": "Injured Reserve"
+},
+"4065019": {
+"back": "2026-12-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233566": {
 "back": "2026-12-04",
@@ -1093,9 +1100,9 @@
 "status": "Injured Reserve"
 },
 "5080156": {
-"back": "2026-11-30",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-03",
+"note": "out",
+"status": "Out"
 },
 "5080160": {
 "back": "2027-01-02",
@@ -1114,8 +1121,8 @@
 },
 "5080172": {
 "back": "2026-12-01",
-"note": "Yurov (upper body) won't play against Chicago on Sunday, according to Joe Smith of The Athletic.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5080177": {
 "back": "2027-02-12",
@@ -1128,7 +1135,7 @@
 "status": "Injured Reserve"
 },
 "5136696": {
-"back": "2026-11-30",
+"back": "2026-12-03",
 "note": "McWard (lower body) is considered day-to-day, per David Alter of The Hockey News on Saturday.",
 "status": "Injured Reserve"
 },
