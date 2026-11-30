@@ -98,11 +98,9 @@
 "was": "2027-01-30"
 },
 "3042016": {
-"d": "2026-11-29",
-"k": "dtd",
-"nd": "2026-11-28",
-"now": "2026-11-30",
-"was": "Out"
+"d": "2026-11-30",
+"k": "back",
+"was": "2026-11-30"
 },
 "3042019": {
 "d": "2026-11-24",
@@ -659,10 +657,10 @@
 "was": "Out"
 },
 "5592": {
-"d": "2026-11-28",
+"d": "2026-11-30",
 "k": "later",
-"nd": "2026-11-28",
-"now": "2026-12-05",
+"nd": "2026-11-30",
+"now": "2027-01-09",
 "was": "2026-11-28"
 }
 },
@@ -751,11 +749,6 @@
 "back": "2027-04-10",
 "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
 "status": "Injured Reserve"
-},
-"3042016": {
-"back": "2026-11-30",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "3042019": {
 "back": "2026-12-04",
@@ -1233,8 +1226,8 @@
 "status": "Day-To-Day"
 },
 "5592": {
-"back": "2026-12-05",
-"note": "Tanev (lower body) was placed on injured reserve Saturday, David Alter of The Hockey News reports.",
+"back": "2027-01-09",
+"note": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
 "status": "Injured Reserve"
 },
 "5614": {
