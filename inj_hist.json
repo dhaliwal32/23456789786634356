@@ -246,6 +246,11 @@
 "now": "2026-12-10",
 "was": "2026-11-30"
 },
+"3942043": {
+"d": "2026-12-01",
+"k": "new",
+"now": "2026-12-03"
+},
 "3942714": {
 "d": "2026-12-01",
 "k": "later",
@@ -589,9 +594,9 @@
 "was": "Out"
 },
 "5149186": {
-"d": "2026-11-30",
+"d": "2026-12-01",
 "k": "later",
-"now": "2026-12-06",
+"now": "2026-12-03",
 "was": "2026-12-01"
 },
 "5149204": {
@@ -879,6 +884,11 @@
 "note": "Marino (upper body) likely won't return during Utah's four-game road trip, per Brogan Houston of the Deseret News on Monday.",
 "status": "Injured Reserve"
 },
+"3942043": {
+"back": "2026-12-03",
+"note": "out",
+"status": "Out"
+},
 "3942714": {
 "back": "2026-12-03",
 "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer",
@@ -1135,7 +1145,7 @@
 "status": "Day-To-Day"
 },
 "5149186": {
-"back": "2026-12-06",
+"back": "2026-12-03",
 "note": "out",
 "status": "Out"
 },
