@@ -790,7 +790,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-01T15:46:55Z",
-   "seen": "2026-12-01T19:34:36Z"
+   "seen": "2026-12-01T19:40:36Z"
   },
   {
    "k": "2026-12-01|rw258|date|2517899|2027-01-09|2027-01-30",
@@ -803,6 +803,42 @@
    "via": "urgent",
    "sent_at": "2026-12-01T18:48:48Z",
    "seen": "2026-12-01T18:48:48Z"
+  },
+  {
+   "k": "2026-12-01|5a88a75e45ea",
+   "at": "2026-12-01T19:41:02Z",
+   "title": "Fantasy GM",
+   "text": "Hyry joined Robertson's line (DAL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-01T19:41:02Z",
+   "seen": "2026-12-01T19:41:02Z"
+  },
+  {
+   "k": "2026-12-01|ce1b5f72597a",
+   "at": "2026-12-01T19:41:03Z",
+   "title": "Fantasy GM",
+   "text": "Hryckowian joined Rantanen's line (DAL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-01T19:41:03Z",
+   "seen": "2026-12-01T19:41:03Z"
+  },
+  {
+   "k": "2026-12-01|bdb09585c353",
+   "at": "2026-12-01T19:41:03Z",
+   "title": "Fantasy GM",
+   "text": "Steel left Rantanen's line (DAL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-01T19:41:03Z",
+   "seen": "2026-12-01T19:41:03Z"
   }
  ],
  "sent": {
