@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-24|rw258|date|3852|2026-11-28|2026-11-25",
-   "at": "2026-11-24T19:34:22Z",
-   "title": "Fantasy GM",
-   "text": "Marchand return moved to Nov 25 (was Nov 28)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-24T19:34:22Z",
-   "seen": "2026-11-24T19:34:22Z"
-  },
-  {
    "k": "2026-11-25|c0d3b02539c1",
    "at": "2026-11-25T15:45:15Z",
    "title": "Fantasy GM",
@@ -802,7 +790,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-01T15:46:55Z",
-   "seen": "2026-12-01T19:28:39Z"
+   "seen": "2026-12-01T19:34:36Z"
   },
   {
    "k": "2026-12-01|rw258|date|2517899|2027-01-09|2027-01-30",
