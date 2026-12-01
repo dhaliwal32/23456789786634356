@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-24|rw258|date|5275337|2026-11-25|2026-11-27",
-   "at": "2026-11-24T15:29:50Z",
-   "title": "Fantasy GM",
-   "text": "Hagens return moved to Nov 27 (was Nov 25)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-24T15:29:50Z",
-   "seen": "2026-11-24T15:29:50Z"
-  },
-  {
    "k": "2026-11-24|db899bbb1a6c",
    "at": "2026-11-24T18:32:55Z",
    "title": "Fantasy GM",
@@ -899,6 +887,18 @@
    "via": "urgent",
    "sent_at": "2026-12-01T15:11:22Z",
    "seen": "2026-12-01T15:11:22Z"
+  },
+  {
+   "k": "2026-12-01|c0d3b02539c1",
+   "at": "2026-12-01T15:46:55Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-01T15:46:55Z",
+   "seen": "2026-12-01T15:46:55Z"
   }
  ],
  "sent": {
