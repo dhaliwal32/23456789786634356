@@ -1,9 +1,8 @@
 {
  "files": {
-  "fantasy-gm.html": true,
-  "gm_autopilot.py": true
+  "gm_lines.py": true
  },
  "changes": [
-  "327-swap-players.py"
+  "328-group-line-alerts.py"
  ]
 }
