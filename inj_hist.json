@@ -659,8 +659,10 @@
 },
 "5238086": {
 "d": "2026-12-01",
-"k": "news",
-"nd": "2026-12-01"
+"k": "later",
+"nd": "2026-12-01",
+"now": "2026-12-04",
+"was": "2026-12-01"
 },
 "5275337": {
 "d": "2026-11-29",
@@ -1216,7 +1218,7 @@
 "status": "Injured Reserve"
 },
 "5238086": {
-"back": "2026-12-01",
+"back": "2026-12-04",
 "note": "Pettersson (upper body) is considered a game-time decision for Tuesday's road clash against the Capitals, per Thomas Drance of The Athletic.",
 "status": "Day-To-Day"
 },
