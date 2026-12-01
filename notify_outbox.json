@@ -790,7 +790,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-01T15:46:55Z",
-   "seen": "2026-12-01T20:07:44Z"
+   "seen": "2026-12-01T20:13:44Z"
   },
   {
    "k": "2026-12-01|rw258|date|2517899|2027-01-09|2027-01-30",
@@ -839,6 +839,18 @@
    "via": "urgent",
    "sent_at": "2026-12-01T19:41:03Z",
    "seen": "2026-12-01T19:41:03Z"
+  },
+  {
+   "k": "2026-12-01|c69d118fa439",
+   "at": "2026-12-01T20:14:13Z",
+   "title": "Fantasy GM",
+   "text": "Barkov left Tkachuk's line (FLA)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-01T20:14:13Z",
+   "seen": "2026-12-01T20:14:13Z"
   }
  ],
  "sent": {
