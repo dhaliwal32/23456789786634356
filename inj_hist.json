@@ -287,6 +287,12 @@
 "now": "2026-12-10",
 "was": "2026-11-30"
 },
+"3942714": {
+"d": "2026-12-01",
+"k": "later",
+"now": "2026-12-03",
+"was": "2026-12-01"
+},
 "3942866": {
 "d": "2026-11-29",
 "k": "later",
@@ -308,10 +314,10 @@
 "was": "2026-12-01"
 },
 "4062251": {
-"d": "2026-11-23",
+"d": "2026-12-01",
 "k": "later",
 "nd": "2026-11-27",
-"now": "2026-12-01",
+"now": "2026-12-03",
 "was": "2026-11-25"
 },
 "4064781": {
@@ -880,7 +886,7 @@
 "status": "Injured Reserve"
 },
 "3942714": {
-"back": "2026-12-01",
+"back": "2026-12-03",
 "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer",
 "status": "Injured Reserve"
 },
@@ -905,7 +911,7 @@
 "status": "Injured Reserve"
 },
 "4062251": {
-"back": "2026-12-01",
+"back": "2026-12-03",
 "note": "Kyrou (upper body) was put on injured reserve Friday.",
 "status": "Injured Reserve"
 },
