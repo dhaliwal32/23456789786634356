@@ -1,5 +1,12 @@
 {
 "ev": {
+"2562606": {
+"d": "2026-12-01",
+"k": "later",
+"nd": "2026-12-01",
+"now": "2026-12-15",
+"was": "2026-12-03"
+},
 "2562622": {
 "d": "2026-11-28",
 "k": "later",
@@ -614,6 +621,11 @@
 "k": "back",
 "was": ""
 },
+"5238086": {
+"d": "2026-12-01",
+"k": "news",
+"nd": "2026-12-01"
+},
 "5275337": {
 "d": "2026-11-29",
 "k": "back",
@@ -663,8 +675,8 @@
 "status": "Suspension"
 },
 "2562606": {
-"back": "2026-12-03",
-"note": "Huberdeau (hip) was recalled from his conditioning stint with AHL Calgary on Monday.",
+"back": "2026-12-15",
+"note": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
 "status": "Injured Reserve"
 },
 "2562622": {
@@ -1164,7 +1176,7 @@
 },
 "5238086": {
 "back": "2026-12-01",
-"note": "Head coach Manny Malhotra said after Sunday's 4-3 overtime loss to the Bruins that Pettersson is dealing with an upper-body injury, and the defenseman will need",
+"note": "Pettersson (upper body) is considered a game-time decision for Tuesday's road clash against the Capitals, per Thomas Drance of The Athletic.",
 "status": "Day-To-Day"
 },
 "5291944": {
