@@ -59,6 +59,12 @@
 "k": "back",
 "was": ""
 },
+"3024798": {
+"d": "2026-12-02",
+"k": "sooner",
+"now": "2026-12-05",
+"was": "2026-12-15"
+},
 "3026526": {
 "d": "2026-12-01",
 "k": "back",
@@ -466,10 +472,9 @@
 "was": "2026-11-27"
 },
 "4874899": {
-"d": "2026-12-01",
-"k": "dtd",
-"now": "2026-12-03",
-"was": "Out"
+"d": "2026-12-02",
+"k": "back",
+"was": ""
 },
 "4874940": {
 "d": "2026-12-01",
@@ -737,7 +742,7 @@
 "status": "Injured Reserve"
 },
 "3024798": {
-"back": "2026-12-15",
+"back": "2026-12-05",
 "note": "The Mammoth announced Thursday that Schmidt (upper body) is considered week-to-week, Cole Bagley of KSL Sports reports.",
 "status": "Injured Reserve"
 },
@@ -1065,11 +1070,6 @@
 "back": "2026-12-27",
 "note": "L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denv",
 "status": "Injured Reserve"
-},
-"4874899": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4895527": {
 "back": "2026-12-03",
