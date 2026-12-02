@@ -320,6 +320,11 @@
 "now": "2026-12-03",
 "was": "2026-11-25"
 },
+"4063268": {
+"d": "2026-12-02",
+"k": "back",
+"was": "2026-12-04"
+},
 "4064781": {
 "d": "2026-11-26",
 "k": "back",
@@ -971,11 +976,6 @@
 "4062251": {
 "back": "2026-12-03",
 "note": "Kyrou (upper body) was put on injured reserve Friday.",
-"status": "Injured Reserve"
-},
-"4063268": {
-"back": "2026-12-04",
-"note": "ir",
 "status": "Injured Reserve"
 },
 "4065019": {
