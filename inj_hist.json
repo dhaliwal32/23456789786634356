@@ -198,11 +198,9 @@
 "was": "2026-11-28"
 },
 "3904175": {
-"d": "2026-11-24",
-"k": "later",
-"nd": "2026-12-01",
-"now": "2026-12-02",
-"was": "2026-11-25"
+"d": "2026-12-02",
+"k": "back",
+"was": "2026-12-02"
 },
 "3904178": {
 "d": "2026-12-01",
@@ -244,6 +242,11 @@
 "k": "later",
 "now": "2026-12-03",
 "was": "2026-12-01"
+},
+"3942866": {
+"d": "2026-12-02",
+"k": "back",
+"was": "2026-12-07"
 },
 "4024868": {
 "d": "2026-11-30",
@@ -865,11 +868,6 @@
 "note": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
 "status": "Injured Reserve"
 },
-"3904175": {
-"back": "2026-12-02",
-"note": "Carlo (lower body) participated in Tuesday's practice, according to Lou Korac of NHL.com.",
-"status": "Injured Reserve"
-},
 "3904178": {
 "back": "2026-12-07",
 "note": "out",
@@ -898,11 +896,6 @@
 "3942714": {
 "back": "2026-12-03",
 "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer",
-"status": "Injured Reserve"
-},
-"3942866": {
-"back": "2026-12-07",
-"note": "ir",
 "status": "Injured Reserve"
 },
 "4024868": {
