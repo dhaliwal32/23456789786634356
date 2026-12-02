@@ -863,6 +863,18 @@
    "via": "urgent",
    "sent_at": "2026-12-02T16:18:54Z",
    "seen": "2026-12-02T16:18:54Z"
+  },
+  {
+   "k": "2026-12-02|363eeff9a56f",
+   "at": "2026-12-02T18:12:32Z",
+   "title": "Fantasy GM",
+   "text": "Murashov not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-02T18:12:32Z",
+   "seen": "2026-12-02T18:12:32Z"
   }
  ],
  "sent": {
