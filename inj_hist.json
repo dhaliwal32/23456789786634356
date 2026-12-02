@@ -105,11 +105,6 @@
 "now": "2026-12-03",
 "was": "Out"
 },
-"3042081": {
-"d": "2026-11-27",
-"k": "back",
-"was": ""
-},
 "3042085": {
 "d": "2026-11-28",
 "k": "later",
@@ -532,11 +527,9 @@
 "was": "2026-12-03"
 },
 "5080171": {
-"d": "2026-11-27",
-"k": "later",
-"nd": "2026-12-01",
-"now": "2026-12-02",
-"was": "2026-11-27"
+"d": "2026-12-02",
+"k": "back",
+"was": ""
 },
 "5080172": {
 "d": "2026-11-30",
@@ -775,6 +768,11 @@
 },
 "3042056": {
 "back": "2026-12-03",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
+"3042081": {
+"back": "2026-12-02",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
@@ -1106,11 +1104,6 @@
 "5080162": {
 "back": "2026-12-09",
 "note": "Bichsel (lower body) was placed on injured reserve Saturday.",
-"status": "Injured Reserve"
-},
-"5080171": {
-"back": "",
-"note": "Snuggerud (upper body) will be a game-time decision for Wednesday's clash with the Penguins, Lou Korac of NHL.com reports.",
 "status": "Injured Reserve"
 },
 "5080172": {
