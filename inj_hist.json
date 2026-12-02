@@ -62,6 +62,7 @@
 "3024798": {
 "d": "2026-12-02",
 "k": "sooner",
+"nd": "2026-12-02",
 "now": "2026-12-05",
 "was": "2026-12-15"
 },
@@ -526,11 +527,6 @@
 "k": "back",
 "was": "2026-12-01"
 },
-"5080156": {
-"d": "2026-12-02",
-"k": "back",
-"was": "2026-12-03"
-},
 "5080171": {
 "d": "2026-12-02",
 "k": "back",
@@ -743,7 +739,7 @@
 },
 "3024798": {
 "back": "2026-12-05",
-"note": "The Mammoth announced Thursday that Schmidt (upper body) is considered week-to-week, Cole Bagley of KSL Sports reports.",
+"note": "Schmidt (upper body) was skating in a regular sweater ahead of Wednesday's matchup with Winnipeg, Brogan Houston of the Deseret News reports.",
 "status": "Injured Reserve"
 },
 "3041969": {
@@ -1095,6 +1091,11 @@
 "back": "2027-03-30",
 "note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
 "status": "Injured Reserve"
+},
+"5080156": {
+"back": "2026-12-05",
+"note": "out",
+"status": "Out"
 },
 "5080160": {
 "back": "2027-01-02",
