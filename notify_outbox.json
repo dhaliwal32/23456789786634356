@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-25|c0d3b02539c1",
-   "at": "2026-11-25T15:45:15Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-25T15:45:15Z",
-   "seen": "2026-11-25T23:54:34Z"
-  },
-  {
-   "k": "2026-11-25|63e7a3661816",
-   "at": "2026-11-25T15:45:20Z",
-   "title": "Fantasy GM",
-   "text": "Barkov back to active",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-25T15:45:20Z",
-   "seen": "2026-11-25T15:45:20Z"
-  },
-  {
-   "k": "2026-11-25|50da03969483",
-   "at": "2026-11-25T15:45:20Z",
-   "title": "Fantasy GM",
-   "text": "Marchand back to active",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-25T15:45:20Z",
-   "seen": "2026-11-25T15:45:20Z"
-  },
-  {
    "k": "2026-11-25|7122c8e5ec8e",
    "at": "2026-11-25T18:16:58Z",
    "title": "Fantasy GM",
@@ -875,6 +839,18 @@
    "via": "urgent",
    "sent_at": "2026-12-02T15:10:03Z",
    "seen": "2026-12-02T15:10:03Z"
+  },
+  {
+   "k": "2026-12-02|a688c47933ad",
+   "at": "2026-12-02T15:46:04Z",
+   "title": "Fantasy GM",
+   "text": "Laferriere joined LA PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-02T15:46:04Z",
+   "seen": "2026-12-02T15:46:04Z"
   }
  ],
  "sent": {
