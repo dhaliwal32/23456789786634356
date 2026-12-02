@@ -128,6 +128,11 @@
 "now": "2027-01-01",
 "was": "2026-11-28"
 },
+"3069687": {
+"d": "2026-12-02",
+"k": "back",
+"was": "2026-12-14"
+},
 "3114741": {
 "d": "2026-12-01",
 "k": "dtd",
@@ -393,11 +398,11 @@
 "was": ""
 },
 "4697399": {
-"d": "2026-12-01",
-"k": "dtd",
-"nd": "2026-11-27",
-"now": "2026-12-02",
-"was": "Out"
+"d": "2026-12-02",
+"k": "later",
+"nd": "2026-12-02",
+"now": "2026-12-05",
+"was": "2026-12-02"
 },
 "4697404": {
 "d": "2026-11-25",
@@ -443,10 +448,11 @@
 "was": "Out"
 },
 "4874734": {
-"d": "2026-12-01",
-"k": "dtd",
-"now": "2026-12-02",
-"was": "Out"
+"d": "2026-12-02",
+"k": "later",
+"nd": "2026-12-02",
+"now": "2026-12-05",
+"was": "2026-12-02"
 },
 "4874744": {
 "d": "2026-12-01",
@@ -793,11 +799,6 @@
 "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
 "status": "Injured Reserve"
 },
-"3069687": {
-"back": "2026-12-14",
-"note": "Anderson (lower body) will be out for approximately 3-4 weeks, per Renaud Lavoie of TVA Sports on Sunday.",
-"status": "Injured Reserve"
-},
 "3096217": {
 "back": "2026-12-21",
 "note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
@@ -1019,9 +1020,9 @@
 "status": "Injured Reserve"
 },
 "4697399": {
-"back": "2026-12-02",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-05",
+"note": "Guhle (upper body) isn't expected to play Wednesday versus Tampa Bay, per Renaud Lavoie of TVA Sports.",
+"status": "Out"
 },
 "4697404": {
 "back": "2026-12-02",
@@ -1054,9 +1055,9 @@
 "status": "Day-To-Day"
 },
 "4874734": {
-"back": "2026-12-02",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-05",
+"note": "Bolduc (undisclosed) will not be in the lineup for Wednesday's matchup with Tampa Bay, Renaud Lavoie of TVA Sports reports.",
+"status": "Out"
 },
 "4874744": {
 "back": "2026-12-27",
