@@ -863,6 +863,18 @@
    "via": "urgent",
    "sent_at": "2026-12-02T03:31:51Z",
    "seen": "2026-12-02T03:31:51Z"
+  },
+  {
+   "k": "2026-12-02|00fdc997bc7f",
+   "at": "2026-12-02T15:10:03Z",
+   "title": "Fantasy GM",
+   "text": "Graf left Celebrini's line (SJ)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-02T15:10:03Z",
+   "seen": "2026-12-02T15:10:03Z"
   }
  ],
  "sent": {
