@@ -1,39 +1,6 @@
 {
  "entries": [
   {
-   "at": "2026-11-20T23:53:33-07:00",
-   "day": "2026-11-21",
-   "mode": "on",
-   "text": "Start Arvidsson; bench Michkov.",
-   "gain": 1.4,
-   "before": 123.7,
-   "after": 125.1,
-   "moves": [
-    {
-     "id": 3120307,
-     "n": "Viktor Arvidsson",
-     "from": 7,
-     "to": 3,
-     "why": ""
-    },
-    {
-     "id": 3942905,
-     "n": "Troy Terry",
-     "from": 3,
-     "to": 6,
-     "why": ""
-    },
-    {
-     "id": 5149170,
-     "n": "Matvei Michkov",
-     "from": 6,
-     "to": 7,
-     "why": ""
-    }
-   ],
-   "result": "failed: Transaction type can only be executed in the current scoring period"
-  },
-  {
    "at": "2026-11-20T23:59:32-07:00",
    "day": "2026-11-21",
    "mode": "on",
@@ -3519,10 +3486,36 @@
     }
    ],
    "result": "done"
+  },
+  {
+   "at": "2026-12-01T22:04:27-07:00",
+   "day": "2026-12-02",
+   "mode": "on",
+   "text": "Start Murashov (50% to start); bench Sorokin (no game).",
+   "gain": 3.9,
+   "before": 9.9,
+   "after": 13.8,
+   "moves": [
+    {
+     "id": 3151981,
+     "n": "Ilya Sorokin",
+     "from": 5,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 5188366,
+     "n": "Sergei Murashov",
+     "from": 7,
+     "to": 5,
+     "why": "50% to start"
+    }
+   ],
+   "result": "done"
   }
  ],
  "state": {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "notes": 0,
   "sent": [],
   "planned": {}
