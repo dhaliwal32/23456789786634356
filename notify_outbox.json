@@ -851,6 +851,18 @@
    "via": "urgent",
    "sent_at": "2026-12-01T20:14:13Z",
    "seen": "2026-12-01T20:14:13Z"
+  },
+  {
+   "k": "2026-12-01|group328|1a18639d7192|3ea76c60a698|5863672ed228|79a0e1f5b8a0",
+   "at": "2026-12-02T03:31:51Z",
+   "title": "Fantasy GM",
+   "text": "TB line shuffle: D'Astous, Cirelli, Goncalves, O'Reilly",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-02T03:31:51Z",
+   "seen": "2026-12-02T03:31:51Z"
   }
  ],
  "sent": {
