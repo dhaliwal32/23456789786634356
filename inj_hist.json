@@ -47,11 +47,9 @@
 "was": "2026-11-25"
 },
 "2976839": {
-"d": "2026-11-29",
-"k": "dtd",
-"nd": "2026-11-30",
-"now": "2026-12-01",
-"was": "Out"
+"d": "2026-12-01",
+"k": "back",
+"was": ""
 },
 "2976850": {
 "d": "2026-11-29",
@@ -746,11 +744,6 @@
 "back": "2027-07-01",
 "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
 "status": "Injured Reserve"
-},
-"2976839": {
-"back": "",
-"note": "Trouba (lower body) will be a game-time decision for Tuesday's matchup against New Jersey, according to Sheng Peng of San Jose Hockey Now.",
-"status": "Day-To-Day"
 },
 "2976850": {
 "back": "2026-12-03",
