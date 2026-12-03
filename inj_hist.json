@@ -308,9 +308,9 @@
 "was": "2026-11-25"
 },
 "4391255": {
-"d": "2026-12-01",
+"d": "2026-12-03",
 "k": "later",
-"now": "2026-12-03",
+"now": "2026-12-06",
 "was": "2026-12-01"
 },
 "4392072": {
@@ -526,10 +526,10 @@
 "was": "2026-12-08"
 },
 "5136696": {
-"d": "2026-11-30",
+"d": "2026-12-03",
 "k": "later",
 "nd": "2026-11-21",
-"now": "2026-12-03",
+"now": "2026-12-13",
 "was": "2026-11-27"
 },
 "5149153": {
@@ -545,11 +545,11 @@
 "was": ""
 },
 "5149183": {
-"d": "2026-12-02",
-"k": "later",
+"d": "2026-12-03",
+"k": "dtd",
 "nd": "2026-12-02",
 "now": "2026-12-03",
-"was": "2026-12-02"
+"was": "Out"
 },
 "5149186": {
 "d": "2026-12-02",
@@ -947,7 +947,7 @@
 "status": "Injured Reserve"
 },
 "4391255": {
-"back": "2026-12-03",
+"back": "2026-12-06",
 "note": "Sherwood (upper body) was placed on injured reserve Monday.",
 "status": "Injured Reserve"
 },
@@ -1092,7 +1092,7 @@
 "status": "Injured Reserve"
 },
 "5136696": {
-"back": "2026-12-03",
+"back": "2026-12-13",
 "note": "McWard (lower body) is considered day-to-day, per David Alter of The Hockey News on Saturday.",
 "status": "Injured Reserve"
 },
@@ -1108,8 +1108,8 @@
 },
 "5149183": {
 "back": "2026-12-03",
-"note": "But (undisclosed) will not play Wednesday versus the Jets.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5149186": {
 "back": "2026-12-03",
@@ -1188,8 +1188,8 @@
 },
 "5509": {
 "back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "5517": {
 "back": "2027-09-15",
