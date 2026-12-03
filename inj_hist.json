@@ -336,6 +336,13 @@
 "now": "2026-12-05",
 "was": "Out"
 },
+"4233566": {
+"d": "2026-12-03",
+"k": "later",
+"nd": "2026-12-03",
+"now": "2026-12-07",
+"was": "2026-12-04"
+},
 "4233575": {
 "d": "2026-12-01",
 "k": "new",
@@ -348,9 +355,10 @@
 "was": "2026-12-01"
 },
 "4233643": {
-"d": "2026-11-30",
+"d": "2026-12-03",
 "k": "later",
-"now": "2026-12-05",
+"nd": "2026-12-03",
+"now": "2026-12-26",
 "was": "2026-11-29"
 },
 "4233668": {
@@ -703,10 +711,10 @@
 "was": "2027-02-13"
 },
 "5206642": {
-"d": "2026-12-02",
-"k": "dtd",
-"now": "2026-12-04",
-"was": "Out"
+"d": "2026-12-03",
+"k": "later",
+"now": "2026-12-12",
+"was": "2026-12-04"
 },
 "5216858": {
 "d": "2026-11-26",
@@ -973,8 +981,8 @@
 "status": "Day-To-Day"
 },
 "4233566": {
-"back": "2026-12-04",
-"note": "Pettersson (upper body) was placed on injured reserve Saturday.",
+"back": "2026-12-07",
+"note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
 },
 "4233575": {
@@ -988,8 +996,8 @@
 "status": "Out"
 },
 "4233643": {
-"back": "2026-12-05",
-"note": "ir",
+"back": "2026-12-26",
+"note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
 },
 "4268771": {
@@ -1188,9 +1196,9 @@
 "status": "Injured Reserve"
 },
 "5206642": {
-"back": "2026-12-04",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-12",
+"note": "out",
+"status": "Out"
 },
 "5216877": {
 "back": "2027-05-01",
