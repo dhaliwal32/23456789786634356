@@ -152,6 +152,13 @@
 "k": "back",
 "was": "2026-11-28"
 },
+"3151036": {
+"d": "2026-12-03",
+"k": "sooner",
+"nd": "2026-12-03",
+"now": "2026-12-03",
+"was": "2026-12-05"
+},
 "3648015": {
 "d": "2026-12-01",
 "k": "news",
@@ -310,7 +317,7 @@
 "4391255": {
 "d": "2026-12-03",
 "k": "later",
-"now": "2026-12-06",
+"now": "2026-12-03",
 "was": "2026-12-01"
 },
 "4392072": {
@@ -807,8 +814,8 @@
 "status": "Out"
 },
 "3151036": {
-"back": "2026-12-05",
-"note": "Head coach Travis Green said Monday that Foegele (knee) hasn't yet resumed skating, Bruce Garrioch of Postmedia reports.",
+"back": "2026-12-03",
+"note": "Foegele (knee) didn't stay on the ice late during Thursday's game-day skate, indicating he'll be back in the lineup versus the Devils, Bruce Garrioch of Postmed",
 "status": "Injured Reserve"
 },
 "3151038": {
@@ -947,7 +954,7 @@
 "status": "Injured Reserve"
 },
 "4391255": {
-"back": "2026-12-06",
+"back": "2026-12-03",
 "note": "Sherwood (upper body) was placed on injured reserve Monday.",
 "status": "Injured Reserve"
 },
