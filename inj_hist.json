@@ -186,7 +186,7 @@
 "3735": {
 "d": "2026-12-02",
 "k": "later",
-"now": "2026-12-04",
+"now": "2026-12-06",
 "was": "2026-12-03"
 },
 "3852": {
@@ -591,11 +591,11 @@
 "was": ""
 },
 "5149183": {
-"d": "2026-12-01",
-"k": "dtd",
+"d": "2026-12-02",
+"k": "later",
 "nd": "2026-11-30",
-"now": "2026-12-02",
-"was": "Out"
+"now": "2026-12-03",
+"was": "2026-12-02"
 },
 "5149186": {
 "d": "2026-12-02",
@@ -873,7 +873,7 @@
 "status": "Injured Reserve"
 },
 "3735": {
-"back": "2026-12-04",
+"back": "2026-12-06",
 "note": "Kane (foot) was placed on injured reserve Friday, per the NHL media site.",
 "status": "Injured Reserve"
 },
@@ -1098,7 +1098,7 @@
 "status": "Injured Reserve"
 },
 "5080143": {
-"back": "2026-12-02",
+"back": "",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
@@ -1153,7 +1153,7 @@
 "status": "Injured Reserve"
 },
 "5149183": {
-"back": "2026-12-02",
+"back": "2026-12-03",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
