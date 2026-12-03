@@ -396,6 +396,11 @@
 "k": "back",
 "was": "2026-11-27"
 },
+"4588004": {
+"d": "2026-12-02",
+"k": "new",
+"now": "2026-12-05"
+},
 "4588205": {
 "d": "2026-11-27",
 "k": "later",
@@ -1025,6 +1030,11 @@
 "back": "2026-12-12",
 "note": "Kovacevic (ankle) is expected to be sidelined for 4-6 weeks, per Kristy Flannery of The Hockey News.",
 "status": "Injured Reserve"
+},
+"4588004": {
+"back": "2026-12-05",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4588205": {
 "back": "2026-12-26",
