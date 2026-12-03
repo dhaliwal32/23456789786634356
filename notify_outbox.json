@@ -838,7 +838,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-03T17:07:25Z",
-   "seen": "2026-12-03T17:13:09Z"
+   "seen": "2026-12-03T17:19:19Z"
+  },
+  {
+   "k": "2026-12-03|9ed50e3c68cd",
+   "at": "2026-12-03T17:19:53Z",
+   "title": "Fantasy GM",
+   "text": "Meier joined NJ PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-03T17:19:53Z",
+   "seen": "2026-12-03T17:19:53Z"
   }
  ],
  "sent": {
