@@ -251,6 +251,7 @@
 "3904177": {
 "d": "2026-12-03",
 "k": "new",
+"nd": "2026-12-03",
 "now": "2026-12-03"
 },
 "3904178": {
@@ -372,6 +373,7 @@
 "4268771": {
 "d": "2026-12-03",
 "k": "later",
+"nd": "2026-12-03",
 "now": "2026-12-09",
 "was": "2026-12-03"
 },
@@ -563,6 +565,11 @@
 "nd": "2026-12-02",
 "now": "2026-12-05",
 "was": "Out"
+},
+"4874736": {
+"d": "2026-12-03",
+"k": "new",
+"now": "2026-12-05"
 },
 "4874744": {
 "d": "2026-12-01",
@@ -914,7 +921,7 @@
 },
 "3904177": {
 "back": "2026-12-03",
-"note": "day-to-day",
+"note": "Head coach Jared Bednar said that Blackwood is \"dealing with something\" and won't start Thursday's road game against Detroit, Corey Masisak of The Denver Post r",
 "status": "Day-To-Day"
 },
 "3904178": {
@@ -994,7 +1001,7 @@
 },
 "4268771": {
 "back": "2026-12-09",
-"note": "out",
+"note": "Bratt (face) will not play in Thursday's road clash against the Senators and is expected to miss the remainder of the team's road trip.",
 "status": "Out"
 },
 "4320548": {
@@ -1086,6 +1093,11 @@
 "back": "2026-12-05",
 "note": "day-to-day",
 "status": "Day-To-Day"
+},
+"4874736": {
+"back": "2026-12-05",
+"note": "out",
+"status": "Out"
 },
 "4874744": {
 "back": "2026-12-27",
