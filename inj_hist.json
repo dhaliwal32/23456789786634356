@@ -530,10 +530,9 @@
 "was": "2026-11-14"
 },
 "5080143": {
-"d": "2026-12-01",
-"k": "dtd",
-"now": "2026-12-02",
-"was": "Out"
+"d": "2026-12-02",
+"k": "back",
+"was": ""
 },
 "5080153": {
 "d": "2026-11-28",
@@ -593,7 +592,7 @@
 "5149183": {
 "d": "2026-12-02",
 "k": "later",
-"nd": "2026-11-30",
+"nd": "2026-12-02",
 "now": "2026-12-03",
 "was": "2026-12-02"
 },
@@ -1097,11 +1096,6 @@
 "note": "Soderblom (upper body) is week-to-week, per Penguins PR on Monday.",
 "status": "Injured Reserve"
 },
-"5080143": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "5080155": {
 "back": "2027-03-30",
 "note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -1154,8 +1148,8 @@
 },
 "5149183": {
 "back": "2026-12-03",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "But (undisclosed) will not play Wednesday versus the Jets.",
+"status": "Out"
 },
 "5149186": {
 "back": "2026-12-03",
