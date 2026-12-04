@@ -887,6 +887,16 @@
    "via": "urgent",
    "sent_at": "2026-12-04T05:01:40Z",
    "seen": "2026-12-04T06:56:47Z"
+  },
+  {
+   "k": "2026-12-04|a485707c4cb6",
+   "at": "2026-12-04T07:02:49Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": false,
+   "seen": "2026-12-04T07:02:49Z"
   }
  ],
  "sent": {
