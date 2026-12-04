@@ -395,6 +395,13 @@
 "k": "back",
 "was": "2026-11-28"
 },
+"4587933": {
+"d": "2026-12-04",
+"k": "later",
+"nd": "2026-12-04",
+"now": "2026-12-26",
+"was": "2026-12-12"
+},
 "4587996": {
 "d": "2026-11-27",
 "k": "back",
@@ -974,8 +981,8 @@
 },
 "4268771": {
 "back": "2026-12-09",
-"note": "Bratt (face) will not play in Thursday's road clash against the Senators and is expected to miss the remainder of the team's road trip.",
-"status": "Out"
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4352683": {
 "back": "2026-12-05",
@@ -1033,8 +1040,8 @@
 "status": "Injured Reserve"
 },
 "4587933": {
-"back": "2026-12-12",
-"note": "Kovacevic (ankle) is expected to be sidelined for 4-6 weeks, per Kristy Flannery of The Hockey News.",
+"back": "2026-12-26",
+"note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
 "status": "Injured Reserve"
 },
 "4588004": {
