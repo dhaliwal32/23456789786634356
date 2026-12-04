@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-27|a485707c4cb6",
-   "at": "2026-11-27T16:01:13Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T16:01:13Z",
-   "seen": "2026-11-28T00:26:24Z"
-  },
-  {
    "k": "2026-11-27|26b0c8b23cd3",
    "at": "2026-11-27T16:58:27Z",
    "title": "Fantasy GM",
@@ -884,7 +872,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-04T15:58:29Z",
+   "seen": "2026-12-04T16:03:19Z",
    "via": "morning325",
    "sent_at": "2026-12-04T14:03:20Z"
   },
