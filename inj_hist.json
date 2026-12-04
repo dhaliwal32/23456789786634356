@@ -360,6 +360,11 @@
 "now": "2026-12-26",
 "was": "2026-11-29"
 },
+"4233648": {
+"d": "2026-12-03",
+"k": "new",
+"now": "2026-12-05"
+},
 "4233668": {
 "d": "2026-11-28",
 "k": "back",
@@ -670,10 +675,8 @@
 },
 "5149183": {
 "d": "2026-12-03",
-"k": "dtd",
-"nd": "2026-12-02",
-"now": "2026-12-03",
-"was": "Out"
+"k": "back",
+"was": ""
 },
 "5149186": {
 "d": "2026-12-03",
@@ -702,6 +705,11 @@
 "d": "2026-12-03",
 "k": "back",
 "was": "2027-01-12"
+},
+"5173500": {
+"d": "2026-12-03",
+"k": "new",
+"now": "2026-12-07"
 },
 "5188490": {
 "d": "2026-12-03",
@@ -1002,6 +1010,11 @@
 "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
 },
+"4233648": {
+"back": "2026-12-05",
+"note": "out",
+"status": "Out"
+},
 "4268771": {
 "back": "2026-12-09",
 "note": "Bratt (face) will not play in Thursday's road clash against the Senators and is expected to miss the remainder of the team's road trip.",
@@ -1172,11 +1185,6 @@
 "note": "Carlsson (upper body) is nearing his return to the lineup, according to Zach Cavanagh of The Sporting Tribune on Tuesday.",
 "status": "Injured Reserve"
 },
-"5149183": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "5149204": {
 "back": "2026-12-31",
 "note": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post.",
@@ -1196,6 +1204,11 @@
 "back": "2026-12-05",
 "note": "Hedman (undisclosed) was placed on injured reserve, per the NHL media site.",
 "status": "Injured Reserve"
+},
+"5173500": {
+"back": "2026-12-07",
+"note": "out",
+"status": "Out"
 },
 "5206642": {
 "back": "2026-12-12",
