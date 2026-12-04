@@ -671,11 +671,9 @@
 "was": "Out"
 },
 "5149186": {
-"d": "2026-12-02",
-"k": "dtd",
-"nd": "2026-12-03",
-"now": "2026-12-03",
-"was": "Out"
+"d": "2026-12-03",
+"k": "back",
+"was": ""
 },
 "5149204": {
 "d": "2026-11-26",
@@ -1081,8 +1079,8 @@
 },
 "4874733": {
 "back": "2026-12-05",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "4874734": {
 "back": "2026-12-05",
@@ -1167,11 +1165,6 @@
 "5149183": {
 "back": "2026-12-03",
 "note": "day-to-day",
-"status": "Day-To-Day"
-},
-"5149186": {
-"back": "",
-"note": "Benson (upper body) is considered a game-time decision for Thursday's matchup against Calgary, Mike Harrington of The Buffalo News reports.",
 "status": "Day-To-Day"
 },
 "5149204": {
