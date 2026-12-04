@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-26|2b5595bbd36e",
-   "at": "2026-11-27T02:13:57Z",
-   "title": "Fantasy GM",
-   "text": "Joseph left Draisaitl's line (EDM)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T02:13:57Z",
-   "seen": "2026-11-27T02:13:57Z"
-  },
-  {
-   "k": "2026-11-26|189110a0cebf",
-   "at": "2026-11-27T02:13:58Z",
-   "title": "Fantasy GM",
-   "text": "Cowan left Matthews's line (TOR)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T02:13:58Z",
-   "seen": "2026-11-27T02:13:58Z"
-  },
-  {
-   "k": "2026-11-26|9c05a045b83e",
-   "at": "2026-11-27T02:46:04Z",
-   "title": "Fantasy GM",
-   "text": "Kartye joined NYR PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T02:46:04Z",
-   "seen": "2026-11-27T02:46:04Z"
-  },
-  {
    "k": "2026-11-27|rw258|date|5275337|2026-11-27|2026-11-29",
    "at": "2026-11-27T15:04:51Z",
    "title": "Fantasy GM",
@@ -911,6 +875,18 @@
    "via": "urgent",
    "sent_at": "2026-12-04T00:48:11Z",
    "seen": "2026-12-04T00:48:11Z"
+  },
+  {
+   "k": "2026-12-03|a485707c4cb6",
+   "at": "2026-12-04T05:01:40Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-04T05:01:40Z",
+   "seen": "2026-12-04T05:01:40Z"
   }
  ],
  "sent": {
@@ -2378,6 +2354,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (10:04 PM):\ntomorrow: Start Barkov; bench Terry (no game). +7.4"
+  },
+  {
+   "at": "2026-12-04T05:01:41Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (10:01 PM):\ntomorrow: Start Terry; bench Farabee (no game). +5.9"
   }
  ]
 }
