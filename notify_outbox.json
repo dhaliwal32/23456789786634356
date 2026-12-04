@@ -884,9 +884,21 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-04T15:35:31Z",
+   "seen": "2026-12-04T15:41:32Z",
    "via": "morning325",
    "sent_at": "2026-12-04T14:03:20Z"
+  },
+  {
+   "k": "2026-12-04|a8ed14b6c673",
+   "at": "2026-12-04T15:41:54Z",
+   "title": "Fantasy GM",
+   "text": "Cuylle joined NYR PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-04T15:41:54Z",
+   "seen": "2026-12-04T15:41:54Z"
   }
  ],
  "sent": {
