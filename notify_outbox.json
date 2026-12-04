@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-27|75c1e45469ef",
-   "at": "2026-11-27T20:09:20Z",
-   "title": "Fantasy GM",
-   "text": "Goncalves joined Guentzel's line (TB)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T20:09:20Z",
-   "seen": "2026-11-27T20:09:20Z"
-  },
-  {
-   "k": "2026-11-27|8bae5da3dc77",
-   "at": "2026-11-27T20:09:20Z",
-   "title": "Fantasy GM",
-   "text": "Holmberg left Guentzel's line (TB)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T20:09:20Z",
-   "seen": "2026-11-27T20:09:20Z"
-  },
-  {
    "k": "2026-11-27|3def134af3df",
    "at": "2026-11-27T20:39:59Z",
    "title": "Fantasy GM",
@@ -812,7 +788,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-04T20:05:39Z",
+   "seen": "2026-12-04T20:11:40Z",
    "via": "morning325",
    "sent_at": "2026-12-04T14:03:20Z"
   },
