@@ -899,6 +899,18 @@
    "via": "urgent",
    "sent_at": "2026-12-04T00:32:16Z",
    "seen": "2026-12-04T00:32:16Z"
+  },
+  {
+   "k": "2026-12-03|09e4392a4668",
+   "at": "2026-12-04T00:48:11Z",
+   "title": "Fantasy GM",
+   "text": "Krebs left Thompson's line (BUF)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-04T00:48:11Z",
+   "seen": "2026-12-04T00:48:11Z"
   }
  ],
  "sent": {
