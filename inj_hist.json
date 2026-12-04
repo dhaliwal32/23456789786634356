@@ -413,9 +413,9 @@
 "was": "2026-11-27"
 },
 "4588004": {
-"d": "2026-12-02",
-"k": "new",
-"now": "2026-12-05"
+"d": "2026-12-04",
+"k": "back",
+"was": ""
 },
 "4588205": {
 "d": "2026-11-27",
@@ -1053,11 +1053,6 @@
 "back": "2026-12-26",
 "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
 "status": "Injured Reserve"
-},
-"4588004": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4588205": {
 "back": "2026-12-26",
