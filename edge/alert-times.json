@@ -494,5 +494,13 @@
 "goal": null,
 "period": 1,
 "clock": "10:45"
+},
+{
+"sent": "2026-12-04T03:34:20Z",
+"msg": "Assist by Connor McDavid (49)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "18:36"
 }
 ]
