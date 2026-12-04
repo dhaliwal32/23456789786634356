@@ -872,7 +872,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-04T16:09:17Z",
+   "seen": "2026-12-04T16:15:21Z",
    "via": "morning325",
    "sent_at": "2026-12-04T14:03:20Z"
   },
@@ -887,6 +887,18 @@
    "via": "urgent",
    "sent_at": "2026-12-04T15:41:54Z",
    "seen": "2026-12-04T15:41:54Z"
+  },
+  {
+   "k": "2026-12-04|group328|b9de30e115b3|f54bf2fd2062",
+   "at": "2026-12-04T16:15:48Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: BUF (Doan); UTA (Simashev)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-04T16:15:48Z",
+   "seen": "2026-12-04T16:15:48Z"
   }
  ],
  "sent": {
