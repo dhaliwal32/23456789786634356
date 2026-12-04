@@ -895,8 +895,10 @@
    "text": "Sorokin not starting",
    "section": "lineup",
    "urgent": true,
-   "sent": false,
-   "seen": "2026-12-04T13:32:22Z"
+   "sent": true,
+   "seen": "2026-12-04T14:02:54Z",
+   "via": "morning325",
+   "sent_at": "2026-12-04T14:03:20Z"
   }
  ],
  "sent": {
