@@ -446,5 +446,13 @@
 "goal": null,
 "period": 3,
 "clock": "12:02"
+},
+{
+"sent": "2026-12-04T02:24:20Z",
+"msg": "Assist by Adam Fox (28)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "07:53"
 }
 ]
