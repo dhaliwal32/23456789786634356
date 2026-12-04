@@ -887,6 +887,18 @@
    "via": "urgent",
    "sent_at": "2026-12-03T23:56:12Z",
    "seen": "2026-12-03T23:56:12Z"
+  },
+  {
+   "k": "2026-12-03|4743279996cb",
+   "at": "2026-12-04T00:32:16Z",
+   "title": "Fantasy GM",
+   "text": "Hall joined CAR PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-04T00:32:16Z",
+   "seen": "2026-12-04T00:32:16Z"
   }
  ],
  "sent": {
