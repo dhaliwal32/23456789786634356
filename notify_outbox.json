@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-27|3833acc07681",
-   "at": "2026-11-27T21:36:41Z",
-   "title": "Fantasy GM",
-   "text": "Frondell joined CHI PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T21:36:41Z",
-   "seen": "2026-11-27T21:36:41Z"
-  },
-  {
    "k": "2026-11-27|4d147f465a43",
    "at": "2026-11-27T23:17:42Z",
    "title": "Fantasy GM",
@@ -776,7 +764,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-04T21:34:04Z",
+   "seen": "2026-12-04T21:40:04Z",
    "via": "morning325",
    "sent_at": "2026-12-04T14:03:20Z"
   },
