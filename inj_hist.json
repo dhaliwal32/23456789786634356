@@ -110,6 +110,12 @@
 "k": "back",
 "was": "2026-11-30"
 },
+"3042019": {
+"d": "2026-12-04",
+"k": "dtd",
+"now": "2026-12-04",
+"was": "Out"
+},
 "3042037": {
 "d": "2026-12-04",
 "k": "back",
@@ -356,9 +362,10 @@
 "was": "2026-11-29"
 },
 "4233648": {
-"d": "2026-12-03",
-"k": "new",
-"now": "2026-12-05"
+"d": "2026-12-04",
+"k": "dtd",
+"now": "2026-12-05",
+"was": "Out"
 },
 "4233668": {
 "d": "2026-11-28",
@@ -454,6 +461,12 @@
 "d": "2026-12-04",
 "k": "back",
 "was": "2026-12-05"
+},
+"4587588": {
+"d": "2026-12-04",
+"k": "dtd",
+"now": "2026-12-05",
+"was": "Out"
 },
 "4587854": {
 "d": "2026-12-04",
@@ -775,11 +788,6 @@
 "now": "2027-09-15",
 "was": "2026-11-25"
 },
-"5545": {
-"d": "2026-12-03",
-"k": "back",
-"was": "2026-12-05"
-},
 "5592": {
 "d": "2026-11-30",
 "k": "later",
@@ -856,8 +864,8 @@
 },
 "3042019": {
 "back": "2026-12-04",
-"note": "Pulock (shoulder) is expected to miss 1-2 weeks, Andrew Gross of Newsday reports Tuesday.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3042085": {
 "back": "2026-12-27",
@@ -996,8 +1004,8 @@
 },
 "4233648": {
 "back": "2026-12-05",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4268771": {
 "back": "2026-12-09",
@@ -1036,8 +1044,8 @@
 },
 "4587588": {
 "back": "2026-12-05",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4588004": {
 "back": "2026-12-05",
@@ -1243,6 +1251,11 @@
 "back": "2027-09-15",
 "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
 "status": "Injured Reserve"
+},
+"5545": {
+"back": "2026-12-05",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5592": {
 "back": "2027-01-09",
