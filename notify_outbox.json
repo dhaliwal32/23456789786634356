@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-27|rw258|date|5275337|2026-11-27|2026-11-29",
-   "at": "2026-11-27T15:04:51Z",
-   "title": "Fantasy GM",
-   "text": "Hagens return moved to Nov 29 (was Nov 27)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-27T15:04:51Z",
-   "seen": "2026-11-27T15:04:51Z"
-  },
-  {
    "k": "2026-11-27|a485707c4cb6",
    "at": "2026-11-27T16:01:13Z",
    "title": "Fantasy GM",
@@ -896,7 +884,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-04T15:01:11Z",
+   "seen": "2026-12-04T15:05:28Z",
    "via": "morning325",
    "sent_at": "2026-12-04T14:03:20Z"
   }
