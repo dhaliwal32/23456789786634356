@@ -458,6 +458,7 @@
 "4587588": {
 "d": "2026-12-05",
 "k": "later",
+"nd": "2026-12-05",
 "now": "2026-12-08",
 "was": "2026-12-05"
 },
@@ -777,8 +778,8 @@
 },
 "5511": {
 "d": "2026-12-05",
-"k": "new",
-"now": "2026-12-06"
+"k": "back",
+"was": "2026-12-06"
 },
 "5517": {
 "d": "2026-11-30",
@@ -1049,7 +1050,7 @@
 },
 "4587588": {
 "back": "2026-12-08",
-"note": "ir",
+"note": "Dorofeyev (lower body) was put on injured reserve Saturday, per Mollie Walker of the New York Post.",
 "status": "Injured Reserve"
 },
 "4587933": {
@@ -1236,11 +1237,6 @@
 "back": "2026-12-12",
 "note": "ir",
 "status": "Injured Reserve"
-},
-"5511": {
-"back": "2026-12-06",
-"note": "out",
-"status": "Out"
 },
 "5517": {
 "back": "2027-09-15",
