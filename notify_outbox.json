@@ -659,6 +659,18 @@
    "via": "urgent",
    "sent_at": "2026-12-05T22:46:47Z",
    "seen": "2026-12-05T23:37:52Z"
+  },
+  {
+   "k": "2026-12-05|7122c8e5ec8e",
+   "at": "2026-12-05T23:43:53Z",
+   "title": "Fantasy GM",
+   "text": "Skinner not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-05T23:43:53Z",
+   "seen": "2026-12-05T23:43:53Z"
   }
  ],
  "sent": {
