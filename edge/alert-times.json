@@ -582,5 +582,13 @@
 "goal": null,
 "period": 3,
 "clock": "01:40"
+},
+{
+"sent": "2026-12-05T04:13:00Z",
+"msg": "Assist by Filip Hronek (18)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "04:42"
 }
 ]
