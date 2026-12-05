@@ -1,39 +1,6 @@
 {
  "entries": [
   {
-   "at": "2026-11-21T00:10:48-07:00",
-   "day": "2026-11-21",
-   "mode": "on",
-   "text": "Start Arvidsson; bench Michkov.",
-   "gain": 1.4,
-   "before": 123.7,
-   "after": 125.1,
-   "moves": [
-    {
-     "id": 3120307,
-     "n": "Viktor Arvidsson",
-     "from": 7,
-     "to": 3,
-     "why": ""
-    },
-    {
-     "id": 3942905,
-     "n": "Troy Terry",
-     "from": 3,
-     "to": 6,
-     "why": ""
-    },
-    {
-     "id": 5149170,
-     "n": "Matvei Michkov",
-     "from": 6,
-     "to": 7,
-     "why": ""
-    }
-   ],
-   "result": "failed: Transaction type can only be executed in the current scoring period"
-  },
-  {
    "at": "2026-11-21T00:22:02-07:00",
    "day": "2026-11-21",
    "mode": "on",
@@ -3498,10 +3465,36 @@
     }
    ],
    "result": "done"
+  },
+  {
+   "at": "2026-12-04T22:02:52-07:00",
+   "day": "2026-12-05",
+   "mode": "on",
+   "text": "Start Barkov; bench DeBrusk.",
+   "gain": 1.2,
+   "before": 115.0,
+   "after": 116.2,
+   "moves": [
+    {
+     "id": 3041970,
+     "n": "Aleksander Barkov",
+     "from": 7,
+     "to": 6,
+     "why": ""
+    },
+    {
+     "id": 3900240,
+     "n": "Jake DeBrusk",
+     "from": 6,
+     "to": 7,
+     "why": ""
+    }
+   ],
+   "result": "done"
   }
  ],
  "state": {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "notes": 0,
   "sent": [],
   "planned": {}
