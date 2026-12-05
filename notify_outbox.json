@@ -731,6 +731,18 @@
    "via": "urgent",
    "sent_at": "2026-12-05T18:30:41Z",
    "seen": "2026-12-05T19:55:16Z"
+  },
+  {
+   "k": "2026-12-05|d672a2422d4a",
+   "at": "2026-12-05T20:25:43Z",
+   "title": "Fantasy GM",
+   "text": "Protas left Tuch's line (WSH)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-05T20:25:43Z",
+   "seen": "2026-12-05T20:25:43Z"
   }
  ],
  "sent": {
