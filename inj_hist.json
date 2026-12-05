@@ -72,6 +72,11 @@
 "k": "new",
 "now": "2026-12-07"
 },
+"3025616": {
+"d": "2026-12-05",
+"k": "new",
+"now": "2026-12-08"
+},
 "3026526": {
 "d": "2026-12-01",
 "k": "back",
@@ -276,9 +281,10 @@
 "was": "2026-12-05"
 },
 "4197146": {
-"d": "2026-12-04",
-"k": "new",
-"now": "2026-12-05"
+"d": "2026-12-05",
+"k": "later",
+"now": "2026-12-07",
+"was": "2026-12-05"
 },
 "4233566": {
 "d": "2026-12-03",
@@ -769,6 +775,11 @@
 "note": "Pesce sustained an injury to his throat in Saturday's game versus the Penguins, and he was taken to the hospital after the contest, Amanda Stein of the Devils' ",
 "status": "Day-To-Day"
 },
+"3025616": {
+"back": "2026-12-08",
+"note": "out",
+"status": "Out"
+},
 "3041969": {
 "back": "2027-02-13",
 "note": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
@@ -960,9 +971,9 @@
 "status": "Injured Reserve"
 },
 "4197146": {
-"back": "2026-12-05",
-"note": "Fox didn't participate in Friday's practice session due to an upper-body injury, Vince Z. Mercogliano of The Athletic reports.",
-"status": "Day-To-Day"
+"back": "2026-12-07",
+"note": "out",
+"status": "Out"
 },
 "4233566": {
 "back": "2026-12-07",
