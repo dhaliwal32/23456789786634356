@@ -31,7 +31,7 @@
 "2563060": {
 "d": "2026-12-05",
 "k": "later",
-"nd": "2026-11-28",
+"nd": "2026-12-05",
 "now": "2026-12-07",
 "was": "2026-12-05"
 },
@@ -725,9 +725,10 @@
 "was": "2026-12-03"
 },
 "5216901": {
-"d": "2026-12-02",
-"k": "new",
-"now": "2026-12-05"
+"d": "2026-12-05",
+"k": "later",
+"now": "2026-12-07",
+"was": "2026-12-05"
 },
 "5238086": {
 "d": "2026-12-04",
@@ -748,6 +749,11 @@
 "d": "2026-12-05",
 "k": "back",
 "was": ""
+},
+"5342529": {
+"d": "2026-12-05",
+"k": "new",
+"now": "2026-12-05"
 },
 "5428": {
 "d": "2026-12-03",
@@ -810,7 +816,7 @@
 },
 "2563060": {
 "back": "2026-12-07",
-"note": "out",
+"note": "Kucherov (undisclosed) is expected to miss Saturday's game against Ottawa, per Gabby Shirley of the Lightning's official site.",
 "status": "Out"
 },
 "2976842": {
@@ -1199,9 +1205,9 @@
 "status": "Injured Reserve"
 },
 "5216901": {
-"back": "2026-12-05",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-07",
+"note": "out",
+"status": "Out"
 },
 "5216907": {
 "back": "2026-12-08",
@@ -1212,6 +1218,11 @@
 "back": "2027-01-30",
 "note": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
 "status": "Injured Reserve"
+},
+"5342529": {
+"back": "2026-12-05",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5509": {
 "back": "2026-12-12",
