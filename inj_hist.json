@@ -404,10 +404,10 @@
 "was": "2026-12-05"
 },
 "4352803": {
-"d": "2026-12-01",
+"d": "2026-12-05",
 "k": "later",
 "nd": "2026-12-01",
-"now": "2026-12-05",
+"now": "2026-12-07",
 "was": "2026-11-25"
 },
 "4352804": {
@@ -698,6 +698,7 @@
 "5173500": {
 "d": "2026-12-05",
 "k": "later",
+"nd": "2026-12-05",
 "now": "2026-12-12",
 "was": "2026-12-07"
 },
@@ -1025,7 +1026,7 @@
 "status": "Out"
 },
 "4352803": {
-"back": "2026-12-05",
+"back": "2026-12-07",
 "note": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
 "status": "Injured Reserve"
 },
@@ -1201,7 +1202,7 @@
 },
 "5173500": {
 "back": "2026-12-12",
-"note": "out",
+"note": "Lombardi will miss some time due to a concussion, the team announced Saturday.",
 "status": "Out"
 },
 "5206642": {
