@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-27|dc92806a5fc3",
-   "at": "2026-11-28T00:26:24Z",
-   "title": "Fantasy GM",
-   "text": "Skinner confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T00:26:24Z",
-   "seen": "2026-11-28T00:26:24Z"
-  },
-  {
-   "k": "2026-11-27|c1be02f792ba",
-   "at": "2026-11-28T01:39:00Z",
-   "title": "Fantasy GM",
-   "text": "Newhook joined Suzuki's line (MTL)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T01:39:00Z",
-   "seen": "2026-11-28T01:39:00Z"
-  },
-  {
-   "k": "2026-11-27|1099fdde5f4f",
-   "at": "2026-11-28T01:56:57Z",
-   "title": "Fantasy GM",
-   "text": "Texier joined Suzuki's line (MTL)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T01:56:57Z",
-   "seen": "2026-11-28T01:56:57Z"
-  },
-  {
    "k": "2026-11-27|c0d3b02539c1",
    "at": "2026-11-28T05:04:15Z",
    "title": "Fantasy GM",
@@ -779,6 +743,18 @@
    "via": "urgent",
    "sent_at": "2026-12-04T16:15:48Z",
    "seen": "2026-12-04T16:15:48Z"
+  },
+  {
+   "k": "2026-12-04|group328|0c48032e43f9|4936cdadffa5|a91ed24c9f69",
+   "at": "2026-12-05T02:32:57Z",
+   "title": "Fantasy GM",
+   "text": "DET line shuffle: Kasper, Copp, Raymond",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-05T02:32:57Z",
+   "seen": "2026-12-05T02:32:57Z"
   }
  ],
  "sent": {
