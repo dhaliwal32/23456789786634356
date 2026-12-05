@@ -526,5 +526,13 @@
 "goal": null,
 "period": 1,
 "clock": "11:28"
+},
+{
+"sent": "2026-12-05T02:09:59Z",
+"msg": "Goal by Mathew Barzal (3)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "04:43"
 }
 ]
