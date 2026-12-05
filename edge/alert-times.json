@@ -510,5 +510,13 @@
 "goal": null,
 "period": 2,
 "clock": "17:53"
+},
+{
+"sent": "2026-12-05T00:26:01Z",
+"msg": "Assist by Mathew Barzal (5)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "08:22"
 }
 ]
