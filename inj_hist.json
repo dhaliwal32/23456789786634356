@@ -337,10 +337,9 @@
 "was": "2026-12-04"
 },
 "4233575": {
-"d": "2026-12-01",
-"k": "new",
-"nd": "2026-12-04",
-"now": "2026-12-05"
+"d": "2026-12-05",
+"k": "back",
+"was": ""
 },
 "4233576": {
 "d": "2026-12-04",
@@ -973,11 +972,6 @@
 "back": "2026-12-07",
 "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
-},
-"4233575": {
-"back": "",
-"note": "Head coach Marco Sturm said Friday that he's hopeful that Mittelstadt (lower body) will be available for Saturday's game against the Red Wings, Scott McLaughlin",
-"status": "Day-To-Day"
 },
 "4233576": {
 "back": "2026-12-09",
