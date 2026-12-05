@@ -755,6 +755,18 @@
    "via": "urgent",
    "sent_at": "2026-12-05T02:32:57Z",
    "seen": "2026-12-05T02:32:57Z"
+  },
+  {
+   "k": "2026-12-04|e5f8e00c53a1",
+   "at": "2026-12-05T04:17:30Z",
+   "title": "Fantasy GM",
+   "text": "McKenna joined TOR PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-05T04:17:30Z",
+   "seen": "2026-12-05T04:17:30Z"
   }
  ],
  "sent": {
