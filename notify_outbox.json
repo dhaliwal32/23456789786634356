@@ -706,7 +706,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-05T18:06:40Z",
-   "seen": "2026-12-05T18:18:38Z"
+   "seen": "2026-12-05T18:24:37Z"
   },
   {
    "k": "2026-12-05|group328|92d1d5a99ce5|93f6c7102a80",
@@ -2198,6 +2198,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (10:02 PM):\ntomorrow: Start Barkov; bench DeBrusk. +1.2"
+  },
+  {
+   "at": "2026-12-05T18:24:38Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (11:24 AM):\ntoday: Your swap: Start Michkov; bench Farabee. -1.1"
   }
  ]
 }
