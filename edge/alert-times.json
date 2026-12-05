@@ -534,5 +534,13 @@
 "goal": null,
 "period": 3,
 "clock": "04:43"
+},
+{
+"sent": "2026-12-05T02:40:21Z",
+"msg": "Assist by Brock Boeser (22)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "17:31"
 }
 ]
