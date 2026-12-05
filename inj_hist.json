@@ -187,11 +187,6 @@
 "k": "back",
 "was": "2026-12-02"
 },
-"3904177": {
-"d": "2026-12-03",
-"k": "back",
-"was": "2026-12-03"
-},
 "3904178": {
 "d": "2026-12-01",
 "k": "later",
@@ -287,10 +282,9 @@
 "was": "2026-12-05"
 },
 "4233586": {
-"d": "2026-12-01",
-"k": "later",
-"now": "2026-12-08",
-"was": "2026-12-01"
+"d": "2026-12-05",
+"k": "back",
+"was": "2026-12-08"
 },
 "4233643": {
 "d": "2026-12-03",
@@ -868,6 +862,11 @@
 "note": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
 "status": "Injured Reserve"
 },
+"3904177": {
+"back": "2026-12-14",
+"note": "out",
+"status": "Out"
+},
 "3904178": {
 "back": "2026-12-07",
 "note": "ir",
@@ -948,11 +947,6 @@
 "note": "out",
 "status": "Out"
 },
-"4233586": {
-"back": "2026-12-08",
-"note": "out",
-"status": "Out"
-},
 "4233643": {
 "back": "2026-12-26",
 "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
@@ -1015,7 +1009,7 @@
 },
 "4587588": {
 "back": "2026-12-15",
-"note": "Dorofeyev (lower body) was put on injured reserve Saturday, per Mollie Walker of the New York Post.",
+"note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
 "status": "Injured Reserve"
 },
 "4587854": {
