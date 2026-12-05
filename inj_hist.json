@@ -231,9 +231,10 @@
 },
 "3942459": {
 "d": "2026-12-05",
-"k": "new",
+"k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-08"
+"now": "2026-12-14",
+"was": "2026-12-08"
 },
 "3942714": {
 "d": "2026-12-05",
@@ -904,7 +905,7 @@
 "status": "Injured Reserve"
 },
 "3942459": {
-"back": "2026-12-08",
+"back": "2026-12-14",
 "note": "Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports.",
 "status": "Injured Reserve"
 },
