@@ -706,7 +706,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-05T18:06:40Z",
-   "seen": "2026-12-05T18:12:37Z"
+   "seen": "2026-12-05T18:18:38Z"
+  },
+  {
+   "k": "2026-12-05|group328|92d1d5a99ce5|93f6c7102a80",
+   "at": "2026-12-05T18:19:04Z",
+   "title": "Fantasy GM",
+   "text": "DET line shuffle: Danielson, Kasper",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-05T18:19:04Z",
+   "seen": "2026-12-05T18:19:04Z"
   }
  ],
  "sent": {
