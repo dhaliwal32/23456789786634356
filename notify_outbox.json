@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-28|147355292453",
-   "at": "2026-11-28T23:49:25Z",
-   "title": "Fantasy GM",
-   "text": "Paul left Matthews's line (TOR)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T23:49:25Z",
-   "seen": "2026-11-28T23:49:25Z"
-  },
-  {
    "k": "2026-11-28|c09a7bc2ecfa",
    "at": "2026-11-29T05:14:03Z",
    "title": "Fantasy GM",
@@ -670,7 +658,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-05T23:43:53Z",
-   "seen": "2026-12-05T23:43:53Z"
+   "seen": "2026-12-05T23:49:57Z"
   }
  ],
  "sent": {
