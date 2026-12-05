@@ -74,6 +74,12 @@
 "now": "2026-12-05",
 "was": "2026-11-25"
 },
+"2976851": {
+"d": "2026-12-05",
+"k": "later",
+"now": "2026-12-06",
+"was": "2026-12-05"
+},
 "3024798": {
 "d": "2026-12-02",
 "k": "sooner",
@@ -552,11 +558,11 @@
 "was": "Out"
 },
 "4874734": {
-"d": "2026-12-03",
-"k": "dtd",
+"d": "2026-12-05",
+"k": "later",
 "nd": "2026-12-02",
-"now": "2026-12-05",
-"was": "Out"
+"now": "2026-12-06",
+"was": "2026-12-05"
 },
 "4874736": {
 "d": "2026-12-04",
@@ -832,7 +838,7 @@
 "status": "Injured Reserve"
 },
 "2976851": {
-"back": "2026-12-05",
+"back": "2026-12-06",
 "note": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports.",
 "status": "Injured Reserve"
 },
@@ -1092,9 +1098,9 @@
 "status": "Day-To-Day"
 },
 "4874734": {
-"back": "2026-12-05",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-06",
+"note": "out",
+"status": "Out"
 },
 "4874736": {
 "back": "2026-12-05",
