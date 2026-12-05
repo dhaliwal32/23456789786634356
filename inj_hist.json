@@ -223,10 +223,10 @@
 },
 "3942043": {
 "d": "2026-12-04",
-"k": "dtd",
-"nd": "2026-12-01",
-"now": "2026-12-05",
-"was": "Out"
+"k": "later",
+"nd": "2026-12-04",
+"now": "2026-12-09",
+"was": "2026-12-05"
 },
 "3942714": {
 "d": "2026-12-03",
@@ -917,9 +917,9 @@
 "status": "Injured Reserve"
 },
 "3942043": {
-"back": "2026-12-05",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-09",
+"note": "Appleton (undisclosed) was placed on injured reserve Friday.",
+"status": "Injured Reserve"
 },
 "3942714": {
 "back": "2026-12-05",
