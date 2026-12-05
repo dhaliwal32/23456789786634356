@@ -1,102 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-28|5b1a77c1edbb",
-   "at": "2026-11-28T21:05:24Z",
-   "title": "Fantasy GM",
-   "text": "Evans joined Suzuki's line (MTL)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T21:05:24Z",
-   "seen": "2026-11-28T21:05:24Z"
-  },
-  {
-   "k": "2026-11-28|7406bf4c0780",
-   "at": "2026-11-28T21:05:25Z",
-   "title": "Fantasy GM",
-   "text": "Texier left Suzuki's line (MTL)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T21:05:25Z",
-   "seen": "2026-11-28T21:05:25Z"
-  },
-  {
-   "k": "2026-11-28|56917a03dba0",
-   "at": "2026-11-28T21:05:25Z",
-   "title": "Fantasy GM",
-   "text": "Bowman joined Eichel's line (VGK)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T21:05:25Z",
-   "seen": "2026-11-28T21:05:25Z"
-  },
-  {
-   "k": "2026-11-28|8a73909770a0",
-   "at": "2026-11-28T21:05:25Z",
-   "title": "Fantasy GM",
-   "text": "Howden left Eichel's line (VGK)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T21:05:25Z",
-   "seen": "2026-11-28T21:05:25Z"
-  },
-  {
-   "k": "2026-11-28|fd1a11d86f77",
-   "at": "2026-11-28T21:39:13Z",
-   "title": "Fantasy GM",
-   "text": "Kindel joined PIT PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T21:39:13Z",
-   "seen": "2026-11-28T21:39:13Z"
-  },
-  {
-   "k": "2026-11-28|c72961a4cc2c",
-   "at": "2026-11-28T22:13:57Z",
-   "title": "Fantasy GM",
-   "text": "O'Reilly joined Kucherov's line (TB)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T22:13:57Z",
-   "seen": "2026-11-28T22:13:57Z"
-  },
-  {
-   "k": "2026-11-28|35017bfaf94e",
-   "at": "2026-11-28T22:13:57Z",
-   "title": "Fantasy GM",
-   "text": "Cirelli left Hagel's line (TB)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T22:13:57Z",
-   "seen": "2026-11-28T22:13:57Z"
-  },
-  {
-   "k": "2026-11-28|c04e5fdcefda",
-   "at": "2026-11-28T22:13:58Z",
-   "title": "Fantasy GM",
-   "text": "Goncalves joined Guentzel's line (TB)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-28T22:13:58Z",
-   "seen": "2026-11-28T22:13:58Z"
-  },
-  {
    "k": "2026-11-28|147355292453",
    "at": "2026-11-28T23:49:25Z",
    "title": "Fantasy GM",
@@ -743,6 +647,18 @@
    "via": "urgent",
    "sent_at": "2026-12-05T20:25:43Z",
    "seen": "2026-12-05T20:25:43Z"
+  },
+  {
+   "k": "2026-12-05|4d147f465a43",
+   "at": "2026-12-05T22:46:47Z",
+   "title": "Fantasy GM",
+   "text": "Skinner not confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-05T22:46:47Z",
+   "seen": "2026-12-05T22:46:47Z"
   }
  ],
  "sent": {
