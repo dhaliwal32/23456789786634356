@@ -772,11 +772,9 @@
 "now": "2026-12-05"
 },
 "5238086": {
-"d": "2026-12-02",
-"k": "dtd",
-"nd": "2026-12-01",
-"now": "2026-12-04",
-"was": "Out"
+"d": "2026-12-04",
+"k": "back",
+"was": ""
 },
 "5275337": {
 "d": "2026-11-29",
@@ -1252,11 +1250,6 @@
 "back": "2026-12-08",
 "note": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
 "status": "Injured Reserve"
-},
-"5238086": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "5291946": {
 "back": "2026-12-04",
