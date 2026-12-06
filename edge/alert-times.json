@@ -686,5 +686,13 @@
 "goal": null,
 "period": 2,
 "clock": "16:50"
+},
+{
+"sent": "2026-12-06T05:08:01Z",
+"msg": "Assist by Wyatt Johnston (19)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "04:35"
 }
 ]
