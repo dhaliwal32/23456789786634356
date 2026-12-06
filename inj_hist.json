@@ -561,9 +561,9 @@
 "was": ""
 },
 "5149241": {
-"d": "2026-12-03",
-"k": "new",
-"now": "2026-12-30"
+"d": "2026-12-06",
+"k": "back",
+"was": ""
 },
 "5157": {
 "d": "2026-12-05",
@@ -1168,11 +1168,6 @@
 "5149209": {
 "back": "2027-01-01",
 "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
-"status": "Injured Reserve"
-},
-"5149241": {
-"back": "",
-"note": "ir-nr",
 "status": "Injured Reserve"
 },
 "5157": {
