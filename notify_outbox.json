@@ -659,6 +659,18 @@
    "via": "urgent",
    "sent_at": "2026-12-05T23:43:53Z",
    "seen": "2026-12-05T23:55:51Z"
+  },
+  {
+   "k": "2026-12-05|fefdee8563da",
+   "at": "2026-12-06T02:54:09Z",
+   "title": "Fantasy GM",
+   "text": "Cotter joined VAN PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-06T02:54:09Z",
+   "seen": "2026-12-06T02:54:09Z"
   }
  ],
  "sent": {
