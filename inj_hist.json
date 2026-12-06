@@ -216,10 +216,10 @@
 "was": "2026-12-05"
 },
 "3151036": {
-"d": "2026-12-05",
+"d": "2026-12-06",
 "k": "later",
-"nd": "2026-12-05",
-"now": "2026-12-12",
+"nd": "2026-12-06",
+"now": "2027-01-18",
 "was": "2026-12-06"
 },
 "3151297": {
@@ -531,11 +531,9 @@
 "was": "Out"
 },
 "4874720": {
-"d": "2026-12-05",
-"k": "later",
-"nd": "2026-12-05",
-"now": "2026-12-09",
-"was": "2026-12-01"
+"d": "2026-12-06",
+"k": "back",
+"was": "2026-12-09"
 },
 "4874721": {
 "d": "2026-12-02",
@@ -924,8 +922,8 @@
 "status": "Out"
 },
 "3151036": {
-"back": "2026-12-12",
-"note": "out",
+"back": "2027-01-18",
+"note": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday.",
 "status": "Out"
 },
 "3151038": {
@@ -1127,11 +1125,6 @@
 "back": "2026-12-09",
 "note": "day-to-day",
 "status": "Day-To-Day"
-},
-"4874720": {
-"back": "2026-12-09",
-"note": "Edvinsson (not injury related) won't make his season debut Saturday versus Boston, per the NHL media site.",
-"status": "Injured Reserve"
 },
 "4874721": {
 "back": "2026-12-27",
