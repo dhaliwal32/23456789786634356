@@ -702,5 +702,13 @@
 "goal": null,
 "period": 3,
 "clock": "05:43"
+},
+{
+"sent": "2026-12-06T21:23:02Z",
+"msg": "Goal by Ivar Stenberg (10)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "10:55"
 }
 ]
