@@ -659,6 +659,18 @@
    "via": "urgent",
    "sent_at": "2026-12-06T15:15:06Z",
    "seen": "2026-12-06T15:15:06Z"
+  },
+  {
+   "k": "2026-12-06|429e7eb41a28",
+   "at": "2026-12-06T15:45:06Z",
+   "title": "Fantasy GM",
+   "text": "Staal joined CAR PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-06T15:45:06Z",
+   "seen": "2026-12-06T15:45:06Z"
   }
  ],
  "sent": {
