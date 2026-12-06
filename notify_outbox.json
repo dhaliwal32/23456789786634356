@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-28|c09a7bc2ecfa",
-   "at": "2026-11-29T05:14:03Z",
-   "title": "Fantasy GM",
-   "text": "DiPietro confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-29T05:14:03Z",
-   "seen": "2026-11-29T06:56:31Z"
-  },
-  {
-   "k": "2026-11-29|c09a7bc2ecfa",
-   "at": "2026-11-29T07:02:32Z",
-   "title": "Fantasy GM",
-   "text": "DiPietro confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "seen": "2026-11-29T21:55:57Z",
-   "via": "morning325",
-   "sent_at": "2026-11-29T14:07:10Z"
-  },
-  {
    "k": "2026-11-29|3dd72ae7498a",
    "at": "2026-11-29T15:49:27Z",
    "title": "Fantasy GM",
@@ -671,6 +647,18 @@
    "via": "urgent",
    "sent_at": "2026-12-06T02:54:09Z",
    "seen": "2026-12-06T02:54:09Z"
+  },
+  {
+   "k": "2026-12-06|36b937e84914",
+   "at": "2026-12-06T15:15:06Z",
+   "title": "Fantasy GM",
+   "text": "Mittelstadt joined BOS PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-06T15:15:06Z",
+   "seen": "2026-12-06T15:15:06Z"
   }
  ],
  "sent": {
