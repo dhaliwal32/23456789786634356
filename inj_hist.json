@@ -98,7 +98,8 @@
 "3042019": {
 "d": "2026-12-06",
 "k": "later",
-"now": "2026-12-07",
+"nd": "2026-12-06",
+"now": "2026-12-10",
 "was": "2026-12-04"
 },
 "3042056": {
@@ -521,6 +522,11 @@
 "k": "back",
 "was": "2026-12-12"
 },
+"5080227": {
+"d": "2026-12-06",
+"k": "new",
+"now": "2026-12-08"
+},
 "5136696": {
 "d": "2026-12-03",
 "k": "later",
@@ -755,9 +761,9 @@
 "status": "Injured Reserve"
 },
 "3042019": {
-"back": "2026-12-07",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-10",
+"note": "Pulock (shoulder) will not return in Monday's home clash against the Avalanche, per Andrew Gross of Newsday.",
+"status": "Out"
 },
 "3042037": {
 "back": "2026-12-17",
@@ -1133,6 +1139,11 @@
 "back": "2027-02-12",
 "note": "ir",
 "status": "Injured Reserve"
+},
+"5080227": {
+"back": "2026-12-08",
+"note": "out",
+"status": "Out"
 },
 "5080232": {
 "back": "2027-01-25",
