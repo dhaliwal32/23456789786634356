@@ -295,11 +295,9 @@
 "was": "2026-12-05"
 },
 "4197146": {
-"d": "2026-12-06",
-"k": "dtd",
-"nd": "2026-12-07",
-"now": "2026-12-07",
-"was": "Out"
+"d": "2026-12-07",
+"k": "back",
+"was": "2026-12-07"
 },
 "4233566": {
 "d": "2026-12-07",
@@ -717,6 +715,12 @@
 "now": "2027-01-09",
 "was": "2026-11-28"
 },
+"5614": {
+"d": "2026-12-07",
+"k": "later",
+"now": "2026-12-16",
+"was": "2026-12-12"
+},
 "5657": {
 "d": "2026-12-06",
 "k": "later",
@@ -989,11 +993,6 @@
 "back": "2026-12-10",
 "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
 "status": "Injured Reserve"
-},
-"4197146": {
-"back": "2026-12-07",
-"note": "Fox (upper body) will be a game-time decision for Monday's meeting with New Jersey, Vince Z. Mercogliano of The Athletic reports.",
-"status": "Day-To-Day"
 },
 "4233566": {
 "back": "2026-12-26",
@@ -1306,7 +1305,7 @@
 "status": "Injured Reserve"
 },
 "5614": {
-"back": "2026-12-12",
+"back": "2026-12-16",
 "note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
 },
