@@ -276,10 +276,10 @@
 "was": "2026-11-25"
 },
 "4065019": {
-"d": "2026-12-05",
+"d": "2026-12-07",
 "k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-07",
+"now": "2026-12-10",
 "was": "2026-12-05"
 },
 "4197146": {
@@ -557,9 +557,10 @@
 "was": "2026-11-27"
 },
 "5146599": {
-"d": "2026-12-05",
+"d": "2026-12-07",
 "k": "later",
-"now": "2026-12-12",
+"nd": "2026-12-07",
+"now": "2027-01-26",
 "was": "2026-12-07"
 },
 "5149153": {
@@ -966,7 +967,7 @@
 "status": "Injured Reserve"
 },
 "4065019": {
-"back": "2026-12-07",
+"back": "2026-12-10",
 "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
 "status": "Injured Reserve"
 },
@@ -1196,8 +1197,8 @@
 "status": "Injured Reserve"
 },
 "5146599": {
-"back": "2026-12-12",
-"note": "out",
+"back": "2027-01-26",
+"note": "Lilleberg will be sidelined for 6-8 weeks with a lower-body injury, the team announced Monday.",
 "status": "Out"
 },
 "5149125": {
