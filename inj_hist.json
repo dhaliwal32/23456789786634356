@@ -63,7 +63,7 @@
 "2976842": {
 "d": "2026-12-07",
 "k": "later",
-"nd": "2026-12-02",
+"nd": "2026-12-07",
 "now": "2027-02-08",
 "was": "2026-12-03"
 },
@@ -242,10 +242,10 @@
 "was": "2026-12-03"
 },
 "3900240": {
-"d": "2026-12-06",
-"k": "dtd",
-"now": "2026-12-07",
-"was": "Out"
+"d": "2026-12-07",
+"k": "later",
+"now": "2026-12-10",
+"was": "2026-12-07"
 },
 "3900260": {
 "d": "2026-11-30",
@@ -631,6 +631,7 @@
 "5080162": {
 "d": "2026-12-07",
 "k": "later",
+"nd": "2026-12-07",
 "now": "2026-12-27",
 "was": "2026-12-09"
 },
@@ -696,11 +697,6 @@
 "k": "back",
 "was": "2026-12-07"
 },
-"5161": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-01-12"
-},
 "5173500": {
 "d": "2026-12-05",
 "k": "later",
@@ -716,6 +712,7 @@
 "5206642": {
 "d": "2026-12-07",
 "k": "later",
+"nd": "2026-12-07",
 "now": "2027-01-02",
 "was": "2026-12-04"
 },
@@ -809,11 +806,6 @@
 "now": "2027-01-09",
 "was": "2026-11-28"
 },
-"5614": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-12"
-},
 "5657": {
 "d": "2026-12-06",
 "k": "later",
@@ -849,7 +841,7 @@
 },
 "2976842": {
 "back": "2027-02-08",
-"note": "Faksa (lower body) was placed on injured reserve Wednesday, retroactive to Dec. 1.",
+"note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
 "status": "Injured Reserve"
 },
 "2976850": {
@@ -948,9 +940,9 @@
 "status": "Injured Reserve"
 },
 "3900240": {
-"back": "2026-12-07",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-10",
+"note": "out",
+"status": "Out"
 },
 "3904177": {
 "back": "2026-12-14",
@@ -1204,7 +1196,7 @@
 },
 "5080162": {
 "back": "2026-12-27",
-"note": "Bichsel (lower body) was placed on injured reserve Saturday.",
+"note": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
 "status": "Injured Reserve"
 },
 "5080172": {
@@ -1252,6 +1244,11 @@
 "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
 "status": "Injured Reserve"
 },
+"5161": {
+"back": "2026-12-27",
+"note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
+"status": "Injured Reserve"
+},
 "5173500": {
 "back": "2026-12-12",
 "note": "Lombardi will miss some time due to a concussion, the team announced Saturday.",
@@ -1259,7 +1256,7 @@
 },
 "5206642": {
 "back": "2027-01-02",
-"note": "ir",
+"note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's",
 "status": "Injured Reserve"
 },
 "5216860": {
@@ -1315,6 +1312,11 @@
 "5592": {
 "back": "2027-01-09",
 "note": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
+"status": "Injured Reserve"
+},
+"5614": {
+"back": "2026-12-12",
+"note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
 },
 "5657": {
