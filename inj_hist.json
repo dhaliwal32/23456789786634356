@@ -472,10 +472,10 @@
 "was": "2026-12-03"
 },
 "4565225": {
-"d": "2026-12-06",
+"d": "2026-12-07",
 "k": "later",
-"nd": "2026-11-21",
-"now": "2026-12-20",
+"nd": "2026-12-07",
+"now": "2026-12-27",
 "was": "2026-11-02"
 },
 "4565275": {
@@ -642,7 +642,7 @@
 "5080227": {
 "d": "2026-12-07",
 "k": "dtd",
-"nd": "2026-12-06",
+"nd": "2026-12-07",
 "now": "2026-12-08",
 "was": "Out"
 },
@@ -1092,8 +1092,8 @@
 "status": "Injured Reserve"
 },
 "4565225": {
-"back": "2026-12-20",
-"note": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday.",
+"back": "2026-12-27",
+"note": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
 "status": "Injured Reserve"
 },
 "4587588": {
@@ -1213,7 +1213,7 @@
 },
 "5080227": {
 "back": "2026-12-08",
-"note": "day-to-day",
+"note": "The Blackhawks announced Monday that Greene is still dealing with an illness but will travel with the team ahead of Tuesday's game against Pittsburgh, Tracey My",
 "status": "Day-To-Day"
 },
 "5080232": {
