@@ -351,11 +351,6 @@
 "now": "2026-12-10",
 "was": "2026-11-25"
 },
-"4063268": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-13"
-},
 "4065019": {
 "d": "2026-12-07",
 "k": "later",
@@ -499,11 +494,6 @@
 "d": "2026-12-07",
 "k": "back",
 "was": "2027-04-08"
-},
-"4587904": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-12"
 },
 "4587933": {
 "d": "2026-12-04",
@@ -1026,6 +1016,11 @@
 "note": "Kyrou (upper body) was put on injured reserve Friday.",
 "status": "Injured Reserve"
 },
+"4063268": {
+"back": "2027-01-02",
+"note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
+"status": "Injured Reserve"
+},
 "4065019": {
 "back": "2026-12-10",
 "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
@@ -1104,6 +1099,11 @@
 "4587588": {
 "back": "2026-12-27",
 "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
+"status": "Injured Reserve"
+},
+"4587904": {
+"back": "2026-12-27",
+"note": "Tucker (knee) is considered week-to-week, per Lou Korac of NHL.com on Monday.",
 "status": "Injured Reserve"
 },
 "4587933": {
