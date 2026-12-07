@@ -26,7 +26,7 @@
 "2563060": {
 "d": "2026-12-07",
 "k": "later",
-"nd": "2026-12-05",
+"nd": "2026-12-07",
 "now": "2026-12-10",
 "was": "2026-12-07"
 },
@@ -234,10 +234,10 @@
 "was": "2026-12-05"
 },
 "3942459": {
-"d": "2026-12-05",
+"d": "2026-12-07",
 "k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-14",
+"now": "2026-12-29",
 "was": "2026-12-08"
 },
 "3942714": {
@@ -291,10 +291,10 @@
 "was": "Out"
 },
 "4233566": {
-"d": "2026-12-03",
+"d": "2026-12-07",
 "k": "later",
 "nd": "2026-12-03",
-"now": "2026-12-07",
+"now": "2026-12-10",
 "was": "2026-12-04"
 },
 "4233575": {
@@ -723,7 +723,7 @@
 },
 "2563060": {
 "back": "2026-12-10",
-"note": "out",
+"note": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports.",
 "status": "Out"
 },
 "2590829": {
@@ -913,8 +913,8 @@
 },
 "3941973": {
 "back": "2026-12-10",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "3941974": {
 "back": "2026-12-10",
@@ -927,7 +927,7 @@
 "status": "Injured Reserve"
 },
 "3942459": {
-"back": "2026-12-14",
+"back": "2026-12-29",
 "note": "Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports.",
 "status": "Injured Reserve"
 },
@@ -977,7 +977,7 @@
 "status": "Day-To-Day"
 },
 "4233566": {
-"back": "2026-12-07",
+"back": "2026-12-10",
 "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
 },
@@ -1248,8 +1248,8 @@
 },
 "5216901": {
 "back": "2026-12-10",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "5216907": {
 "back": "2026-12-08",
