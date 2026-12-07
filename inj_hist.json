@@ -236,7 +236,7 @@
 "3942459": {
 "d": "2026-12-07",
 "k": "later",
-"nd": "2026-12-05",
+"nd": "2026-12-07",
 "now": "2026-12-29",
 "was": "2026-12-08"
 },
@@ -266,9 +266,10 @@
 "was": "2026-12-01"
 },
 "4024968": {
-"d": "2026-12-06",
-"k": "new",
-"now": "2026-12-07"
+"d": "2026-12-07",
+"k": "later",
+"now": "2026-12-10",
+"was": "2026-12-07"
 },
 "4062251": {
 "d": "2026-12-04",
@@ -928,7 +929,7 @@
 },
 "3942459": {
 "back": "2026-12-29",
-"note": "Vladar (undisclosed) was placed on injured reserve Saturday, Jordan Hall of NBC Sports Philadelphia reports.",
+"note": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",
 "status": "Injured Reserve"
 },
 "3942714": {
@@ -947,9 +948,9 @@
 "status": "Injured Reserve"
 },
 "4024968": {
-"back": "2026-12-07",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-10",
+"note": "out",
+"status": "Out"
 },
 "4031645": {
 "back": "2027-03-21",
