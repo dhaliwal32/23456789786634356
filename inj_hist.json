@@ -436,11 +436,9 @@
 "was": "Out"
 },
 "4352803": {
-"d": "2026-12-05",
-"k": "later",
-"nd": "2026-12-01",
-"now": "2026-12-07",
-"was": "2026-11-25"
+"d": "2026-12-07",
+"k": "back",
+"was": ""
 },
 "4352804": {
 "d": "2026-12-07",
@@ -1068,11 +1066,6 @@
 "back": "2026-12-08",
 "note": "day-to-day",
 "status": "Day-To-Day"
-},
-"4352803": {
-"back": "",
-"note": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
-"status": "Injured Reserve"
 },
 "4378656": {
 "back": "2027-01-04",
