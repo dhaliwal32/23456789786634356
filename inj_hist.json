@@ -24,11 +24,11 @@
 "was": "2026-11-30"
 },
 "2563060": {
-"d": "2026-12-06",
-"k": "dtd",
+"d": "2026-12-07",
+"k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-07",
-"was": "Out"
+"now": "2026-12-10",
+"was": "2026-12-07"
 },
 "2591155": {
 "d": "2026-11-30",
@@ -68,9 +68,11 @@
 "was": "2026-12-15"
 },
 "3025535": {
-"d": "2026-12-05",
-"k": "new",
-"now": "2026-12-07"
+"d": "2026-12-07",
+"k": "later",
+"nd": "2026-12-07",
+"now": "2026-12-09",
+"was": "2026-12-07"
 },
 "3025616": {
 "d": "2026-12-06",
@@ -188,9 +190,9 @@
 "nd": "2026-12-05"
 },
 "3904178": {
-"d": "2026-12-01",
+"d": "2026-12-07",
 "k": "later",
-"now": "2026-12-07",
+"now": "2026-12-10",
 "was": "2026-12-02"
 },
 "3904183": {
@@ -589,11 +591,9 @@
 "was": ""
 },
 "5157": {
-"d": "2026-12-05",
-"k": "later",
-"nd": "2026-12-05",
-"now": "2026-12-07",
-"was": "2026-12-02"
+"d": "2026-12-07",
+"k": "back",
+"was": "2026-12-07"
 },
 "5173500": {
 "d": "2026-12-05",
@@ -722,9 +722,9 @@
 "status": "Injured Reserve"
 },
 "2563060": {
-"back": "2026-12-07",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-10",
+"note": "out",
+"status": "Out"
 },
 "2590829": {
 "back": "2026-12-27",
@@ -762,9 +762,9 @@
 "status": "Injured Reserve"
 },
 "3025535": {
-"back": "2026-12-07",
-"note": "Pesce sustained an injury to his throat in Saturday's game versus the Penguins, and he was taken to the hospital after the contest, Amanda Stein of the Devils' ",
-"status": "Day-To-Day"
+"back": "2026-12-09",
+"note": "Pesce (throat) won't play against the Rangers on Monday.",
+"status": "Out"
 },
 "3025616": {
 "back": "2026-12-08",
@@ -897,7 +897,7 @@
 "status": "Out"
 },
 "3904178": {
-"back": "2026-12-07",
+"back": "2026-12-10",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -1214,11 +1214,6 @@
 "5149209": {
 "back": "2027-01-01",
 "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
-"status": "Injured Reserve"
-},
-"5157": {
-"back": "2026-12-07",
-"note": "Hedman (undisclosed) isn't expected to play Saturday versus Ottawa, per Gabby Shirley of the Lightning's official site.",
 "status": "Injured Reserve"
 },
 "5161": {
