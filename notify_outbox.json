@@ -622,7 +622,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-07T15:00:18Z",
-   "seen": "2026-12-07T17:17:37Z"
+   "seen": "2026-12-07T17:23:55Z"
   },
   {
    "k": "2026-12-07|5e9b38da8447",
@@ -658,7 +658,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-07T17:01:35Z",
-   "seen": "2026-12-07T17:17:28Z"
+   "seen": "2026-12-07T17:23:28Z"
+  },
+  {
+   "k": "2026-12-07|group328|a22f465c3f5a|b68d1268e5a4|e38d641b35d2|e9fdfa978631",
+   "at": "2026-12-07T17:23:54Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: NYR (Tarasenko); TB (Gourde, Goncalves); CAR (Carrier)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-07T17:23:54Z",
+   "seen": "2026-12-07T17:23:54Z"
   }
  ],
  "sent": {
