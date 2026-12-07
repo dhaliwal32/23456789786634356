@@ -61,10 +61,10 @@
 "was": ""
 },
 "2976842": {
-"d": "2026-12-02",
+"d": "2026-12-07",
 "k": "later",
 "nd": "2026-12-02",
-"now": "2026-12-17",
+"now": "2027-02-08",
 "was": "2026-12-03"
 },
 "2976850": {
@@ -628,6 +628,12 @@
 "k": "back",
 "was": "2026-12-05"
 },
+"5080162": {
+"d": "2026-12-07",
+"k": "later",
+"now": "2026-12-27",
+"was": "2026-12-09"
+},
 "5080171": {
 "d": "2026-12-02",
 "k": "back",
@@ -710,7 +716,7 @@
 "5206642": {
 "d": "2026-12-07",
 "k": "later",
-"now": "2026-12-14",
+"now": "2027-01-02",
 "was": "2026-12-04"
 },
 "5216860": {
@@ -842,7 +848,7 @@
 "status": "Out"
 },
 "2976842": {
-"back": "2026-12-17",
+"back": "2027-02-08",
 "note": "Faksa (lower body) was placed on injured reserve Wednesday, retroactive to Dec. 1.",
 "status": "Injured Reserve"
 },
@@ -1197,7 +1203,7 @@
 "status": "Injured Reserve"
 },
 "5080162": {
-"back": "2026-12-09",
+"back": "2026-12-27",
 "note": "Bichsel (lower body) was placed on injured reserve Saturday.",
 "status": "Injured Reserve"
 },
@@ -1252,7 +1258,7 @@
 "status": "Out"
 },
 "5206642": {
-"back": "2026-12-14",
+"back": "2027-01-02",
 "note": "ir",
 "status": "Injured Reserve"
 },
