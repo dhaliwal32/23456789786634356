@@ -18,11 +18,6 @@
 "now": "2026-12-15",
 "was": "2026-12-03"
 },
-"2562622": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-08"
-},
 "2562629": {
 "d": "2026-11-30",
 "k": "back",
@@ -35,25 +30,10 @@
 "now": "2026-12-10",
 "was": "2026-12-07"
 },
-"2590829": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-27"
-},
-"2590861": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-26"
-},
 "2591155": {
 "d": "2026-11-30",
 "k": "back",
 "was": "2026-11-30"
-},
-"2952729": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-07-01"
 },
 "2976839": {
 "d": "2026-12-01",
@@ -112,11 +92,6 @@
 "now": "2027-04-01",
 "was": "2026-12-01"
 },
-"3042014": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-04-10"
-},
 "3042016": {
 "d": "2026-11-30",
 "k": "back",
@@ -128,11 +103,6 @@
 "nd": "2026-12-06",
 "now": "2026-12-10",
 "was": "2026-12-04"
-},
-"3042037": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-17"
 },
 "3042056": {
 "d": "2026-12-03",
@@ -151,35 +121,10 @@
 "k": "news",
 "nd": "2026-12-06"
 },
-"3042095": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-01-30"
-},
-"3042110": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-30"
-},
-"3042122": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-01-01"
-},
-"3069448": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-10"
-},
 "3069687": {
 "d": "2026-12-02",
 "k": "back",
 "was": "2026-12-14"
-},
-"3096217": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-21"
 },
 "3096237": {
 "d": "2026-12-06",
@@ -200,11 +145,6 @@
 "now": "2026-12-10",
 "was": "2026-11-25"
 },
-"3114777": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-01-02"
-},
 "3114778": {
 "d": "2026-12-05",
 "k": "back",
@@ -224,11 +164,6 @@
 "now": "2027-01-18",
 "was": "2026-12-06"
 },
-"3151297": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-09-15"
-},
 "3648015": {
 "d": "2026-12-06",
 "k": "back",
@@ -244,6 +179,7 @@
 "3900240": {
 "d": "2026-12-07",
 "k": "later",
+"nd": "2026-12-07",
 "now": "2026-12-10",
 "was": "2026-12-07"
 },
@@ -368,8 +304,8 @@
 "4233566": {
 "d": "2026-12-07",
 "k": "later",
-"nd": "2026-12-03",
-"now": "2026-12-10",
+"nd": "2026-12-07",
+"now": "2026-12-26",
 "was": "2026-12-04"
 },
 "4233575": {
@@ -407,11 +343,6 @@
 "now": "2026-12-10",
 "was": "Out"
 },
-"4233890": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-12"
-},
 "4268771": {
 "d": "2026-12-03",
 "k": "later",
@@ -443,11 +374,6 @@
 "now": "2026-12-07",
 "was": "2026-11-25"
 },
-"4352804": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-27"
-},
 "4378656": {
 "d": "2026-12-04",
 "k": "later",
@@ -478,22 +404,12 @@
 "now": "2026-12-27",
 "was": "2026-11-02"
 },
-"4565275": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2026-12-08"
-},
 "4587588": {
 "d": "2026-12-05",
 "k": "later",
 "nd": "2026-12-05",
 "now": "2026-12-27",
 "was": "2026-12-05"
-},
-"4587854": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-04-08"
 },
 "4587933": {
 "d": "2026-12-04",
@@ -704,11 +620,6 @@
 "now": "2026-12-12",
 "was": "2026-12-07"
 },
-"5188490": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-02-13"
-},
 "5206642": {
 "d": "2026-12-07",
 "k": "later",
@@ -811,16 +722,6 @@
 "k": "later",
 "now": "2026-12-20",
 "was": "2026-12-06"
-},
-"5828": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-03-11"
-},
-"5833": {
-"d": "2026-12-07",
-"k": "back",
-"was": "2027-01-02"
 }
 },
 "last": {
@@ -834,10 +735,30 @@
 "note": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
 "status": "Injured Reserve"
 },
+"2562622": {
+"back": "2026-12-08",
+"note": "ir",
+"status": "Injured Reserve"
+},
 "2563060": {
 "back": "2026-12-10",
 "note": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports.",
 "status": "Out"
+},
+"2590829": {
+"back": "2026-12-27",
+"note": "ir",
+"status": "Injured Reserve"
+},
+"2590861": {
+"back": "2026-12-26",
+"note": "DeMelo (lower body) is expected to be out of action for 4-6 weeks, Mitchell Clinton of the Jets' official site reports Thursday.",
+"status": "Injured Reserve"
+},
+"2952729": {
+"back": "2027-07-01",
+"note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+"status": "Injured Reserve"
 },
 "2976842": {
 "back": "2027-02-08",
@@ -879,10 +800,20 @@
 "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
 "status": "Injured Reserve"
 },
+"3042014": {
+"back": "2027-04-10",
+"note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+"status": "Injured Reserve"
+},
 "3042019": {
 "back": "2026-12-10",
 "note": "Pulock (shoulder) will not return in Monday's home clash against the Avalanche, per Andrew Gross of Newsday.",
 "status": "Out"
+},
+"3042037": {
+"back": "2026-12-17",
+"note": "Mantha (neck) is expected to miss about one month after undergoing surgery, per Kristy Flannery of The Hockey News.",
+"status": "Injured Reserve"
 },
 "3042081": {
 "back": "2026-12-08",
@@ -897,6 +828,31 @@
 "3042086": {
 "back": "2026-12-30",
 "note": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.",
+"status": "Injured Reserve"
+},
+"3042095": {
+"back": "2027-01-30",
+"note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
+"status": "Injured Reserve"
+},
+"3042110": {
+"back": "2026-12-30",
+"note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+"status": "Injured Reserve"
+},
+"3042122": {
+"back": "2027-01-01",
+"note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
+"status": "Injured Reserve"
+},
+"3069448": {
+"back": "2026-12-10",
+"note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+"status": "Injured Reserve"
+},
+"3096217": {
+"back": "2026-12-21",
+"note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
 "status": "Injured Reserve"
 },
 "3096237": {
@@ -914,6 +870,11 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
+"3114777": {
+"back": "2027-01-02",
+"note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday.",
+"status": "Injured Reserve"
+},
 "3149633": {
 "back": "2026-12-15",
 "note": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports.",
@@ -929,6 +890,11 @@
 "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
 "status": "Injured Reserve"
 },
+"3151297": {
+"back": "2027-09-15",
+"note": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
+"status": "Injured Reserve"
+},
 "3735": {
 "back": "2026-12-12",
 "note": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
@@ -941,7 +907,7 @@
 },
 "3900240": {
 "back": "2026-12-10",
-"note": "out",
+"note": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor.",
 "status": "Out"
 },
 "3904177": {
@@ -1030,8 +996,8 @@
 "status": "Day-To-Day"
 },
 "4233566": {
-"back": "2026-12-10",
-"note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday.",
+"back": "2026-12-26",
+"note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
 },
 "4233576": {
@@ -1054,6 +1020,11 @@
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
+"4233890": {
+"back": "2026-12-12",
+"note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
+"status": "Injured Reserve"
+},
 "4268771": {
 "back": "2026-12-09",
 "note": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1.",
@@ -1072,6 +1043,11 @@
 "4352803": {
 "back": "2026-12-07",
 "note": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
+"status": "Injured Reserve"
+},
+"4352804": {
+"back": "2026-12-27",
+"note": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
 "status": "Injured Reserve"
 },
 "4378656": {
@@ -1094,9 +1070,19 @@
 "note": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
 "status": "Injured Reserve"
 },
+"4565275": {
+"back": "2026-12-08",
+"note": "ir",
+"status": "Injured Reserve"
+},
 "4587588": {
 "back": "2026-12-27",
 "note": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
+"status": "Injured Reserve"
+},
+"4587854": {
+"back": "2027-04-08",
+"note": "ir",
 "status": "Injured Reserve"
 },
 "4587904": {
@@ -1254,6 +1240,11 @@
 "note": "Lombardi will miss some time due to a concussion, the team announced Saturday.",
 "status": "Out"
 },
+"5188490": {
+"back": "2027-02-13",
+"note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
+"status": "Injured Reserve"
+},
 "5206642": {
 "back": "2027-01-02",
 "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's",
@@ -1321,6 +1312,16 @@
 },
 "5657": {
 "back": "2026-12-20",
+"note": "ir",
+"status": "Injured Reserve"
+},
+"5828": {
+"back": "2027-03-11",
+"note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Con",
+"status": "Injured Reserve"
+},
+"5833": {
+"back": "2027-01-02",
 "note": "ir",
 "status": "Injured Reserve"
 }
