@@ -634,7 +634,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-07T15:00:18Z",
-   "seen": "2026-12-07T15:40:06Z"
+   "seen": "2026-12-07T15:46:22Z"
+  },
+  {
+   "k": "2026-12-07|5e9b38da8447",
+   "at": "2026-12-07T15:46:21Z",
+   "title": "Fantasy GM",
+   "text": "Samoskevich joined SEA PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-07T15:46:21Z",
+   "seen": "2026-12-07T15:46:21Z"
   }
  ],
  "sent": {
