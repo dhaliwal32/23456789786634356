@@ -635,6 +635,18 @@
    "via": "urgent",
    "sent_at": "2026-12-06T23:34:13Z",
    "seen": "2026-12-07T00:54:13Z"
+  },
+  {
+   "k": "2026-12-07|weekly-10",
+   "at": "2026-12-07T15:00:18Z",
+   "title": "Fantasy GM",
+   "text": "Week 10: you 419, Baltej's 532 (lost by 113). App was 2% off on your players.",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-07T15:00:18Z",
+   "seen": "2026-12-07T15:00:18Z"
   }
  ],
  "sent": {
