@@ -152,6 +152,11 @@
 "now": "2027-01-18",
 "was": "2026-12-06"
 },
+"3648008": {
+"d": "2026-12-08",
+"k": "new",
+"now": "2026-12-09"
+},
 "3648015": {
 "d": "2026-12-06",
 "k": "back",
@@ -388,7 +393,7 @@
 "4697399": {
 "d": "2026-12-07",
 "k": "dtd",
-"nd": "2026-12-02",
+"nd": "2026-12-08",
 "now": "2026-12-08",
 "was": "Out"
 },
@@ -853,6 +858,11 @@
 "note": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
 "status": "Injured Reserve"
 },
+"3648008": {
+"back": "2026-12-09",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3735": {
 "back": "2026-12-12",
 "note": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
@@ -1070,7 +1080,7 @@
 },
 "4697399": {
 "back": "2026-12-08",
-"note": "day-to-day",
+"note": "Guhle (upper body) is considered a game-time decision for Tuesday's home game against the Golden Knights, per Marco D'Amico of BPM Sports.",
 "status": "Day-To-Day"
 },
 "4697404": {
