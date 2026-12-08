@@ -100,11 +100,9 @@
 "was": "2026-12-03"
 },
 "3042081": {
-"d": "2026-12-07",
-"k": "dtd",
-"nd": "2026-12-06",
-"now": "2026-12-08",
-"was": "Out"
+"d": "2026-12-08",
+"k": "back",
+"was": ""
 },
 "3042085": {
 "d": "2026-12-06",
@@ -403,6 +401,7 @@
 "4697405": {
 "d": "2026-12-07",
 "k": "dtd",
+"nd": "2026-12-08",
 "now": "2026-12-08",
 "was": "Out"
 },
@@ -778,11 +777,6 @@
 "note": "Mantha (neck) is expected to miss about one month after undergoing surgery, per Kristy Flannery of The Hockey News.",
 "status": "Injured Reserve"
 },
-"3042081": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "3042085": {
 "back": "2026-12-27",
 "note": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
@@ -1085,7 +1079,7 @@
 },
 "4697405": {
 "back": "2026-12-08",
-"note": "day-to-day",
+"note": "Lapierre (lower body) is considered a game-time decision for Tuesday's home clash against the Blackhawks, per Penguins' studio host Dan Potash.",
 "status": "Day-To-Day"
 },
 "4712021": {
