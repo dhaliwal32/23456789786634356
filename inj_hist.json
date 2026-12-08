@@ -58,10 +58,10 @@
 "was": "2026-12-03"
 },
 "2976850": {
-"d": "2026-12-05",
+"d": "2026-12-08",
 "k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-08",
+"now": "2026-12-12",
 "was": "2026-11-25"
 },
 "2976851": {
@@ -475,9 +475,9 @@
 "was": "Out"
 },
 "4697404": {
-"d": "2026-12-02",
+"d": "2026-12-08",
 "k": "later",
-"now": "2026-12-08",
+"now": "2026-12-12",
 "was": "2026-11-27"
 },
 "4697405": {
@@ -702,6 +702,12 @@
 "now": "2026-12-10",
 "was": "Out"
 },
+"5216907": {
+"d": "2026-12-08",
+"k": "later",
+"now": "2026-12-29",
+"was": "2026-12-08"
+},
 "5238086": {
 "d": "2026-12-04",
 "k": "back",
@@ -793,7 +799,7 @@
 "status": "Injured Reserve"
 },
 "2976850": {
-"back": "2026-12-08",
+"back": "2026-12-12",
 "note": "Maatta (upper body) is expected to miss Saturday's game against Philadelphia, per Michael Russo of The Athletic.",
 "status": "Injured Reserve"
 },
@@ -1078,7 +1084,7 @@
 "status": "Day-To-Day"
 },
 "4697404": {
-"back": "2026-12-08",
+"back": "2026-12-12",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -1228,7 +1234,7 @@
 "status": "Day-To-Day"
 },
 "5216907": {
-"back": "2026-12-08",
+"back": "2026-12-29",
 "note": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
 "status": "Injured Reserve"
 },
