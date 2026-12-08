@@ -128,6 +128,7 @@
 "3114770": {
 "d": "2026-12-05",
 "k": "later",
+"nd": "2026-12-08",
 "now": "2026-12-10",
 "was": "2026-11-25"
 },
@@ -215,6 +216,11 @@
 "nd": "2026-12-05",
 "now": "2026-12-10",
 "was": "Out"
+},
+"3941974": {
+"d": "2026-12-08",
+"k": "news",
+"nd": "2026-12-08"
 },
 "3942043": {
 "d": "2026-12-04",
@@ -314,6 +320,7 @@
 "4233648": {
 "d": "2026-12-06",
 "k": "dtd",
+"nd": "2026-12-08",
 "now": "2026-12-10",
 "was": "Out"
 },
@@ -824,7 +831,7 @@
 },
 "3114770": {
 "back": "2026-12-10",
-"note": "ir",
+"note": "Schmaltz (lower body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
 "status": "Injured Reserve"
 },
 "3114777": {
@@ -899,7 +906,7 @@
 },
 "3941974": {
 "back": "2026-12-10",
-"note": "Marino (upper body) likely won't return during Utah's four-game road trip, per Brogan Houston of the Deseret News on Monday.",
+"note": "Marino (upper body) is still considered day-to-day, according to Brogan Houston of the Deseret News on Tuesday.",
 "status": "Injured Reserve"
 },
 "3942043": {
@@ -984,7 +991,7 @@
 },
 "4233648": {
 "back": "2026-12-10",
-"note": "day-to-day",
+"note": "Yamamoto, in addition to battling an illness, is also being hampered by an undisclosed injury, Brogan Houston of the Deseret News reports Tuesday.",
 "status": "Day-To-Day"
 },
 "4233720": {
