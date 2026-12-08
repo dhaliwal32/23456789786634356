@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-11-30|4d147f465a43",
-   "at": "2026-11-30T23:16:01Z",
-   "title": "Fantasy GM",
-   "text": "Skinner not confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-11-30T23:16:01Z",
-   "seen": "2026-12-01T00:12:45Z"
-  },
-  {
-   "k": "2026-11-30|dc92806a5fc3",
-   "at": "2026-12-01T00:18:46Z",
-   "title": "Fantasy GM",
-   "text": "Skinner confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-01T00:18:46Z",
-   "seen": "2026-12-01T00:24:45Z"
-  },
-  {
    "k": "2026-12-01|438130ea3a5f",
    "at": "2026-12-01T15:11:22Z",
    "title": "Fantasy GM",
@@ -611,6 +587,18 @@
    "via": "urgent",
    "sent_at": "2026-12-07T22:55:03Z",
    "seen": "2026-12-07T22:55:03Z"
+  },
+  {
+   "k": "2026-12-07|ada87e434db5",
+   "at": "2026-12-08T01:48:20Z",
+   "title": "Fantasy GM",
+   "text": "Protas left Tuch's line (WSH)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-08T01:48:20Z",
+   "seen": "2026-12-08T01:48:20Z"
   }
  ],
  "sent": {
