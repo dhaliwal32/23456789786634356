@@ -169,6 +169,7 @@
 "3652598": {
 "d": "2026-12-08",
 "k": "new",
+"nd": "2026-12-08",
 "now": "2026-12-10"
 },
 "3735": {
@@ -413,11 +414,9 @@
 "was": ""
 },
 "4697399": {
-"d": "2026-12-07",
-"k": "dtd",
-"nd": "2026-12-08",
-"now": "2026-12-08",
-"was": "Out"
+"d": "2026-12-08",
+"k": "back",
+"was": "2026-12-08"
 },
 "4697404": {
 "d": "2026-12-08",
@@ -883,7 +882,7 @@
 },
 "3652598": {
 "back": "2026-12-10",
-"note": "out",
+"note": "Iafallo (undisclosed) won't play Tuesday versus the Flyers, Ken Wiebe of The Winnipeg Free Press reports.",
 "status": "Out"
 },
 "3735": {
@@ -1095,11 +1094,6 @@
 "back": "2026-12-17",
 "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
 "status": "Injured Reserve"
-},
-"4697399": {
-"back": "2026-12-08",
-"note": "Guhle (upper body) is considered a game-time decision for Tuesday's home game against the Golden Knights, per Marco D'Amico of BPM Sports.",
-"status": "Day-To-Day"
 },
 "4697404": {
 "back": "2026-12-12",
