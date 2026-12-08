@@ -70,7 +70,7 @@
 "3025535": {
 "d": "2026-12-08",
 "k": "later",
-"nd": "2026-12-07",
+"nd": "2026-12-08",
 "now": "2027-01-12",
 "was": "2026-12-09"
 },
@@ -605,7 +605,7 @@
 "5173500": {
 "d": "2026-12-05",
 "k": "later",
-"nd": "2026-12-05",
+"nd": "2026-12-08",
 "now": "2026-12-12",
 "was": "2026-12-07"
 },
@@ -767,8 +767,8 @@
 },
 "3025535": {
 "back": "2027-01-12",
-"note": "out",
-"status": "Out"
+"note": "Pesce (throat) was placed on injured reserve Tuesday.",
+"status": "Injured Reserve"
 },
 "3041969": {
 "back": "2027-02-13",
@@ -1207,7 +1207,7 @@
 },
 "5173500": {
 "back": "2026-12-12",
-"note": "ir",
+"note": "Lombardi (concussion) was placed on injured reserve Tuesday.",
 "status": "Injured Reserve"
 },
 "5188490": {
