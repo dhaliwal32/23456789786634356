@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-01|rw258|date|2517899|2027-01-09|2027-01-30",
-   "at": "2026-12-01T18:48:48Z",
-   "title": "Fantasy GM",
-   "text": "Andersen return moved to Jan 30 (was Jan 9)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-01T18:48:48Z",
-   "seen": "2026-12-01T18:48:48Z"
-  },
-  {
    "k": "2026-12-01|5a88a75e45ea",
    "at": "2026-12-01T19:41:02Z",
    "title": "Fantasy GM",
@@ -598,7 +586,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-08T16:26:48Z",
-   "seen": "2026-12-08T18:45:57Z"
+   "seen": "2026-12-08T18:52:00Z"
   },
   {
    "k": "2026-12-08|7122c8e5ec8e",
@@ -610,7 +598,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-08T18:45:57Z",
-   "seen": "2026-12-08T18:45:57Z"
+   "seen": "2026-12-08T18:52:00Z"
   },
   {
    "k": "2026-12-08|bca9f5130eff",
