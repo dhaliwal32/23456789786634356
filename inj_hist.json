@@ -223,11 +223,6 @@
 "now": "2026-12-09",
 "was": "2026-12-01"
 },
-"3942866": {
-"d": "2026-12-05",
-"k": "back",
-"was": "2026-12-07"
-},
 "4024950": {
 "d": "2026-12-07",
 "k": "later",
@@ -897,6 +892,11 @@
 "3942714": {
 "back": "2026-12-09",
 "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer",
+"status": "Injured Reserve"
+},
+"3942866": {
+"back": "2026-12-26",
+"note": "ir",
 "status": "Injured Reserve"
 },
 "4024868": {
