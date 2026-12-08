@@ -467,7 +467,7 @@
 "4874744": {
 "d": "2026-12-01",
 "k": "later",
-"nd": "2026-12-01",
+"nd": "2026-12-08",
 "now": "2026-12-27",
 "was": "2026-11-27"
 },
@@ -891,8 +891,8 @@
 },
 "3904188": {
 "back": "2026-12-26",
-"note": "Trenin (lower body) will be out for a while, according to Michael Russo of The Athletic on Tuesday.",
-"status": "Out"
+"note": "ir",
+"status": "Injured Reserve"
 },
 "3939716": {
 "back": "2026-12-20",
@@ -1121,7 +1121,7 @@
 },
 "4874744": {
 "back": "2026-12-27",
-"note": "L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denv",
+"note": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
 "status": "Injured Reserve"
 },
 "4895527": {
@@ -1275,7 +1275,7 @@
 "status": "Injured Reserve"
 },
 "5545": {
-"back": "2026-12-08",
+"back": "",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
