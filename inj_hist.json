@@ -70,10 +70,9 @@
 "was": "2026-12-09"
 },
 "3025616": {
-"d": "2026-12-06",
-"k": "dtd",
-"now": "2026-12-08",
-"was": "Out"
+"d": "2026-12-08",
+"k": "back",
+"was": "2026-12-08"
 },
 "3026526": {
 "d": "2026-12-01",
@@ -321,9 +320,9 @@
 },
 "4233720": {
 "d": "2026-12-08",
-"k": "dtd",
-"now": "2026-12-08",
-"was": "Out"
+"k": "later",
+"now": "2026-12-15",
+"was": "2026-12-08"
 },
 "4268771": {
 "d": "2026-12-03",
@@ -760,11 +759,6 @@
 "note": "out",
 "status": "Out"
 },
-"3025616": {
-"back": "2026-12-08",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "3041969": {
 "back": "2027-02-13",
 "note": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
@@ -1001,9 +995,9 @@
 "status": "Day-To-Day"
 },
 "4233720": {
-"back": "2026-12-08",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-15",
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4233890": {
 "back": "2026-12-12",
