@@ -18,6 +18,11 @@
 "now": "2026-12-15",
 "was": "2026-12-03"
 },
+"2562622": {
+"d": "2026-12-08",
+"k": "back",
+"was": "2026-12-08"
+},
 "2563060": {
 "d": "2026-12-08",
 "k": "dtd",
@@ -698,11 +703,6 @@
 "note": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
 "status": "Injured Reserve"
 },
-"2562622": {
-"back": "2026-12-08",
-"note": "ir",
-"status": "Injured Reserve"
-},
 "2563060": {
 "back": "2026-12-10",
 "note": "day-to-day",
@@ -1140,8 +1140,8 @@
 },
 "5080148": {
 "back": "2026-12-12",
-"note": "Korchinski (upper body) was placed on injured reserve Monday.",
-"status": "Out"
+"note": "ir",
+"status": "Injured Reserve"
 },
 "5080155": {
 "back": "2027-03-30",
