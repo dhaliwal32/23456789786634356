@@ -351,9 +351,9 @@
 "was": "2026-12-04"
 },
 "4419778": {
-"d": "2026-12-03",
+"d": "2026-12-08",
 "k": "later",
-"now": "2026-12-19",
+"now": "2026-12-29",
 "was": "2026-12-03"
 },
 "4565225": {
@@ -634,16 +634,21 @@
 "was": ""
 },
 "5342529": {
-"d": "2026-12-06",
-"k": "dtd",
+"d": "2026-12-08",
+"k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-09",
-"was": "Out"
+"now": "2026-12-12",
+"was": "2026-12-09"
 },
 "5428": {
 "d": "2026-12-03",
 "k": "back",
 "was": ""
+},
+"5488": {
+"d": "2026-12-08",
+"k": "new",
+"now": "2026-12-09"
 },
 "5509": {
 "d": "2026-12-03",
@@ -1019,7 +1024,7 @@
 "status": "Injured Reserve"
 },
 "4419778": {
-"back": "2026-12-19",
+"back": "2026-12-29",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -1234,8 +1239,13 @@
 "status": "Injured Reserve"
 },
 "5342529": {
+"back": "2026-12-12",
+"note": "ir",
+"status": "Injured Reserve"
+},
+"5488": {
 "back": "2026-12-09",
-"note": "day-to-day",
+"note": "Ekman-Larsson is day-to-day with an upper-body injury ahead of Wednesday's clash with Dallas, David Alter of The Hockey News reports.",
 "status": "Day-To-Day"
 },
 "5509": {
