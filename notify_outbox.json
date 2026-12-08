@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-01|438130ea3a5f",
-   "at": "2026-12-01T15:11:22Z",
-   "title": "Fantasy GM",
-   "text": "Michkov joined PHI PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-01T15:11:22Z",
-   "seen": "2026-12-01T15:11:22Z"
-  },
-  {
    "k": "2026-12-01|c0d3b02539c1",
    "at": "2026-12-01T15:46:55Z",
    "title": "Fantasy GM",
@@ -599,6 +587,18 @@
    "via": "urgent",
    "sent_at": "2026-12-08T01:48:20Z",
    "seen": "2026-12-08T01:48:20Z"
+  },
+  {
+   "k": "2026-12-08|f746e33eea7e",
+   "at": "2026-12-08T15:17:35Z",
+   "title": "Fantasy GM",
+   "text": "James joined Guentzel's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-08T15:17:35Z",
+   "seen": "2026-12-08T15:17:35Z"
   }
  ],
  "sent": {
