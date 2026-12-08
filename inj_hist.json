@@ -554,11 +554,9 @@
 "was": "2026-12-01"
 },
 "5080227": {
-"d": "2026-12-07",
-"k": "dtd",
-"nd": "2026-12-07",
-"now": "2026-12-08",
-"was": "Out"
+"d": "2026-12-08",
+"k": "back",
+"was": ""
 },
 "5136696": {
 "d": "2026-12-08",
@@ -1177,11 +1175,6 @@
 "back": "2027-02-12",
 "note": "ir",
 "status": "Injured Reserve"
-},
-"5080227": {
-"back": "",
-"note": "The Blackhawks announced Monday that Greene is still dealing with an illness but will travel with the team ahead of Tuesday's game against Pittsburgh, Tracey My",
-"status": "Day-To-Day"
 },
 "5080232": {
 "back": "2027-01-25",
