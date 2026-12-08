@@ -1,170 +1,170 @@
 {
  "version": "combo-v1",
- "asof": "2026-12-06T19:27:38Z",
+ "asof": "2026-12-08T01:14:19Z",
  "data": {
   "from": "2026-09-29",
-  "to": "2026-12-05",
-  "records": 34237
+  "to": "2026-12-07",
+  "records": 34764
  },
  "groups": {
   "F": {
    "pick": "ai",
-   "why": "smallest average miss per game (4.602 pts)",
+   "why": "smallest average miss per game (4.592 pts)",
    "w": {
     "espn": 0.0,
     "gm": 0.0,
     "ai": 1.0
    },
    "bias": 0.0,
-   "games": 8851,
+   "games": 8939,
    "tests": {
     "half": {
-     "n": 7929,
-     "mae": 4.606,
-     "rmse": 6.06,
-     "bias": -0.059
+     "n": 8017,
+     "mae": 4.596,
+     "rmse": 6.048,
+     "bias": -0.056
     },
     "ai": {
-     "n": 7929,
-     "mae": 4.602,
-     "rmse": 6.063,
-     "bias": -0.074
+     "n": 8017,
+     "mae": 4.592,
+     "rmse": 6.051,
+     "bias": -0.07
     },
     "gm": {
-     "n": 7929,
-     "mae": 4.622,
-     "rmse": 6.071,
-     "bias": -0.044
+     "n": 8017,
+     "mae": 4.612,
+     "rmse": 6.059,
+     "bias": -0.041
     },
     "espn": {
-     "n": 7929,
-     "mae": 4.769,
-     "rmse": 6.228,
-     "bias": 0.162
+     "n": 8017,
+     "mae": 4.76,
+     "rmse": 6.216,
+     "bias": 0.165
     },
     "mix": {
-     "n": 7929,
-     "mae": 4.604,
-     "rmse": 6.062,
-     "bias": -0.073
+     "n": 8017,
+     "mae": 4.594,
+     "rmse": 6.05,
+     "bias": -0.07
     }
    }
   },
   "D": {
    "pick": "ai",
-   "why": "smallest average miss per game (3.645 pts)",
+   "why": "smallest average miss per game (3.653 pts)",
    "w": {
     "espn": 0.0,
     "gm": 0.0,
     "ai": 1.0
    },
    "bias": 0.0,
-   "games": 4568,
+   "games": 4615,
    "tests": {
     "half": {
-     "n": 4103,
-     "mae": 3.651,
-     "rmse": 4.854,
-     "bias": -0.008
+     "n": 4150,
+     "mae": 3.659,
+     "rmse": 4.872,
+     "bias": -0.013
     },
     "ai": {
-     "n": 4103,
-     "mae": 3.645,
-     "rmse": 4.858,
-     "bias": -0.017
+     "n": 4150,
+     "mae": 3.653,
+     "rmse": 4.876,
+     "bias": -0.021
     },
     "gm": {
-     "n": 4103,
-     "mae": 3.673,
-     "rmse": 4.871,
-     "bias": 0.0
+     "n": 4150,
+     "mae": 3.681,
+     "rmse": 4.889,
+     "bias": -0.006
     },
     "espn": {
-     "n": 4103,
-     "mae": 3.842,
-     "rmse": 5.045,
-     "bias": 0.159
+     "n": 4150,
+     "mae": 3.848,
+     "rmse": 5.059,
+     "bias": 0.155
     },
     "mix": {
-     "n": 4103,
-     "mae": 3.645,
-     "rmse": 4.858,
-     "bias": -0.016
+     "n": 4150,
+     "mae": 3.653,
+     "rmse": 4.876,
+     "bias": -0.02
     }
    }
   },
   "G": {
    "pick": "half",
-   "why": "smallest average miss per game (6.462 pts)",
+   "why": "smallest average miss per game (6.463 pts)",
    "w": {
     "espn": 0.0,
     "gm": 0.5,
     "ai": 0.5
    },
    "bias": 0.0,
-   "games": 944,
+   "games": 958,
    "tests": {
     "half": {
-     "n": 841,
-     "mae": 6.462,
-     "rmse": 8.169,
-     "bias": 0.432
+     "n": 855,
+     "mae": 6.463,
+     "rmse": 8.157,
+     "bias": 0.386
     },
     "ai": {
-     "n": 841,
-     "mae": 6.479,
-     "rmse": 8.191,
-     "bias": 0.529
+     "n": 855,
+     "mae": 6.48,
+     "rmse": 8.178,
+     "bias": 0.48
     },
     "gm": {
-     "n": 841,
+     "n": 855,
      "mae": 6.466,
-     "rmse": 8.168,
-     "bias": 0.335
+     "rmse": 8.157,
+     "bias": 0.292
     },
     "espn": {
-     "n": 841,
+     "n": 855,
      "mae": 6.739,
-     "rmse": 8.503,
-     "bias": 0.577
+     "rmse": 8.49,
+     "bias": 0.521
     },
     "mix": {
-     "n": 841,
+     "n": 855,
      "mae": 6.471,
-     "rmse": 8.172,
-     "bias": 0.354
+     "rmse": 8.16,
+     "bias": 0.31
     }
    }
   }
  },
  "gstart": {
   "use": false,
-  "a": 1.4328,
-  "b": 0.3325,
-  "n": 3398,
-  "brier_ai": 0.1116,
-  "brier_new": 0.1109,
+  "a": 1.4114,
+  "b": 0.317,
+  "n": 3456,
+  "brier_ai": 0.1127,
+  "brier_new": 0.1123,
   "se": 0.001
  },
  "gs_df": {
   "use": true,
-  "rows": 154741,
-  "n": 148082,
-  "brier_old": 0.2343,
-  "brier_new": 0.1052,
+  "rows": 158576,
+  "n": 151917,
+  "brier_old": 0.2345,
+  "brier_new": 0.1072,
   "se": 0.0005,
   "likely": 0.99,
   "unc": [
-   0.2539,
-   0.7055,
-   0.9249,
-   -0.493
+   0.2484,
+   0.6943,
+   0.9455,
+   -0.4927
   ],
   "other": [
-   -0.1057,
-   1.2436,
-   -1.2337,
-   0.1227
+   -0.1496,
+   1.1949,
+   -1.2305,
+   0.1141
   ]
  }
 }
