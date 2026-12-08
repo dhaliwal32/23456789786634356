@@ -598,7 +598,31 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-08T16:26:48Z",
-   "seen": "2026-12-08T18:39:58Z"
+   "seen": "2026-12-08T18:45:57Z"
+  },
+  {
+   "k": "2026-12-08|7122c8e5ec8e",
+   "at": "2026-12-08T18:45:57Z",
+   "title": "Fantasy GM",
+   "text": "Skinner not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-08T18:45:57Z",
+   "seen": "2026-12-08T18:45:57Z"
+  },
+  {
+   "k": "2026-12-08|bca9f5130eff",
+   "at": "2026-12-08T18:46:22Z",
+   "title": "Fantasy GM",
+   "text": "Bowman left Eichel's line (VGK)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-08T18:46:22Z",
+   "seen": "2026-12-08T18:46:22Z"
   }
  ],
  "sent": {
