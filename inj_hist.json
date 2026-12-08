@@ -78,11 +78,11 @@
 "was": "2026-12-15"
 },
 "3025535": {
-"d": "2026-12-07",
-"k": "later",
+"d": "2026-12-08",
+"k": "dtd",
 "nd": "2026-12-07",
 "now": "2026-12-09",
-"was": "2026-12-07"
+"was": "Out"
 },
 "3025616": {
 "d": "2026-12-06",
@@ -108,11 +108,11 @@
 "was": "2027-04-10"
 },
 "3042019": {
-"d": "2026-12-06",
-"k": "later",
+"d": "2026-12-08",
+"k": "dtd",
 "nd": "2026-12-06",
 "now": "2026-12-10",
-"was": "2026-12-04"
+"was": "Out"
 },
 "3042037": {
 "d": "2026-12-08",
@@ -227,11 +227,11 @@
 "was": "2026-12-03"
 },
 "3900240": {
-"d": "2026-12-07",
-"k": "later",
+"d": "2026-12-08",
+"k": "dtd",
 "nd": "2026-12-07",
 "now": "2026-12-10",
-"was": "2026-12-07"
+"was": "Out"
 },
 "3904175": {
 "d": "2026-12-02",
@@ -296,10 +296,10 @@
 "was": "2026-12-01"
 },
 "4024968": {
-"d": "2026-12-07",
-"k": "later",
+"d": "2026-12-08",
+"k": "dtd",
 "now": "2026-12-10",
-"was": "2026-12-07"
+"was": "Out"
 },
 "4062251": {
 "d": "2026-12-04",
@@ -328,9 +328,10 @@
 "was": "2026-12-04"
 },
 "4233568": {
-"d": "2026-12-07",
-"k": "new",
-"now": "2026-12-09"
+"d": "2026-12-08",
+"k": "dtd",
+"now": "2026-12-09",
+"was": "Out"
 },
 "4233575": {
 "d": "2026-12-05",
@@ -368,9 +369,10 @@
 "was": "Out"
 },
 "4233720": {
-"d": "2026-12-07",
-"k": "new",
-"now": "2026-12-08"
+"d": "2026-12-08",
+"k": "dtd",
+"now": "2026-12-08",
+"was": "Out"
 },
 "4233890": {
 "d": "2026-12-08",
@@ -520,11 +522,11 @@
 "was": "2026-12-06"
 },
 "4874736": {
-"d": "2026-12-07",
-"k": "later",
+"d": "2026-12-08",
+"k": "dtd",
 "nd": "2026-12-07",
 "now": "2026-12-08",
-"was": "2026-12-07"
+"was": "Out"
 },
 "4874744": {
 "d": "2026-12-01",
@@ -555,6 +557,12 @@
 "k": "new",
 "nd": "2026-12-06",
 "now": "2026-12-08"
+},
+"5048894": {
+"d": "2026-12-08",
+"k": "later",
+"now": "2026-12-10",
+"was": "2026-12-08"
 },
 "5075840": {
 "d": "2026-12-08",
@@ -801,8 +809,8 @@
 },
 "3025535": {
 "back": "2026-12-09",
-"note": "Pesce (throat) won't play against the Rangers on Monday.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3025616": {
 "back": "2026-12-08",
@@ -821,8 +829,8 @@
 },
 "3042019": {
 "back": "2026-12-10",
-"note": "Pulock (shoulder) will not return in Monday's home clash against the Avalanche, per Andrew Gross of Newsday.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3042081": {
 "back": "2026-12-08",
@@ -881,8 +889,8 @@
 },
 "3900240": {
 "back": "2026-12-10",
-"note": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3904177": {
 "back": "2026-12-14",
@@ -946,8 +954,8 @@
 },
 "4024968": {
 "back": "2026-12-10",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4031645": {
 "back": "2027-03-21",
@@ -976,8 +984,8 @@
 },
 "4233568": {
 "back": "2026-12-09",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233576": {
 "back": "2026-12-15",
@@ -1001,8 +1009,8 @@
 },
 "4233720": {
 "back": "2026-12-08",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4268771": {
 "back": "2026-12-09",
@@ -1096,8 +1104,8 @@
 },
 "4874736": {
 "back": "2026-12-08",
-"note": "Svechkov (lower body) won't play against the Islanders on Monday, according to Corey Masisak of The Denver Post.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4874744": {
 "back": "2026-12-27",
@@ -1115,7 +1123,7 @@
 "status": "Day-To-Day"
 },
 "5048894": {
-"back": "2026-12-08",
+"back": "2026-12-10",
 "note": "ir",
 "status": "Injured Reserve"
 },
