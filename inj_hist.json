@@ -23,6 +23,11 @@
 "k": "back",
 "was": "2026-12-08"
 },
+"2562637": {
+"d": "2026-12-08",
+"k": "new",
+"now": "2026-12-11"
+},
 "2563060": {
 "d": "2026-12-08",
 "k": "dtd",
@@ -58,7 +63,7 @@
 "3024798": {
 "d": "2026-12-05",
 "k": "sooner",
-"nd": "2026-12-02",
+"nd": "2026-12-08",
 "now": "2026-12-10",
 "was": "2026-12-15"
 },
@@ -719,6 +724,11 @@
 "note": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
 "status": "Injured Reserve"
 },
+"2562637": {
+"back": "2026-12-11",
+"note": "ir-nr",
+"status": "Injured Reserve"
+},
 "2563060": {
 "back": "2026-12-10",
 "note": "day-to-day",
@@ -756,7 +766,7 @@
 },
 "3024798": {
 "back": "2026-12-10",
-"note": "Schmidt (upper body) was skating in a regular sweater ahead of Wednesday's matchup with Winnipeg, Brogan Houston of the Deseret News reports.",
+"note": "Schmidt (upper body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
 "status": "Injured Reserve"
 },
 "3025535": {
