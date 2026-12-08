@@ -702,11 +702,11 @@
 "was": "2026-12-04"
 },
 "5216860": {
-"d": "2026-12-07",
-"k": "dtd",
+"d": "2026-12-08",
+"k": "later",
 "nd": "2026-12-08",
-"now": "2026-12-08",
-"was": "Out"
+"now": "2026-12-10",
+"was": "2026-12-08"
 },
 "5216877": {
 "d": "2026-12-02",
@@ -1236,7 +1236,7 @@
 "status": "Injured Reserve"
 },
 "5216860": {
-"back": "2026-12-08",
+"back": "2026-12-10",
 "note": "Demidov (undisclosed) is considered a game-time decision for Tuesday's home clash against the Golden Knights, per Marco D'Amico of BPM Sports.",
 "status": "Day-To-Day"
 },
