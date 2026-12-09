@@ -16,11 +16,11 @@
 "now": "2026-12-11"
 },
 "2563060": {
-"d": "2026-12-08",
-"k": "dtd",
-"nd": "2026-12-07",
-"now": "2026-12-10",
-"was": "Out"
+"d": "2026-12-09",
+"k": "later",
+"nd": "2026-12-09",
+"now": "2026-12-12",
+"was": "2026-12-10"
 },
 "2590829": {
 "d": "2026-12-08",
@@ -190,10 +190,9 @@
 "nd": "2026-12-05"
 },
 "3904178": {
-"d": "2026-12-07",
-"k": "later",
-"now": "2026-12-10",
-"was": "2026-12-02"
+"d": "2026-12-09",
+"k": "back",
+"was": ""
 },
 "3904188": {
 "d": "2026-12-08",
@@ -210,11 +209,11 @@
 "was": "2026-12-12"
 },
 "3941973": {
-"d": "2026-12-08",
-"k": "dtd",
-"nd": "2026-12-05",
-"now": "2026-12-10",
-"was": "Out"
+"d": "2026-12-09",
+"k": "later",
+"nd": "2026-12-09",
+"now": "2026-12-12",
+"was": "2026-12-10"
 },
 "3941974": {
 "d": "2026-12-08",
@@ -746,9 +745,9 @@
 "status": "Injured Reserve"
 },
 "2563060": {
-"back": "2026-12-10",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-12",
+"note": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
+"status": "Out"
 },
 "2590829": {
 "back": "2026-12-27",
@@ -925,11 +924,6 @@
 "note": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
 "status": "Out"
 },
-"3904178": {
-"back": "",
-"note": "ir",
-"status": "Injured Reserve"
-},
 "3904188": {
 "back": "2026-12-26",
 "note": "ir",
@@ -941,9 +935,9 @@
 "status": "Injured Reserve"
 },
 "3941973": {
-"back": "2026-12-10",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-12",
+"note": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
+"status": "Out"
 },
 "3941974": {
 "back": "2026-12-10",
