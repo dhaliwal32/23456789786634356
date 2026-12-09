@@ -202,9 +202,11 @@
 "was": "2027-09-15"
 },
 "3648008": {
-"d": "2026-12-08",
-"k": "new",
-"now": "2026-12-09"
+"d": "2026-12-09",
+"k": "later",
+"nd": "2026-12-09",
+"now": "2026-12-12",
+"was": "2026-12-09"
 },
 "3648015": {
 "d": "2026-12-06",
@@ -345,6 +347,7 @@
 "4233568": {
 "d": "2026-12-09",
 "k": "later",
+"nd": "2026-12-09",
 "now": "2026-12-26",
 "was": "2026-12-09"
 },
@@ -928,9 +931,9 @@
 "status": "Injured Reserve"
 },
 "3648008": {
-"back": "2026-12-09",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-12",
+"note": "Rodrigues (illness) will miss Wednesday's game against Detroit, per Amanda Stein of the Devils' official site.",
+"status": "Out"
 },
 "3652598": {
 "back": "2026-12-10",
@@ -1039,7 +1042,7 @@
 },
 "4233568": {
 "back": "2026-12-26",
-"note": "out",
+"note": "Glass (lower body) was labeled week-to-week by the Devils on Wednesday.",
 "status": "Out"
 },
 "4233576": {
