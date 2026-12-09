@@ -103,6 +103,11 @@
 "now": "2026-12-10",
 "was": "Out"
 },
+"3042054": {
+"d": "2026-12-08",
+"k": "new",
+"now": "2026-12-11"
+},
 "3042056": {
 "d": "2026-12-03",
 "k": "back",
@@ -817,6 +822,11 @@
 "back": "2026-12-17",
 "note": "Mantha (neck) is expected to miss about one month after undergoing surgery, per Kristy Flannery of The Hockey News.",
 "status": "Injured Reserve"
+},
+"3042054": {
+"back": "2026-12-11",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3042085": {
 "back": "2026-12-27",
