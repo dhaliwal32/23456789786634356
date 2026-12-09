@@ -271,10 +271,10 @@
 "was": "2026-11-25"
 },
 "4065019": {
-"d": "2026-12-07",
+"d": "2026-12-09",
 "k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-10",
+"now": "2026-12-12",
 "was": "2026-12-05"
 },
 "4197146": {
@@ -926,7 +926,7 @@
 "status": "Out"
 },
 "3904178": {
-"back": "2026-12-10",
+"back": "",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -996,7 +996,7 @@
 "status": "Injured Reserve"
 },
 "4065019": {
-"back": "2026-12-10",
+"back": "2026-12-12",
 "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
 "status": "Injured Reserve"
 },
