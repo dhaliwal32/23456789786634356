@@ -210,10 +210,10 @@
 "nd": "2026-12-08"
 },
 "3942043": {
-"d": "2026-12-04",
+"d": "2026-12-09",
 "k": "later",
 "nd": "2026-12-04",
-"now": "2026-12-09",
+"now": "2026-12-12",
 "was": "2026-12-05"
 },
 "3942459": {
@@ -224,9 +224,9 @@
 "was": "2026-12-08"
 },
 "3942714": {
-"d": "2026-12-05",
+"d": "2026-12-09",
 "k": "later",
-"now": "2026-12-09",
+"now": "2026-12-12",
 "was": "2026-12-01"
 },
 "3942866": {
@@ -328,10 +328,10 @@
 "was": "2026-12-08"
 },
 "4268771": {
-"d": "2026-12-03",
+"d": "2026-12-09",
 "k": "later",
 "nd": "2026-12-04",
-"now": "2026-12-09",
+"now": "2026-12-15",
 "was": "2026-12-03"
 },
 "4272192": {
@@ -929,7 +929,7 @@
 "status": "Injured Reserve"
 },
 "3942043": {
-"back": "2026-12-09",
+"back": "2026-12-12",
 "note": "Appleton (undisclosed) was placed on injured reserve Friday.",
 "status": "Injured Reserve"
 },
@@ -939,7 +939,7 @@
 "status": "Injured Reserve"
 },
 "3942714": {
-"back": "2026-12-09",
+"back": "2026-12-12",
 "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer",
 "status": "Injured Reserve"
 },
@@ -1024,7 +1024,7 @@
 "status": "Injured Reserve"
 },
 "4268771": {
-"back": "2026-12-09",
+"back": "2026-12-15",
 "note": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1.",
 "status": "Injured Reserve"
 },
