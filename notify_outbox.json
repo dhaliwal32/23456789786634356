@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-02|363eeff9a56f",
-   "at": "2026-12-02T18:12:32Z",
-   "title": "Fantasy GM",
-   "text": "Murashov not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-02T18:12:32Z",
-   "seen": "2026-12-03T00:58:24Z"
-  },
-  {
    "k": "2026-12-02|group328|11b08dc60b8d|322e2e04ca03",
    "at": "2026-12-03T00:30:04Z",
    "title": "Fantasy GM",
@@ -551,6 +539,18 @@
    "via": "urgent",
    "sent_at": "2026-12-09T16:34:15Z",
    "seen": "2026-12-09T16:34:15Z"
+  },
+  {
+   "k": "2026-12-09|2e5b3f4f210f",
+   "at": "2026-12-09T19:25:22Z",
+   "title": "Fantasy GM",
+   "text": "Crouse left Keller's line (UTA)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-09T19:25:22Z",
+   "seen": "2026-12-09T19:25:22Z"
   }
  ],
  "sent": {
