@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-02|00fdc997bc7f",
-   "at": "2026-12-02T15:10:03Z",
-   "title": "Fantasy GM",
-   "text": "Graf left Celebrini's line (SJ)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-02T15:10:03Z",
-   "seen": "2026-12-02T15:10:03Z"
-  },
-  {
-   "k": "2026-12-02|a688c47933ad",
-   "at": "2026-12-02T15:46:04Z",
-   "title": "Fantasy GM",
-   "text": "Laferriere joined LA PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-02T15:46:04Z",
-   "seen": "2026-12-02T15:46:04Z"
-  },
-  {
-   "k": "2026-12-02|f35d52b934e8",
-   "at": "2026-12-02T16:18:54Z",
-   "title": "Fantasy GM",
-   "text": "Martinook left Jarvis's line (CAR)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-02T16:18:54Z",
-   "seen": "2026-12-02T16:18:54Z"
-  },
-  {
    "k": "2026-12-02|363eeff9a56f",
    "at": "2026-12-02T18:12:32Z",
    "title": "Fantasy GM",
@@ -575,6 +539,18 @@
    "seen": "2026-12-09T13:38:57Z",
    "via": "morning325",
    "sent_at": "2026-12-09T14:08:15Z"
+  },
+  {
+   "k": "2026-12-09|group328|3b747dd6ff35|5458e2adf4f4|bd79734dd306|ff5da4677dad",
+   "at": "2026-12-09T16:34:15Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: EDM (Kapanen); NYI (Eklund); TB (Gourde, James)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-09T16:34:15Z",
+   "seen": "2026-12-09T16:34:15Z"
   }
  ],
  "sent": {
