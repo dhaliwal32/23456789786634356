@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-01|group328|1a18639d7192|3ea76c60a698|5863672ed228|79a0e1f5b8a0",
-   "at": "2026-12-02T03:31:51Z",
-   "title": "Fantasy GM",
-   "text": "TB line shuffle: D'Astous, Cirelli, Goncalves, O'Reilly",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-02T03:31:51Z",
-   "seen": "2026-12-02T03:31:51Z"
-  },
-  {
    "k": "2026-12-02|00fdc997bc7f",
    "at": "2026-12-02T15:10:03Z",
    "title": "Fantasy GM",
@@ -575,6 +563,16 @@
    "via": "urgent",
    "sent_at": "2026-12-08T23:51:28Z",
    "seen": "2026-12-08T23:51:28Z"
+  },
+  {
+   "k": "2026-12-09|9a561865ea76",
+   "at": "2026-12-09T13:38:57Z",
+   "title": "Fantasy GM",
+   "text": "Cuylle joined NYR PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": false,
+   "seen": "2026-12-09T13:38:57Z"
   }
  ],
  "sent": {
