@@ -571,8 +571,10 @@
    "text": "Cuylle joined NYR PP1",
    "section": "mine",
    "urgent": true,
-   "sent": false,
-   "seen": "2026-12-09T13:38:57Z"
+   "sent": true,
+   "seen": "2026-12-09T13:38:57Z",
+   "via": "morning325",
+   "sent_at": "2026-12-09T14:08:15Z"
   }
  ],
  "sent": {
