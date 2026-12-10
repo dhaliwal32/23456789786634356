@@ -490,7 +490,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T20:50:45Z"
+   "seen": "2026-12-10T21:55:31Z"
   },
   {
    "k": "2026-12-10|7122c8e5ec8e",
@@ -502,7 +502,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T20:50:45Z"
+   "seen": "2026-12-10T21:55:31Z"
   },
   {
    "k": "2026-12-10|c78da17f0c20",
@@ -526,7 +526,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T17:38:13Z",
-   "seen": "2026-12-10T20:50:45Z"
+   "seen": "2026-12-10T21:55:31Z"
   },
   {
    "k": "2026-12-10|c9d87e4d6553",
@@ -2060,6 +2060,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (1:56 PM):\ntoday: Start Skinner (53% to start); bench Silovs. +1.1"
+  },
+  {
+   "at": "2026-12-10T21:55:32Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (2:55 PM):\ntoday: Start Silovs (100% to start); bench Skinner. +6.8"
   }
  ]
 }
