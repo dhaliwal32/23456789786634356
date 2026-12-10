@@ -502,7 +502,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T17:26:15Z"
+   "seen": "2026-12-10T17:32:11Z"
   },
   {
    "k": "2026-12-10|7122c8e5ec8e",
@@ -514,7 +514,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T17:26:15Z"
+   "seen": "2026-12-10T17:32:11Z"
+  },
+  {
+   "k": "2026-12-10|c78da17f0c20",
+   "at": "2026-12-10T17:32:31Z",
+   "title": "Fantasy GM",
+   "text": "Gaudreau joined SEA PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-10T17:32:31Z",
+   "seen": "2026-12-10T17:32:31Z"
   }
  ],
  "sent": {
