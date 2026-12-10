@@ -21,9 +21,9 @@
 "was": "2026-12-08"
 },
 "2562637": {
-"d": "2026-12-08",
-"k": "new",
-"now": "2026-12-11"
+"d": "2026-12-10",
+"k": "back",
+"was": "2026-12-11"
 },
 "2563060": {
 "d": "2026-12-09",
@@ -205,6 +205,11 @@
 "now": "2026-12-20",
 "was": "2026-12-12"
 },
+"3941946": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
+},
 "3941973": {
 "d": "2026-12-09",
 "k": "later",
@@ -266,6 +271,11 @@
 "nd": "2026-11-27",
 "now": "2026-12-15",
 "was": "2026-11-25"
+},
+"4064780": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
 },
 "4065019": {
 "d": "2026-12-09",
@@ -728,11 +738,6 @@
 "note": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM repor",
 "status": "Injured Reserve"
 },
-"2562637": {
-"back": "2026-12-11",
-"note": "ir-nr",
-"status": "Injured Reserve"
-},
 "2563060": {
 "back": "2026-12-12",
 "note": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
@@ -918,6 +923,11 @@
 "note": "Capobianco (leg) won't play in the Stars' next two games, but is expected to make his return in the near future, per Robert Tiffin of NHL.com.",
 "status": "Injured Reserve"
 },
+"3941946": {
+"back": "2026-12-12",
+"note": "out",
+"status": "Out"
+},
 "3941973": {
 "back": "2026-12-12",
 "note": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
@@ -972,6 +982,11 @@
 "back": "2027-01-02",
 "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
 "status": "Injured Reserve"
+},
+"4064780": {
+"back": "2026-12-12",
+"note": "out",
+"status": "Out"
 },
 "4065019": {
 "back": "2026-12-12",
