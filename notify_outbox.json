@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-03|group328|38331908c1c0|9366b2798243",
-   "at": "2026-12-03T17:54:42Z",
-   "title": "Fantasy GM",
-   "text": "Line shuffles: CHI (Bertuzzi); SJ (Cagnoni)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T17:54:42Z",
-   "seen": "2026-12-03T17:54:42Z"
-  },
-  {
    "k": "2026-12-03|f891baf4c864",
    "at": "2026-12-03T23:39:54Z",
    "title": "Fantasy GM",
@@ -502,7 +490,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T17:50:11Z"
+   "seen": "2026-12-10T17:56:13Z"
   },
   {
    "k": "2026-12-10|7122c8e5ec8e",
@@ -514,7 +502,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T17:50:11Z"
+   "seen": "2026-12-10T17:56:13Z"
   },
   {
    "k": "2026-12-10|c78da17f0c20",
@@ -538,7 +526,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T17:38:13Z",
-   "seen": "2026-12-10T17:50:11Z"
+   "seen": "2026-12-10T17:56:13Z"
   }
  ],
  "sent": {
