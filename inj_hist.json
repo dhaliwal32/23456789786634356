@@ -106,6 +106,12 @@
 "k": "new",
 "now": "2026-12-30"
 },
+"3069448": {
+"d": "2026-12-10",
+"k": "later",
+"now": "2026-12-20",
+"was": "2026-12-10"
+},
 "3069621": {
 "d": "2026-12-09",
 "k": "new",
@@ -477,10 +483,10 @@
 "was": "2026-11-27"
 },
 "4895527": {
-"d": "2026-12-03",
+"d": "2026-12-10",
 "k": "later",
 "nd": "2026-11-25",
-"now": "2026-12-10",
+"now": "2026-12-12",
 "was": "2026-11-27"
 },
 "4996085": {
@@ -807,7 +813,7 @@
 "status": "Injured Reserve"
 },
 "3069448": {
-"back": "2026-12-10",
+"back": "2026-12-20",
 "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
 "status": "Injured Reserve"
 },
@@ -1107,7 +1113,7 @@
 "status": "Injured Reserve"
 },
 "4895527": {
-"back": "2026-12-10",
+"back": "2026-12-12",
 "note": "ir",
 "status": "Injured Reserve"
 },
