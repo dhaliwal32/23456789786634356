@@ -523,8 +523,10 @@
    "text": "Mittelstadt left Pastrnak's line (BOS)",
    "section": "mine",
    "urgent": true,
-   "sent": false,
-   "seen": "2026-12-10T13:08:54Z"
+   "sent": true,
+   "seen": "2026-12-10T13:08:54Z",
+   "via": "morning325",
+   "sent_at": "2026-12-10T14:10:28Z"
   }
  ],
  "sent": {
@@ -2022,6 +2024,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (10:03 PM):\ntomorrow: Start Sorokin (50% to start); bench Silovs (no game). +5.0"
+  },
+  {
+   "at": "2026-12-10T14:10:04Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Overnight: Autopilot set your lineup (11:00 PM):\ntomorrow: Your swap: Bench Zibanejad, Meier (no game); fill empty spots with Arvidsson, Michkov (no game). +0.0"
   }
  ]
 }
