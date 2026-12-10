@@ -527,6 +527,30 @@
    "seen": "2026-12-10T13:08:54Z",
    "via": "morning325",
    "sent_at": "2026-12-10T14:10:28Z"
+  },
+  {
+   "k": "2026-12-10|c0d3b02539c1",
+   "at": "2026-12-10T16:05:10Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-10T16:05:10Z",
+   "seen": "2026-12-10T16:05:10Z"
+  },
+  {
+   "k": "2026-12-10|7122c8e5ec8e",
+   "at": "2026-12-10T16:05:10Z",
+   "title": "Fantasy GM",
+   "text": "Skinner not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-10T16:05:10Z",
+   "seen": "2026-12-10T16:05:10Z"
   }
  ],
  "sent": {
@@ -2030,6 +2054,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Overnight: Autopilot set your lineup (11:00 PM):\ntomorrow: Your swap: Bench Zibanejad, Meier (no game); fill empty spots with Arvidsson, Michkov (no game). +0.0"
+  },
+  {
+   "at": "2026-12-10T16:05:11Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (9:05 AM):\ntoday: Start Silovs (50% to start); bench Skinner. +3.4"
   }
  ]
 }
