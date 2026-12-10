@@ -32,11 +32,6 @@
 "k": "news",
 "nd": "2026-12-08"
 },
-"2590861": {
-"d": "2026-12-10",
-"k": "back",
-"was": "2026-12-26"
-},
 "2952729": {
 "d": "2026-12-10",
 "k": "back",
@@ -211,11 +206,11 @@
 "was": "2026-12-06"
 },
 "3652598": {
-"d": "2026-12-09",
-"k": "dtd",
-"nd": "2026-12-08",
-"now": "2026-12-10",
-"was": "Out"
+"d": "2026-12-10",
+"k": "later",
+"nd": "2026-12-10",
+"now": "2026-12-12",
+"was": "2026-12-10"
 },
 "3735": {
 "d": "2026-12-06",
@@ -811,6 +806,11 @@
 "note": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
 "status": "Injured Reserve"
 },
+"2590861": {
+"back": "2026-12-26",
+"note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning",
+"status": "Injured Reserve"
+},
 "2976842": {
 "back": "2027-02-08",
 "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
@@ -897,9 +897,9 @@
 "status": "Out"
 },
 "3652598": {
-"back": "2026-12-10",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-12",
+"note": "Iafallo (lower body) will not play in Thursday's home clash against the Blackhawks, per Ken Wiebe of The Winnipeg Free Press.",
+"status": "Out"
 },
 "3735": {
 "back": "2026-12-12",
