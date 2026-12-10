@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-02|group328|11b08dc60b8d|322e2e04ca03",
-   "at": "2026-12-03T00:30:04Z",
-   "title": "Fantasy GM",
-   "text": "TB line shuffle: O'Reilly, Cirelli",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T00:30:04Z",
-   "seen": "2026-12-03T00:30:04Z"
-  },
-  {
-   "k": "2026-12-02|4d147f465a43",
-   "at": "2026-12-03T01:16:20Z",
-   "title": "Fantasy GM",
-   "text": "Skinner not confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T01:16:20Z",
-   "seen": "2026-12-03T02:07:33Z"
-  },
-  {
-   "k": "2026-12-02|dc92806a5fc3",
-   "at": "2026-12-03T02:13:32Z",
-   "title": "Fantasy GM",
-   "text": "Skinner confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T02:13:32Z",
-   "seen": "2026-12-03T02:28:35Z"
-  },
-  {
    "k": "2026-12-03|f04fc7f6e488",
    "at": "2026-12-03T16:45:45Z",
    "title": "Fantasy GM",
@@ -551,6 +515,16 @@
    "via": "urgent",
    "sent_at": "2026-12-09T19:25:22Z",
    "seen": "2026-12-09T19:25:22Z"
+  },
+  {
+   "k": "2026-12-10|3735bfa675ef",
+   "at": "2026-12-10T13:08:54Z",
+   "title": "Fantasy GM",
+   "text": "Mittelstadt left Pastrnak's line (BOS)",
+   "section": "mine",
+   "urgent": true,
+   "sent": false,
+   "seen": "2026-12-10T13:08:54Z"
   }
  ],
  "sent": {
