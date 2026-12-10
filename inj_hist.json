@@ -57,10 +57,9 @@
 "was": "2026-11-25"
 },
 "2976851": {
-"d": "2026-12-09",
-"k": "later",
-"now": "2026-12-10",
-"was": "2026-12-05"
+"d": "2026-12-10",
+"k": "back",
+"was": "2026-12-10"
 },
 "3024798": {
 "d": "2026-12-09",
@@ -93,7 +92,7 @@
 "d": "2026-12-10",
 "k": "later",
 "nd": "2026-12-10",
-"now": "2026-12-11",
+"now": "2026-12-15",
 "was": "2026-12-10"
 },
 "3042037": {
@@ -628,6 +627,11 @@
 "k": "back",
 "was": "2026-12-04"
 },
+"5149157": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
+},
 "5149183": {
 "d": "2026-12-03",
 "k": "back",
@@ -817,11 +821,6 @@
 "note": "Maatta (upper body) is expected to miss Saturday's game against Philadelphia, per Michael Russo of The Athletic.",
 "status": "Injured Reserve"
 },
-"2976851": {
-"back": "2026-12-10",
-"note": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports.",
-"status": "Injured Reserve"
-},
 "3025535": {
 "back": "2027-01-12",
 "note": "Pesce (throat) was placed on injured reserve Tuesday.",
@@ -838,8 +837,8 @@
 "status": "Injured Reserve"
 },
 "3042019": {
-"back": "2026-12-11",
-"note": "Pulock (shoulder) will not be in the lineup against Calgary on Thursday, Stefen Rosner of NHL.com reports.",
+"back": "2026-12-15",
+"note": "Pulock (shoulder) will not play in each of the Islanders' next two games, Stefen Rosner of NHL.com reports Thursday.",
 "status": "Out"
 },
 "3042054": {
@@ -1181,6 +1180,11 @@
 "back": "2027-03-23",
 "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
 "status": "Injured Reserve"
+},
+"5149157": {
+"back": "2026-12-12",
+"note": "Reinbacher is slated to miss Thursday's game against Anaheim due to an illness, Marc Antoine Godin of Radio-Canada reports.",
+"status": "Out"
 },
 "5149204": {
 "back": "2026-12-31",
