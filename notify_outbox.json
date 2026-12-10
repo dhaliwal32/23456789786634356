@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-03|f04fc7f6e488",
-   "at": "2026-12-03T16:45:45Z",
-   "title": "Fantasy GM",
-   "text": "Martinook joined Jarvis's line (CAR)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T16:45:45Z",
-   "seen": "2026-12-03T16:45:45Z"
-  },
-  {
    "k": "2026-12-03|c0d3b02539c1",
    "at": "2026-12-03T17:07:25Z",
    "title": "Fantasy GM",
@@ -538,7 +526,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T16:39:46Z"
+   "seen": "2026-12-10T16:45:52Z"
   },
   {
    "k": "2026-12-10|7122c8e5ec8e",
@@ -550,7 +538,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T16:39:46Z"
+   "seen": "2026-12-10T16:45:52Z"
   }
  ],
  "sent": {
