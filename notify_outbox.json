@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-03|f891baf4c864",
-   "at": "2026-12-03T23:39:54Z",
-   "title": "Fantasy GM",
-   "text": "Tolvanen joined NYR PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T23:39:54Z",
-   "seen": "2026-12-03T23:39:54Z"
-  },
-  {
    "k": "2026-12-03|group328|1c749f97e0b7|f8b84807ef2b",
    "at": "2026-12-03T23:56:12Z",
    "title": "Fantasy GM",
@@ -490,7 +478,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T23:39:23Z"
+   "seen": "2026-12-10T23:45:27Z"
   },
   {
    "k": "2026-12-10|7122c8e5ec8e",
@@ -502,7 +490,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T23:39:23Z"
+   "seen": "2026-12-10T23:45:27Z"
   },
   {
    "k": "2026-12-10|c78da17f0c20",
@@ -526,7 +514,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T17:38:13Z",
-   "seen": "2026-12-10T23:39:23Z"
+   "seen": "2026-12-10T23:45:27Z"
   },
   {
    "k": "2026-12-10|c9d87e4d6553",
