@@ -396,6 +396,11 @@
 "now": "2026-12-27",
 "was": "2026-12-05"
 },
+"4587904": {
+"d": "2026-12-10",
+"k": "news",
+"nd": "2026-12-10"
+},
 "4587933": {
 "d": "2026-12-04",
 "k": "later",
@@ -471,9 +476,10 @@
 "was": "Out"
 },
 "4874741": {
-"d": "2026-12-08",
-"k": "new",
-"now": "2026-12-10"
+"d": "2026-12-10",
+"k": "later",
+"now": "2026-12-22",
+"was": "2026-12-10"
 },
 "4874744": {
 "d": "2026-12-01",
@@ -486,7 +492,7 @@
 "d": "2026-12-10",
 "k": "later",
 "nd": "2026-11-25",
-"now": "2026-12-12",
+"now": "2026-12-10",
 "was": "2026-11-27"
 },
 "4996085": {
@@ -699,6 +705,11 @@
 "k": "later",
 "now": "2026-12-20",
 "was": "2026-12-06"
+},
+"5833": {
+"d": "2026-12-10",
+"k": "news",
+"nd": "2026-12-10"
 }
 },
 "last": {
@@ -1054,7 +1065,7 @@
 },
 "4587904": {
 "back": "2026-12-27",
-"note": "Tucker (knee) is considered week-to-week, per Lou Korac of NHL.com on Monday.",
+"note": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
 "status": "Injured Reserve"
 },
 "4587933": {
@@ -1103,9 +1114,9 @@
 "status": "Day-To-Day"
 },
 "4874741": {
-"back": "2026-12-10",
-"note": "Samoskevich (upper body) won't return to Tuesday's game versus the Sharks.",
-"status": "Day-To-Day"
+"back": "2026-12-22",
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4874744": {
 "back": "2026-12-27",
@@ -1113,7 +1124,7 @@
 "status": "Injured Reserve"
 },
 "4895527": {
-"back": "2026-12-12",
+"back": "2026-12-10",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -1289,7 +1300,7 @@
 },
 "5833": {
 "back": "2027-01-02",
-"note": "ir",
+"note": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
 "status": "Injured Reserve"
 }
 }

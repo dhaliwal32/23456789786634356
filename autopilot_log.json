@@ -1,39 +1,6 @@
 {
  "entries": [
   {
-   "at": "2026-11-21T07:23:54-07:00",
-   "day": "2026-11-21",
-   "mode": "on",
-   "text": "Start Michkov; bench Barkov.",
-   "gain": 5.7,
-   "before": 117.2,
-   "after": 122.9,
-   "moves": [
-    {
-     "id": 3041970,
-     "n": "Aleksander Barkov",
-     "from": 3,
-     "to": 7,
-     "why": "out"
-    },
-    {
-     "id": 3942905,
-     "n": "Troy Terry",
-     "from": 6,
-     "to": 3,
-     "why": ""
-    },
-    {
-     "id": 5149170,
-     "n": "Matvei Michkov",
-     "from": 7,
-     "to": 6,
-     "why": ""
-    }
-   ],
-   "result": "done"
-  },
-  {
    "at": "2026-11-21T10:58:28-07:00",
    "day": "2026-11-21",
    "mode": "on",
@@ -3481,6 +3448,46 @@
      "from": 7,
      "to": 5,
      "why": "50% to start"
+    }
+   ],
+   "result": "done"
+  },
+  {
+   "at": "2026-12-10T10:20:12-07:00",
+   "day": "2026-12-10",
+   "mode": "on",
+   "text": "Your swap: Bench Zibanejad, Meier (no game); fill empty spots with Arvidsson, Michkov (no game).",
+   "gain": 0.0,
+   "before": 75.7,
+   "after": 75.7,
+   "moves": [
+    {
+     "id": 3120307,
+     "n": "Viktor Arvidsson",
+     "from": 7,
+     "to": 3,
+     "why": "no game"
+    },
+    {
+     "id": 2562637,
+     "n": "Mika Zibanejad",
+     "from": 6,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 3899978,
+     "n": "Timo Meier",
+     "from": 3,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 5149170,
+     "n": "Matvei Michkov",
+     "from": 7,
+     "to": 6,
+     "why": "no game"
     }
    ],
    "result": "done"

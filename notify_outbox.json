@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-03|9ed50e3c68cd",
-   "at": "2026-12-03T17:19:53Z",
-   "title": "Fantasy GM",
-   "text": "Meier joined NJ PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T17:19:53Z",
-   "seen": "2026-12-03T17:19:53Z"
-  },
-  {
    "k": "2026-12-03|group328|38331908c1c0|9366b2798243",
    "at": "2026-12-03T17:54:42Z",
    "title": "Fantasy GM",
@@ -514,7 +502,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T17:14:15Z"
+   "seen": "2026-12-10T17:20:11Z"
   },
   {
    "k": "2026-12-10|7122c8e5ec8e",
@@ -526,7 +514,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T17:14:15Z"
+   "seen": "2026-12-10T17:20:11Z"
   }
  ],
  "sent": {
@@ -2036,6 +2024,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (9:05 AM):\ntoday: Start Silovs (50% to start); bench Skinner. +3.4"
+  },
+  {
+   "at": "2026-12-10T17:20:12Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (10:20 AM):\ntoday: Your swap: Bench Zibanejad, Meier (no game); fill empty spots with Arvidsson, Michkov (no game). +0.0"
   }
  ]
 }
