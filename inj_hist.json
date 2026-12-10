@@ -689,9 +689,10 @@
 "was": ""
 },
 "5488": {
-"d": "2026-12-08",
-"k": "new",
-"now": "2026-12-09"
+"d": "2026-12-09",
+"k": "later",
+"now": "2026-12-12",
+"was": "2026-12-09"
 },
 "5509": {
 "d": "2026-12-03",
@@ -1285,7 +1286,7 @@
 "status": "Injured Reserve"
 },
 "5488": {
-"back": "2026-12-09",
+"back": "2026-12-12",
 "note": "Ekman-Larsson is day-to-day with an upper-body injury ahead of Wednesday's clash with Dallas, David Alter of The Hockey News reports.",
 "status": "Day-To-Day"
 },
