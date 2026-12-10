@@ -508,10 +508,8 @@
 },
 "4895527": {
 "d": "2026-12-10",
-"k": "later",
-"nd": "2026-11-25",
-"now": "2026-12-10",
-"was": "2026-11-27"
+"k": "back",
+"was": ""
 },
 "4996085": {
 "d": "2026-12-08",
@@ -1135,11 +1133,6 @@
 "4874744": {
 "back": "2026-12-27",
 "note": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
-"status": "Injured Reserve"
-},
-"4895527": {
-"back": "",
-"note": "ir",
 "status": "Injured Reserve"
 },
 "4996085": {
