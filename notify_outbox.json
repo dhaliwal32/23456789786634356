@@ -454,7 +454,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-11T15:12:54Z",
-   "seen": "2026-12-11T18:37:27Z"
+   "seen": "2026-12-11T18:43:24Z"
+  },
+  {
+   "k": "2026-12-11|group328|7aa02a0228f1|9f469bb559dc",
+   "at": "2026-12-11T18:43:48Z",
+   "title": "Fantasy GM",
+   "text": "TOR line shuffle: Paul, McKenna",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-11T18:43:48Z",
+   "seen": "2026-12-11T18:43:48Z"
   }
  ],
  "sent": {
