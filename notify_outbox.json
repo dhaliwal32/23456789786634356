@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-04|a8ed14b6c673",
-   "at": "2026-12-04T15:41:54Z",
-   "title": "Fantasy GM",
-   "text": "Cuylle joined NYR PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-04T15:41:54Z",
-   "seen": "2026-12-04T15:41:54Z"
-  },
-  {
    "k": "2026-12-04|group328|b9de30e115b3|f54bf2fd2062",
    "at": "2026-12-04T16:15:48Z",
    "title": "Fantasy GM",
@@ -478,7 +466,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-11T15:12:54Z",
-   "seen": "2026-12-11T15:41:13Z"
+   "seen": "2026-12-11T15:47:08Z"
   }
  ],
  "sent": {
