@@ -2781,6 +2781,15 @@
   .gx-sw327s .cf button { flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 10px; background: var(--ink); color: var(--card); font-size: 14px; font-weight: 600; }
   .gx-sw327s .cf button:disabled { opacity: .5; }
   .gx-sw327s .ms { font-size: 13px; color: var(--good); padding: 0 0 10px; animation: gx288-in .26s cubic-bezier(.2,.8,.2,1); }
+  /* change 329 (install.py) */
+  .gx-pf329 { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: var(--card); border-bottom: 1px solid var(--line2); font-size: 13.5px; color: var(--ink); animation: gx288-in .26s cubic-bezier(.2,.8,.2,1); }
+  .gx-pf329 > i { flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--warn); }
+  .gx-pf329 > span { flex: 1; min-width: 0; }
+  .gx-pf329 > span em { display: block; font-style: normal; font-size: 12px; color: var(--mute); }
+  .gx-pf329 > button { flex-shrink: 0; height: 34px; padding: 0 12px; border-radius: 9px; font-size: 13px; font-weight: 600; }
+  .gx-pf329 > button.on { background: var(--ink); color: var(--card); }
+  .gx-pf329 > button.no { color: var(--mute); padding: 0 4px; font-weight: 400; }
+  .gx-pf329 > button:disabled { opacity: .5; }
 </style>
 <script>(function(){var k="fantasy-islands-gm-theme";function pref(){try{return localStorage.getItem(k)||"auto"}catch(e){return"auto"}}function ap(){var v=pref(),d=v==="auto"?(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):v;document.documentElement.setAttribute("data-theme",d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d==="light"?"#f5f5f4":"#0c0d0f");}window.__themePref=pref;window.__setTheme=function(v){try{localStorage.setItem(k,v)}catch(e){}ap();window.dispatchEvent(new Event("gm-theme"));};ap();try{window.matchMedia("(prefers-color-scheme: light)").addEventListener("change",function(){ap();window.dispatchEvent(new Event("gm-theme"));});}catch(e){}})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2790,7 +2799,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="1a9z0c0.1g7sfxv" data-file="build/app.js">
+<meta name="gx-build" content="1kazaxp.cb0gkn" data-file="build/app.js">
 </head>
 <body>
 <script>window.GAMES_DATA = null; document.write('<script src="games-data.js?t=' + Date.now() + '"><\/script>');</script>
@@ -3397,6 +3406,7 @@ function App() {
       {ageH !== null && ageH > 12 && (
         <div className="bg-red-600 text-white text-sm px-4 py-2 text-center">No new data for {Math.round(ageH)} hours. The automatic sync may have stopped.</div>
       )}
+      <GxPushFix329 />{/* change 329 */}
       <div className="max-w-6xl mx-auto px-3 py-4">
         <GxAsBar241 s={s} /><GxTeamMenu242 s={s} /><GxSimBar s={s} setS={setS} go={go} />{/* gx086-bar */}<GxSubBar103 tab={tab} sub={sub} go={go} s={s} wk={wk} /><GxExtras s={s} tab={tab} go={go} /><GxQA s={s} go={go} /><GxBest s={s} setS={setS} /><GxSync s={s} setS={setS} />{/* gx073-app */}
         <div key={tab + "/" + (sub || "")} className={"gx-pg101" + dir213}>{content}</div>
@@ -12404,7 +12414,7 @@ function GxPush278() {
         const row = { endpoint: sub.endpoint, p256dh: gxPushStr278(sub.getKey("p256dh")), auth: gxPushStr278(sub.getKey("auth")), name: ios ? "iPhone" : "Computer", at: new Date().toISOString() };
         return gxPushSave278((cur) => cur.filter((x) => x.endpoint !== row.endpoint).concat([row]).slice(-6));
       })
-      .then(() => { setSt("on"); setMsg("On. Tap Send a test to try it."); })
+      .then(() => { setSt("on"); setMsg("On. Tap Send a test to try it."); gxLs329(GX_PUSH_ON329, "1"); /* change 329 */ })
       .catch((e) => {
         const m = (e && e.message) || "";
         setMsg(m === "blocked" ? "Alerts are blocked for this app. Allow them in " + (ios ? "iPhone Settings, Notifications, Islands GM." : "your browser's site settings.") : m === "notready" ? "Not ready yet. Try again in 10 minutes." : why(e));
@@ -12415,7 +12425,7 @@ function GxPush278() {
     setBusy(true); setMsg("");
     navigator.serviceWorker.getRegistration().then((reg) => (reg ? reg.pushManager.getSubscription() : null))
       .then((sub) => { if (!sub) return null; const ep = sub.endpoint; return sub.unsubscribe().catch(() => {}).then(() => gxPushSave278((cur) => cur.filter((x) => x.endpoint !== ep)).catch(() => {})); })
-      .then(() => { setSt("off"); setMsg("Off on this device."); }).catch((e) => setMsg(why(e))).then(() => setBusy(false));
+      .then(() => { setSt("off"); setMsg("Off on this device."); gxLs329(GX_PUSH_ON329, null); /* change 329: he turned them off, no strip */ }).catch((e) => setMsg(why(e))).then(() => setBusy(false));
   };
   const test = () => {
     const key = gxSyncKey();
@@ -13314,6 +13324,91 @@ function GxSwap327({ P }) {
           </div>
         </div>, document.body) : null}
     </>
+  );
+}
+// ---------- change 329: phone alerts stay on by themselves (install.py) ----------
+const GX_PUSH_ON329 = "gx-push-on329"; // "1" = Kuvar turned alerts on on this device and never turned them off
+const GX_PUSH_CHK329 = "gx-push-chk329"; // last day + sign-up checked against GitHub
+const gxLs329 = (k, v) => { try { if (v === undefined) return localStorage.getItem(k) || ""; if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} return ""; };
+// make sure this device is signed up for alerts. tap = called from a button (the iPhone only asks from a tap).
+// result: "on", "ask" (needs a tap), "blocked", "nokey", "fail"
+const gxPushFix329 = (tap) => {
+  if (!gxPushOk278()) return Promise.resolve("fail");
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent || "");
+  let P;
+  if (Notification.permission === "granted") P = Promise.resolve("granted");
+  else if (Notification.permission === "denied") return Promise.resolve("blocked");
+  else if (!tap) return Promise.resolve("ask");
+  else { try { P = Promise.resolve(Notification.requestPermission()); } catch (e) { P = Promise.resolve("denied"); } }
+  let made = false;
+  return P.then((perm) => {
+    if (perm !== "granted") throw new Error("blocked");
+    return navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready);
+  }).then((reg) => reg.pushManager.getSubscription().then((sub) => {
+    if (sub) return sub;
+    return fetch("push_key.json?t=" + Date.now(), { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("notready"); return r.json(); })
+      .then((k) => reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: gxPushBytes278(k.key) }))
+      .then((s) => { made = true; return s; }, (e) => { if (e && e.message === "notready") throw e; throw new Error(tap ? "fail" : "ask"); });
+  })).then((sub) => {
+    const day = new Date().toISOString().slice(0, 10);
+    if (!made && gxLs329(GX_PUSH_CHK329) === day + "|" + sub.endpoint) return "on";
+    const key = gxSyncKey();
+    if (!key) return "nokey";
+    const row = { endpoint: sub.endpoint, p256dh: gxPushStr278(sub.getKey("p256dh")), auth: gxPushStr278(sub.getKey("auth")), name: ios ? "iPhone" : "Computer", at: new Date().toISOString() };
+    // read first: only save when GitHub does not have this sign-up (no new save every day)
+    return fetch(GX_PUSH_API278 + "?ref=main&t=" + Date.now(), { headers: { Authorization: "Bearer " + key, Accept: "application/vnd.github+json" }, cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null)).then((j) => {
+        let cur = [];
+        try { cur = (JSON.parse(gxUnB64(j.content)).subs) || []; } catch (e) {}
+        if (j && cur.some((x) => x.endpoint === row.endpoint)) return true;
+        return gxPushSave278((c) => c.filter((x) => x.endpoint !== row.endpoint).concat([row]).slice(-6));
+      })
+      .then(() => { gxLs329(GX_PUSH_CHK329, day + "|" + sub.endpoint); gxLs329(GX_PUSH_ON329, "1"); return "on"; });
+  }).catch((e) => {
+    const m = (e && e.message) || "";
+    return m === "blocked" ? "blocked" : m === "ask" ? "ask" : m === "nokey" ? "nokey" : "fail";
+  });
+};
+// the strip at the top: only for a device where alerts were on and are now off
+function GxPushFix329() {
+  const [st, setSt] = useState(""); // "", ask, blocked, nokey
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState("");
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent || "");
+  useEffect(() => {
+    let dead = false;
+    const check = () => {
+      if (document.visibilityState === "hidden" || !gxPushOk278()) return;
+      if (gxLs329(GX_PUSH_ON329) !== "1") {
+        // alerts turned on before this change: remember them once the sign-up is seen
+        navigator.serviceWorker.getRegistration().then((reg) => (reg ? reg.pushManager.getSubscription() : null))
+          .then((sub) => { if (sub && Notification.permission === "granted") gxLs329(GX_PUSH_ON329, "1"); }).catch(() => {});
+        return;
+      }
+      gxPushFix329(false).then((r) => { if (!dead) setSt(r === "on" || r === "fail" ? "" : r); });
+    };
+    check();
+    document.addEventListener("visibilitychange", check);
+    return () => { dead = true; document.removeEventListener("visibilitychange", check); };
+  }, []);
+  if (!st) return null;
+  const fix = () => {
+    setBusy(true); setMsg("");
+    gxPushFix329(true).then((r) => {
+      if (r === "on") { setSt(""); return; }
+      setSt(r === "fail" ? st : r);
+      if (r === "fail") setMsg("That did not work. Try again in a minute.");
+    }).then(() => setBusy(false));
+  };
+  const sub = msg || (st === "blocked" ? "Allow them in " + (ios ? "iPhone Settings, Notifications, Islands GM." : "your browser's site settings.")
+    : st === "nokey" ? "Turn on Sync between devices first (Setup, More, Data and backup)." : "You will miss line and injury alerts until it is back on.");
+  return (
+    <div className="gx-pf329" data-gx="329">
+      <i></i>
+      <span>{"Alerts are off on this " + (ios ? "phone" : "device")}<em>{sub}</em></span>
+      {st === "ask" ? <button type="button" className="on" disabled={busy} onClick={fix}>{busy ? "Working..." : "Turn on"}</button> : null}
+      <button type="button" className="no" onClick={() => setSt("")}>Not now</button>
+    </div>
   );
 }
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
