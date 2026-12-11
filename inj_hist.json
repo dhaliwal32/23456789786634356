@@ -168,11 +168,9 @@
 "was": "Out"
 },
 "3114770": {
-"d": "2026-12-05",
-"k": "later",
-"nd": "2026-12-08",
-"now": "2026-12-10",
-"was": "2026-11-25"
+"d": "2026-12-10",
+"k": "back",
+"was": ""
 },
 "3114777": {
 "d": "2026-12-10",
@@ -268,9 +266,9 @@
 "was": "2026-12-10"
 },
 "3941974": {
-"d": "2026-12-08",
-"k": "news",
-"nd": "2026-12-08"
+"d": "2026-12-10",
+"k": "back",
+"was": "2026-12-10"
 },
 "3942043": {
 "d": "2026-12-09",
@@ -890,11 +888,6 @@
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
-"3114770": {
-"back": "",
-"note": "Schmaltz (lower body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
-"status": "Injured Reserve"
-},
 "3114778": {
 "back": "2026-12-17",
 "note": "ir",
@@ -964,11 +957,6 @@
 "back": "2026-12-12",
 "note": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
 "status": "Out"
-},
-"3941974": {
-"back": "2026-12-10",
-"note": "Marino (upper body) is still considered day-to-day, according to Brogan Houston of the Deseret News on Tuesday.",
-"status": "Injured Reserve"
 },
 "3942043": {
 "back": "2026-12-12",
