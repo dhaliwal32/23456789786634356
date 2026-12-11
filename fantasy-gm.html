@@ -2897,6 +2897,16 @@
     .gx-sim107 { margin: 48px 0 0; border-radius: var(--r-lg) var(--r-lg) 0 0; min-height: calc(100% - 48px); }
     .gx-so107 > .gx-sim107.gx-pk113 { height: calc(100% - 48px); min-height: calc(100% - 48px); }
   }
+  /* change 335 (install.py): last pass */
+  .gx-pd-t.gx-st335 { table-layout: fixed; }
+  .gx-pd-t.gx-st335 th:first-child { width: 28%; }
+  .gx-sc99.gx-rk106 > .gx-rk > .gx-face { align-self: center; box-shadow: 0 0 0 10px var(--card); }
+  .gx-sc99.gx-rk106 > .gx-rk.me > .gx-face { box-shadow: 0 0 0 10px var(--card3, var(--card)); }
+  .gx-bx226 .tot b { color: var(--mute); }
+  .gx-bx226:has(.sbd.lv332) .tot b { color: var(--ink); }
+  .gx-sim107 .dc i, .gx-sim107 .dy.best::after { background: var(--ink); color: var(--bg); }
+  .gx-sim107 [style*="var(--good)"] { color: var(--ink) !important; }
+  .gx-sim107 [style*="var(--bad)"] { color: var(--mute) !important; }
 </style>
 <script>(function(){var k="fantasy-islands-gm-theme";function pref(){try{return localStorage.getItem(k)||"auto"}catch(e){return"auto"}}function ap(){var v=pref(),d=v==="auto"?(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):v;document.documentElement.setAttribute("data-theme",d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d==="light"?"#f5f5f4":"#0c0d0f");}window.__themePref=pref;window.__setTheme=function(v){try{localStorage.setItem(k,v)}catch(e){}ap();window.dispatchEvent(new Event("gm-theme"));};ap();try{window.matchMedia("(prefers-color-scheme: light)").addEventListener("change",function(){ap();window.dispatchEvent(new Event("gm-theme"));});}catch(e){}})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2906,7 +2916,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="qnapm2.1fkyqru" data-file="build/app.js">
+<meta name="gx-build" content="w23iwa.1u9i5s4" data-file="build/app.js">
 </head>
 <body>
 <div id="gx-shell334" aria-hidden="true"><div class="tb"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pn"><div class="sc"><i></i><i></i><i></i></div></div><div class="pn"><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div></div></div>
@@ -7885,7 +7895,7 @@ function GxPlayerDetail({ p: p0, s, wk, onClose }) {
             <div className="gx-pd-pn">
               <div className="gx-pd-h">Stats<span className="r">fantasy points (FPTS) by your league's scoring</span></div>
               {log === null ? <div className="text-sm text-slate-500">Loading games...</div> : (
-                <table className="gx-pd-t"><thead><tr><th></th>{SH.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+                <table className="gx-pd-t gx-st335"><thead><tr><th></th>{SH.map((h) => <th key={h}>{h}</th>)}</tr></thead>
                   <tbody>{statRows.map(([l, r]) => <tr key={l}><td>{l}</td>{statCells(r).map((v, i) => <td key={i} className={i === SH.length - 1 ? "b" : ""}>{r.gp ? v : i ? "-" : 0}</td>)}</tr>)}</tbody>
                 </table>
               )}
