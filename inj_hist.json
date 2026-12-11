@@ -44,6 +44,11 @@
 "now": "2027-02-08",
 "was": "2026-12-03"
 },
+"2976844": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
+},
 "2976850": {
 "d": "2026-12-08",
 "k": "later",
@@ -334,6 +339,11 @@
 "nd": "2026-12-08",
 "now": "2026-12-12",
 "was": "2026-12-10"
+},
+"4233637": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
 },
 "4233643": {
 "d": "2026-12-03",
@@ -771,6 +781,11 @@
 "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
 "status": "Injured Reserve"
 },
+"2976844": {
+"back": "2026-12-12",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "2976850": {
 "back": "2026-12-12",
 "note": "Maatta (upper body) is expected to miss Saturday's game against Philadelphia, per Michael Russo of The Athletic.",
@@ -1020,6 +1035,11 @@
 "back": "2026-12-12",
 "note": "out",
 "status": "Out"
+},
+"4233637": {
+"back": "2026-12-12",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233643": {
 "back": "2026-12-26",
