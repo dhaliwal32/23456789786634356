@@ -81,7 +81,7 @@
 "3025535": {
 "d": "2026-12-11",
 "k": "later",
-"nd": "2026-12-08",
+"nd": "2026-12-11",
 "now": "2027-01-30",
 "was": "2026-12-09"
 },
@@ -796,7 +796,7 @@
 },
 "3025535": {
 "back": "2027-01-30",
-"note": "Pesce (throat) was placed on injured reserve Tuesday.",
+"note": "Pesce (throat) was moved from regular IR to long-term injured reserve Friday.",
 "status": "Injured Reserve"
 },
 "3041969": {
@@ -1021,8 +1021,8 @@
 },
 "4233568": {
 "back": "2026-12-26",
-"note": "Glass (lower body) was labeled week-to-week by the Devils on Wednesday.",
-"status": "Out"
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4233576": {
 "back": "2026-12-15",
