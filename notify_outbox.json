@@ -1,66 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-03|group328|1c749f97e0b7|f8b84807ef2b",
-   "at": "2026-12-03T23:56:12Z",
-   "title": "Fantasy GM",
-   "text": "CAR line shuffle: Martinook, Staal",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-03T23:56:12Z",
-   "seen": "2026-12-03T23:56:12Z"
-  },
-  {
-   "k": "2026-12-03|4743279996cb",
-   "at": "2026-12-04T00:32:16Z",
-   "title": "Fantasy GM",
-   "text": "Hall joined CAR PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-04T00:32:16Z",
-   "seen": "2026-12-04T00:32:16Z"
-  },
-  {
-   "k": "2026-12-03|09e4392a4668",
-   "at": "2026-12-04T00:48:11Z",
-   "title": "Fantasy GM",
-   "text": "Krebs left Thompson's line (BUF)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-04T00:48:11Z",
-   "seen": "2026-12-04T00:48:11Z"
-  },
-  {
-   "k": "2026-12-03|a485707c4cb6",
-   "at": "2026-12-04T05:01:40Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-04T05:01:40Z",
-   "seen": "2026-12-04T06:56:47Z"
-  },
-  {
-   "k": "2026-12-04|a485707c4cb6",
-   "at": "2026-12-04T07:02:49Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "seen": "2026-12-04T23:56:44Z",
-   "via": "morning325",
-   "sent_at": "2026-12-04T14:03:20Z"
-  },
-  {
    "k": "2026-12-04|a8ed14b6c673",
    "at": "2026-12-04T15:41:54Z",
    "title": "Fantasy GM",
@@ -527,6 +467,18 @@
    "via": "urgent",
    "sent_at": "2026-12-10T18:02:46Z",
    "seen": "2026-12-10T18:02:46Z"
+  },
+  {
+   "k": "2026-12-11|a485707c4cb6",
+   "at": "2026-12-11T15:12:54Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-11T15:12:54Z",
+   "seen": "2026-12-11T15:12:54Z"
   }
  ],
  "sent": {
