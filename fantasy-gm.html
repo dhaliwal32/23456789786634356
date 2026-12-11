@@ -2916,7 +2916,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="w23iwa.1u9i5s4" data-file="build/app.js">
+<meta name="gx-build" content="1yjt4o8.1v44gey" data-file="build/app.js">
 </head>
 <body>
 <div id="gx-shell334" aria-hidden="true"><div class="tb"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pn"><div class="sc"><i></i><i></i><i></i></div></div><div class="pn"><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div></div></div>
@@ -13533,7 +13533,7 @@ function GxPlan332({ s, w, X, sa, sb, fa, fb, leftA, leftB, up, openP, dates, to
   const P = useMemo(() => { try { return gxPlan276(s, w, today); } catch (e) { return null; } }, [s.players, w, today, gen, s.blend, window.__LIVEV120]);
   const fix = P ? P.rows.filter((r) => r.fix) : [];
   const m = fa - fb, lead = sa - sb;
-  const say = up ? "Your week hasn't started yet." : Math.abs(lead) < 0.05 ? "You're tied right now." : (lead > 0 ? "You lead by " : "You trail by ") + f1(Math.abs(lead)) + " right now.";
+  const say = (up ? "Your week hasn't started yet." : Math.abs(lead) < 0.05 ? "You're tied right now." : (lead > 0 ? "You lead by " : "You trail by ") + f1(Math.abs(lead)) + " right now.") + (!up && Math.abs(m) >= 0.05 && (lead > 0.05) !== (m > 0) ? (m > 0 ? " Projected to win by " : " Projected to lose by ") + f1(Math.abs(m)) + "." : ""); /* 336 */
   const steps = [];
   if (fix.length) {
     const r = fix[0], dn = P.isT ? "today" : dayLabel(P.dt).split(",")[0], more = fix.length - 1;
@@ -13548,7 +13548,7 @@ function GxPlan332({ s, w, X, sa, sb, fa, fb, leftA, leftB, up, openP, dates, to
       steps.push({ k: "pace", t: "Average " + f1(need) + " a game", sub: "over your " + leftA + " games left to pass them. Your lineup is projected for " + f1(X.total / leftA) + ".", v: f1(need) });
     } else {
       const th = leftB ? Math.max(0, fa - sb) / leftB : null;
-      steps.push({ k: "pace", t: "Hold your lead", sub: th == null ? "They have no games left." : "They need " + f1(th) + " a game over their " + leftB + " games left to catch your pace.", v: th == null ? "" : f1(th) });
+      steps.push({ k: "pace", t: lead > 0.05 ? "Hold your lead" : "Stay on pace", sub: th == null ? "They have no games left." : "They need " + f1(th) + " a game over their " + leftB + " games left to catch your pace.", v: th == null ? "" : f1(th) });
     }
   }
   if (!up && leftB > leftA) {
