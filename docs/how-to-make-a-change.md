@@ -2,7 +2,7 @@
 
 Read this first in any new session about Fantasy Islands GM. It covers everything through change 251 (Nov 9, 2026); changes 252 to 274 are described by the first line of each file in `changes/done/` and by `docs/notes/`. It adds to the Oct 11 handoff PDF, which still holds the background: league settings, data files and alert keys.
 
-**Next change number: 333.** Whoever installs a change bumps this number and adds one line to the change log at the bottom.
+**Next change number: 334.** Whoever installs a change bumps this number and adds one line to the change log at the bottom.
 
 ## 1. Who Kuvar is and how to talk to him
 
@@ -259,6 +259,7 @@ Recent rows (add new ones here):
 | 330 | Design system (Dec 10): every CSS text size snaps to 10 sizes (`--fs-10` ... `--fs-30`), corner rounding to `--r-xs/sm/md/lg/pill` (4/8/12/16/999), odd-pixel padding/margin/gap go up to even, shadows `--sh-ring`, `--sh-1`, `--sh-2`, `--sh-stick`, easing `--ease`; even-width digits on the whole page (`tabular-nums`), themed text selection, focus ring and scrollbars. Use these tokens in new CSS. Colours and fonts unchanged |
 | 331 | Matchup scoreboard (Dec 10): the header is one panel `gx-sb330` (inside `gx-sb330w` with the matchup arrows): team pic + name on each side, status in the middle (Final, a pulsing dot + Live, or Day N of 7), big scores (`--fs-display` 44px, 36px on phone), win ring, projected line at the bottom (`data-gx="114w"`). White only while live: scores (`.lv`), row points (`gx-on157` now only for `p.st === "L"`), the totals row (only when `state === "live"`), week totals (`lv331`), and the day lead in the totals row is grey, not green/red |
 | 332 | Roster box Plan to win (Dec 10; Kuvar picked keep the spin box and an ordered to-do list): `GxPlan332` sits in the box scoreboard (`board`) for his own matchup this week, before the day strip: one line on the lead right now, then numbered steps: 1 the first lineup fix from `gxPlan276` (only when ESPN needs a change; Win side no longer shows `GxPlan276`), 2 `GxBp257` best pickup (no longer shown on its own beside the board unless the week is over), 3 points a game he needs (behind) or they need (ahead), 4 the games gap and his lightest days (when they have more games). `GxSay309` still shows for other weeks. Box header: duplicate week tag hidden, matchup picker full width on phone. Board scores (`.lv332` when any game is live today), day strip and facts numbers grey unless live |
+| 333 | Even lists (Dec 10): Player rankings rows (`gx-rk106`) have no row padding, each cell pads 8px, so your rows (`.me`, now solid `--card3`) are one even band instead of patchy sticky cells; wide sliding tables (`gx-sc99`) fade at the right edge on the phone; League playoff bars and This week matchups in plain colours (ink / line2 / mute, no green or red); Playoff schedule row stacks title over subtitle on the phone (`gx-lk333`). Lesson: a done marker must not be a class name the same change adds in CSS first, or the JSX edit is skipped as "already done" |
 | (no number) | `.github/workflows/sync-watch.yml`: every 30 minutes, one ntfy alert when the newest "sync" commit is 50 to 80 minutes old, and again at 6 hours |
 
 ## 9. Open ideas Kuvar has not chosen yet
