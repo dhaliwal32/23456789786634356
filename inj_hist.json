@@ -145,11 +145,11 @@
 "was": ""
 },
 "3149633": {
-"d": "2026-12-10",
-"k": "sooner",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-07",
 "now": "2026-12-12",
-"was": "2026-12-19"
+"was": "Out"
 },
 "3151036": {
 "d": "2026-12-06",
@@ -171,11 +171,11 @@
 "was": "2026-12-06"
 },
 "3652598": {
-"d": "2026-12-10",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-10",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "3735": {
 "d": "2026-12-06",
@@ -216,9 +216,10 @@
 "was": "2026-12-12"
 },
 "3941946": {
-"d": "2026-12-10",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-11",
+"k": "dtd",
+"now": "2026-12-12",
+"was": "Out"
 },
 "3941973": {
 "d": "2026-12-11",
@@ -263,10 +264,10 @@
 "now": "2026-12-27"
 },
 "3946": {
-"d": "2026-12-10",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "4024950": {
 "d": "2026-12-10",
@@ -288,9 +289,10 @@
 "was": "2026-11-25"
 },
 "4064780": {
-"d": "2026-12-10",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-11",
+"k": "dtd",
+"now": "2026-12-12",
+"was": "Out"
 },
 "4065019": {
 "d": "2026-12-09",
@@ -587,9 +589,10 @@
 "was": "2026-12-04"
 },
 "5149157": {
-"d": "2026-12-10",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-11",
+"k": "dtd",
+"now": "2026-12-12",
+"was": "Out"
 },
 "5149241": {
 "d": "2026-12-06",
@@ -622,11 +625,11 @@
 "was": "2026-12-04"
 },
 "5216860": {
-"d": "2026-12-10",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-08",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "5216901": {
 "d": "2026-12-10",
@@ -856,8 +859,8 @@
 },
 "3149633": {
 "back": "2026-12-12",
-"note": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3151036": {
 "back": "2027-01-18",
@@ -881,8 +884,8 @@
 },
 "3652598": {
 "back": "2026-12-12",
-"note": "Iafallo (lower body) will not play in Thursday's home clash against the Blackhawks, per Ken Wiebe of The Winnipeg Free Press.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3735": {
 "back": "2026-12-12",
@@ -916,8 +919,8 @@
 },
 "3941946": {
 "back": "2026-12-12",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3941973": {
 "back": "2026-12-12",
@@ -946,8 +949,8 @@
 },
 "3946": {
 "back": "2026-12-12",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4024868": {
 "back": "2026-12-14",
@@ -976,8 +979,8 @@
 },
 "4064780": {
 "back": "2026-12-12",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4065019": {
 "back": "2026-12-12",
@@ -1186,8 +1189,8 @@
 },
 "5149157": {
 "back": "2026-12-12",
-"note": "Reinbacher is slated to miss Thursday's game against Anaheim due to an illness, Marc Antoine Godin of Radio-Canada reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5149204": {
 "back": "2026-12-31",
@@ -1221,8 +1224,8 @@
 },
 "5216860": {
 "back": "2026-12-12",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5216877": {
 "back": "2027-05-01",
