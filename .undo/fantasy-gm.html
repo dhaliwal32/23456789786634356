@@ -2806,6 +2806,35 @@
   ::selection { background: var(--accentSoft); color: var(--ink); }
   :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: var(--r-xs); }
   * { scrollbar-color: var(--line2) transparent; }
+  /* change 331 (install.py): Matchup scoreboard */
+  :root { --fs-display: 44px; }
+  .gx-sb330w { display: flex; align-items: center; gap: 8px; }
+  .gx-sb330 { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); column-gap: 12px; align-items: center; background: var(--card); border-radius: var(--r-lg); box-shadow: var(--sh-ring), var(--sh-1); padding: 14px 16px 0; }
+  .gx-sb330 .tm { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: var(--fs-13); font-weight: 600; color: var(--ink2); }
+  .gx-sb330 .tm.r { justify-content: flex-end; }
+  .gx-sb330 .tm.me { color: var(--ink); }
+  .gx-sb330 .tm .nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .gx-sb330 .st { justify-self: center; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: var(--fs-11); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); }
+  .gx-sb330.lv .st { color: var(--ink); }
+  .gx-sb330 .st i { width: 6px; height: 6px; border-radius: var(--r-pill); background: var(--bad); animation: gxPulse331 1.6s ease-in-out infinite; }
+  .gx-sb330 .sc { font-size: var(--fs-display); font-weight: 600; letter-spacing: -.03em; line-height: 1; color: var(--mute); padding: 12px 0 14px; white-space: nowrap; }
+  .gx-sb330 .sc.r { text-align: right; }
+  .gx-sb330.lv .sc { color: var(--ink); }
+  .gx-sb330 .rg { justify-self: center; padding: 4px 0 8px; }
+  .gx-sb330 .ft { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 10px 0 12px; text-align: center; font-size: var(--fs-12); color: var(--ink2); }
+  @media (max-width: 640px) {
+    .gx-sb330 { padding: 12px 12px 0; column-gap: 8px; }
+    .gx-sb330 .sc { font-size: 36px; }
+    .gx-sb330 .rg svg { width: 56px; height: 56px; }
+    .gx-sb330w > .gx-arw { width: 24px; height: 24px; font-size: var(--fs-16); }
+    .gx-sb330w { gap: 6px; }
+  }
+  @keyframes gxPulse331 { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .gx-sb330 .st i { animation: none; } }
+  .gx-wt114 b { color: var(--mute); }
+  .gx-wt114.lv331 b { color: var(--ink); }
+  .gx-h2h.gx-tt147 > div:nth-child(5) { color: var(--mute) !important; }
+  .gx-h2h.gx-tt147.gx-on157 > div:nth-child(5) { color: var(--ink) !important; }
 </style>
 <script>(function(){var k="fantasy-islands-gm-theme";function pref(){try{return localStorage.getItem(k)||"auto"}catch(e){return"auto"}}function ap(){var v=pref(),d=v==="auto"?(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):v;document.documentElement.setAttribute("data-theme",d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d==="light"?"#f5f5f4":"#0c0d0f");}window.__themePref=pref;window.__setTheme=function(v){try{localStorage.setItem(k,v)}catch(e){}ap();window.dispatchEvent(new Event("gm-theme"));};ap();try{window.matchMedia("(prefers-color-scheme: light)").addEventListener("change",function(){ap();window.dispatchEvent(new Event("gm-theme"));});}catch(e){}})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2815,7 +2844,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="1kazaxp.cb0gkn" data-file="build/app.js">
+<meta name="gx-build" content="4dnmc1.1lwcq8x" data-file="build/app.js">
 </head>
 <body>
 <script>window.GAMES_DATA = null; document.write('<script src="games-data.js?t=' + Date.now() + '"><\/script>');</script>
@@ -3839,7 +3868,7 @@ function Matchup({ s, setS, wk, setWk }) {
     if (v == null) return <div className={"text-slate-500" + (right ? "" : " text-right")}>{"\u2013"}</div>;
     if (state === "live" && !p.st) return <div className={right ? "" : "text-right"} data-gx="135n"><span style={{ color: "var(--faint)" }}>{"\u2013"}</span><div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400 }}><span className="m-hide">proj </span>{f1(v)}</div></div>;
     const win = state === "live" ? !!(q && q.st) && v - o >= 0.05 : o == null || v - o >= 0.05;
-    return <div className={(right ? "" : "text-right") + (p.st ? " gx-on157" : "") + "" /* gx176 */} style={null} data-gx="138pts">{p.st && p.a == null ? "\u2013" : f1(v)}{p.st && p.x0 != null ? <div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400 }} data-gx="094p"><span className="m-hide">proj </span>{f1(p.x0)}</div> : null}</div>;
+    return <div className={(right ? "" : "text-right") + (p.st === "L" ? " gx-on157" : "") + "" /* gx176 */} style={null} data-gx="138pts">{p.st && p.a == null ? "\u2013" : f1(v)}{p.st && p.x0 != null ? <div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400 }} data-gx="094p"><span className="m-hide">proj </span>{f1(p.x0)}</div> : null}</div>;
   };
   const sit = (l, id) => (l.bench && l.bench.length ? <div className="text-xs text-slate-500" style={{ marginTop: 6 }}>{teamName(s, id)} would sit: {l.bench.map((p) => shortN(p.n)).join(", ")}</div> : null);
   const lv135 = (l) => (l.start || []).reduce((t, p) => t + (p.st ? +(p.a || 0) : 0), 0);
@@ -3851,27 +3880,24 @@ function Matchup({ s, setS, wk, setWk }) {
   return (
     <div className="gx-mu141"><div className="mn">
       <div>
-        <div key={"m105-" + sel} className={"gx-sl105 " + sl105a} style={{ display: "flex", alignItems: "center", gap: 8 }}>
+        <div key={"m105-" + sel} className={"gx-sl105 gx-sb330w " + sl105a}>
           {all.length > 1 ? <button type="button" className="gx-arw" aria-label="Previous matchup" onClick={() => move(-1)}>{"\u2039"}</button> : null}
-          <div className="min-w-0" style={{ flex: 1 }}>
-            <div className={"text-sm gx-nm114" + (b === s.me ? " text-slate-500" : " font-semibold")} style={a === s.me ? { color: "var(--accent)" } : null}><button type="button" className="gx-tp187" aria-label={"Open " + teamName(s, a)} onClick={(e) => { e.stopPropagation(); if (window.__NAV) window.__NAV.team(a); }}><GxFtPic114 id={a} size={22} /></button><TL s={s} id={a} /></div>
-            <div className="gx-num" style={{ fontSize: 28 }}><GxAnimNum131 v={aA} /></div>
-          </div>
-          <GxRing v={sg316 < 0 ? 1 - winProb(A, B, aA, aB) : winProb(A, B, aA, aB)} plain={!mine} />
-          <div className="min-w-0 text-right" style={{ flex: 1 }}>
-            <div className={"text-sm gx-nm114 r" + (b === s.me ? " font-semibold" : " text-slate-500")} style={b === s.me ? { color: "var(--accent)" } : null}><TL s={s} id={b} /><button type="button" className="gx-tp187" aria-label={"Open " + teamName(s, b)} onClick={(e) => { e.stopPropagation(); if (window.__NAV) window.__NAV.team(b); }}><GxFtPic114 id={b} size={22} /></button></div>
-            <div className="gx-num" style={{ fontSize: 28 }} data-gx="138sc"><GxAnimNum131 v={aB} /></div>
+          <div className={"gx-sb330" + (wkLive135 && !over ? " lv" : "")}>
+            <div className={"tm" + (a === s.me ? " me" : "")}><button type="button" className="gx-tp187" aria-label={"Open " + teamName(s, a)} onClick={(e) => { e.stopPropagation(); if (window.__NAV) window.__NAV.team(a); }}><GxFtPic114 id={a} size={22} /></button><span className="nm"><TL s={s} id={a} /></span></div>
+            <div className="st">{over ? "Final" : wkLive135 ? <><i></i>Live</> : n ? "Day " + Math.min(n, done + 1) + " of " + n : ""}</div>
+            <div className={"tm r" + (b === s.me ? " me" : "")}><span className="nm"><TL s={s} id={b} /></span><button type="button" className="gx-tp187" aria-label={"Open " + teamName(s, b)} onClick={(e) => { e.stopPropagation(); if (window.__NAV) window.__NAV.team(b); }}><GxFtPic114 id={b} size={22} /></button></div>
+            <div className="sc gx-num"><GxAnimNum131 v={aA} /></div>
+            <div className="rg"><GxRing v={sg316 < 0 ? 1 - winProb(A, B, aA, aB) : winProb(A, B, aA, aB)} plain={!mine} /></div>
+            <div className="sc r gx-num" data-gx="138sc"><GxAnimNum131 v={aB} /></div>
+            <div className="ft" data-gx="114w">{mine ? (margin * sg316 >= 0 ? "Projected to win by " : "Projected to lose by ") + f1(Math.abs(margin)) : teamName(s, margin >= 0 ? a : b) + " projected to win by " + f1(Math.abs(margin))}</div>
           </div>
           {all.length > 1 ? <button type="button" className="gx-arw" aria-label="Next matchup" onClick={() => move(1)}>{"\u203a"}</button> : null}
         </div>
         {all.length > 1 ? (
-          <div style={{ display: "flex", justifyContent: "center", gap: 6, marginTop: 8 }}>
-            {all.map((pr, i) => <button key={i} type="button" aria-label={"Matchup " + (i + 1)} onClick={() => setSel(i)} style={{ width: 6, height: 6, borderRadius: 99, background: i === Math.min(sel, all.length - 1) ? "var(--accent)" : "var(--line2)" }}></button>)}
+          <div style={{ display: "flex", justifyContent: "center", gap: 6, marginTop: 10 }}>
+            {all.map((pr, i) => <button key={i} type="button" aria-label={"Matchup " + (i + 1)} onClick={() => setSel(i)} style={{ width: 6, height: 6, borderRadius: 99, background: i === Math.min(sel, all.length - 1) ? "var(--ink)" : "var(--line2)" }}></button>)}
           </div>
         ) : null}
-        <div className="text-xs text-slate-500" style={{ display: "flex", marginTop: 8 }}>
-          <span data-gx="114w" style={{ margin: "0 auto", color: "var(--ink2, var(--ink))" /* change 222: plain */ }}>{mine ? (margin * sg316 >= 0 ? "Projected to win by " : "Projected to lose by ") + f1(Math.abs(margin)) : teamName(s, margin >= 0 ? a : b) + " projected to win by " + f1(Math.abs(margin))}</span>
-        </div>
       </div>
       <div className="gx-dn108" data-gx="138top">
         <button type="button" className="gx-arw" aria-label="Earlier day" disabled={!sum209 && d <= 0} onClick={() => { if (sum209) setSum209(false); else setDay(d - 1); }}>{"\u2039"}</button>
@@ -3883,7 +3909,7 @@ function Matchup({ s, setS, wk, setWk }) {
         <div style={{ display: "none" }} data-gx="152t">
           <span className="gx-tag">{(dates[d] === today ? "Today" : dates[d] ? dayLabel(dates[d]) : "") + " \u00b7 " + state}</span>
         </div>
-        {rows.length ? <div className={"gx-h2h gx-tt114 gx-tt147" + (state !== "projected" ? " gx-on157" : "") + "" /* gx176 */}><div>{state === "final" ? "Final" : state === "live" ? "Today" : "Projected"}</div><div className="text-right">{state === "live" ? <>{f1(lv135(x))}<div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400, whiteSpace: "nowrap" }}>proj {f1(x.act + x.total)}</div></> : f1(x.act + x.total)}</div><div></div><div>{state === "live" ? <>{f1(lv135(y))}<div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400, whiteSpace: "nowrap" }}>proj {f1(y.act + y.total)}</div></> : f1(y.act + y.total)}</div><div className="text-right" style={{ color: !mine || Math.abs(dayTot) < 0.05 ? "var(--mute)" : sg316 * dayTot > 0 ? "var(--good)" : "var(--bad)" }}>{(sg316 * dayTot > 0 ? "+" : "") + f1(sg316 * dayTot)}</div></div> : null}
+        {rows.length ? <div className={"gx-h2h gx-tt114 gx-tt147" + (state === "live" ? " gx-on157" : "") + "" /* gx176 */}><div>{state === "final" ? "Final" : state === "live" ? "Today" : "Projected"}</div><div className="text-right">{state === "live" ? <>{f1(lv135(x))}<div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400, whiteSpace: "nowrap" }}>proj {f1(x.act + x.total)}</div></> : f1(x.act + x.total)}</div><div></div><div>{state === "live" ? <>{f1(lv135(y))}<div className="text-xs" style={{ color: "var(--faint)", fontWeight: 400, whiteSpace: "nowrap" }}>proj {f1(y.act + y.total)}</div></> : f1(y.act + y.total)}</div><div className="text-right" style={{ color: !mine || Math.abs(dayTot) < 0.05 ? "var(--mute)" : sg316 * dayTot > 0 ? "var(--good)" : "var(--bad)" }}>{(sg316 * dayTot > 0 ? "+" : "") + f1(sg316 * dayTot)}</div></div> : null}
         {rows.length ? rows.map(([sl, p, q], i) => (
           <React.Fragment key={i}>
           <div className={"gx-h2h" + (sl === "BE" && (!rows[i - 1] || rows[i - 1][0] !== "BE") ? " gx-be147" : "")} style={i ? null : { borderTop: 0 }}>
@@ -3896,7 +3922,7 @@ function Matchup({ s, setS, wk, setWk }) {
         {sit(x, a)}{sit(y, b)}
         {(() => { /* gx119-popup */ const z = bx118 ? rows.map((r) => [r[1], r[2]]).flat().find((v) => v && v.id + "|" + v.dt === bx118) : null; return z ? <GxBox119 s={s} p={z} onClose={() => setBx118("")} /> : null; })()}
       </div>
-      <div className="gx-wt114">{wkLive135 && !over ? <><div><small>Week live</small><b><GxAnimNum131 v={aA} /></b><small>{"proj " + Math.round(fa)}</small></div><div className="r"><small>Week live</small><b><GxAnimNum131 v={aB} /></b><small>{"proj " + Math.round(fb)}</small></div></> : <><div><small>{over ? "Week final" : "Week projected"}</small><b>{Math.round(fa)}</b></div><div className="r"><small>{over ? "Week final" : "Week projected"}</small><b>{Math.round(fb)}</b></div></>}</div>
+      <div className={"gx-wt114" + (wkLive135 && !over ? " lv331" : "")}>{wkLive135 && !over ? <><div><small>Week live</small><b><GxAnimNum131 v={aA} /></b><small>{"proj " + Math.round(fa)}</small></div><div className="r"><small>Week live</small><b><GxAnimNum131 v={aB} /></b><small>{"proj " + Math.round(fb)}</small></div></> : <><div><small>{over ? "Week final" : "Week projected"}</small><b>{Math.round(fa)}</b></div><div className="r"><small>{over ? "Week final" : "Week projected"}</small><b>{Math.round(fb)}</b></div></>}</div>
       <div className="text-xs text-slate-500" style={{ display: "flex", marginTop: 6 }}>
         <span>{gamesMoves(s, a, wk, A)}</span><span style={{ marginLeft: "auto" }}>{gamesMoves(s, b, wk, B)}</span>
       </div>
