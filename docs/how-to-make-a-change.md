@@ -2,7 +2,7 @@
 
 Read this first in any new session about Fantasy Islands GM. It covers everything through change 251 (Nov 9, 2026); changes 252 to 274 are described by the first line of each file in `changes/done/` and by `docs/notes/`. It adds to the Oct 11 handoff PDF, which still holds the background: league settings, data files and alert keys.
 
-**Next change number: 331.** Whoever installs a change bumps this number and adds one line to the change log at the bottom.
+**Next change number: 332.** Whoever installs a change bumps this number and adds one line to the change log at the bottom.
 
 ## 1. Who Kuvar is and how to talk to him
 
@@ -257,6 +257,7 @@ Recent rows (add new ones here):
 | 328 | One alert for a line shuffle (Kuvar, Dec 1: spammed when several players move lines). `gm_lines.send_alerts` collects every line / PP1 / star-line alert from one read and `group_alert328` sends one: 'VAN line shuffle: Boeser, Garland' or 'Line shuffles: VAN (...); EDM (...)' (4 names per team, then '+N more'); a single move keeps its old text. Injury watch alerts ('watch') still go one by one |
 | 329 | Phone alerts stay on: when the app opens and the phone has dropped its alert sign-up, it signs up again by itself (see the first line of `changes/done/329-alerts-stay-on.py`) |
 | 330 | Design system (Dec 10): every CSS text size snaps to 10 sizes (`--fs-10` ... `--fs-30`), corner rounding to `--r-xs/sm/md/lg/pill` (4/8/12/16/999), odd-pixel padding/margin/gap go up to even, shadows `--sh-ring`, `--sh-1`, `--sh-2`, `--sh-stick`, easing `--ease`; even-width digits on the whole page (`tabular-nums`), themed text selection, focus ring and scrollbars. Use these tokens in new CSS. Colours and fonts unchanged |
+| 331 | Matchup scoreboard (Dec 10): the header is one panel `gx-sb330` (inside `gx-sb330w` with the matchup arrows): team pic + name on each side, status in the middle (Final, a pulsing dot + Live, or Day N of 7), big scores (`--fs-display` 44px, 36px on phone), win ring, projected line at the bottom (`data-gx="114w"`). White only while live: scores (`.lv`), row points (`gx-on157` now only for `p.st === "L"`), the totals row (only when `state === "live"`), week totals (`lv331`), and the day lead in the totals row is grey, not green/red |
 | (no number) | `.github/workflows/sync-watch.yml`: every 30 minutes, one ntfy alert when the newest "sync" commit is 50 to 80 minutes old, and again at 6 hours |
 
 ## 9. Open ideas Kuvar has not chosen yet
