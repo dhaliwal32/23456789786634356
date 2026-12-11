@@ -218,6 +218,11 @@
 "k": "back",
 "was": "2027-09-15"
 },
+"3535": {
+"d": "2026-12-11",
+"k": "new",
+"now": "2026-12-15"
+},
 "3648008": {
 "d": "2026-12-11",
 "k": "later",
@@ -640,11 +645,9 @@
 "was": "2026-12-09"
 },
 "5080172": {
-"d": "2026-12-08",
-"k": "later",
-"nd": "2026-12-08",
-"now": "2026-12-12",
-"was": "2026-12-01"
+"d": "2026-12-11",
+"k": "back",
+"was": "2026-12-12"
 },
 "5080227": {
 "d": "2026-12-08",
@@ -921,6 +924,11 @@
 "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
 "status": "Injured Reserve"
 },
+"3535": {
+"back": "2026-12-15",
+"note": "out",
+"status": "Out"
+},
 "3648008": {
 "back": "2026-12-15",
 "note": "out",
@@ -1189,11 +1197,6 @@
 "5080162": {
 "back": "2026-12-27",
 "note": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
-"status": "Injured Reserve"
-},
-"5080172": {
-"back": "2026-12-12",
-"note": "Yurov (upper body) could be ready to return as early as Saturday against Winnipeg, Michael Russo of The Athletic reports.",
 "status": "Injured Reserve"
 },
 "5080177": {
