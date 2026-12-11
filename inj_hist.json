@@ -185,11 +185,11 @@
 "was": "2026-12-03"
 },
 "3900240": {
-"d": "2026-12-10",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-10",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "3904177": {
 "d": "2026-12-05",
@@ -896,8 +896,8 @@
 },
 "3900240": {
 "back": "2026-12-12",
-"note": "DeBrusk (upper body) won't play Thursday versus the Predators, Canucks play-by-play announcer Brendan Batchelor reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3904177": {
 "back": "2026-12-14",
