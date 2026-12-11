@@ -118,9 +118,9 @@
 "was": "2026-12-17"
 },
 "3042054": {
-"d": "2026-12-08",
-"k": "new",
-"now": "2026-12-11"
+"d": "2026-12-11",
+"k": "back",
+"was": ""
 },
 "3042081": {
 "d": "2026-12-08",
@@ -411,6 +411,11 @@
 "now": "2027-04-01",
 "was": "2026-12-08"
 },
+"4233880": {
+"d": "2026-12-11",
+"k": "new",
+"now": "2026-12-12"
+},
 "4233884": {
 "d": "2026-12-10",
 "k": "new",
@@ -635,11 +640,9 @@
 "was": ""
 },
 "5136696": {
-"d": "2026-12-09",
-"k": "later",
-"nd": "2026-12-08",
-"now": "2026-12-12",
-"was": "2026-11-27"
+"d": "2026-12-11",
+"k": "back",
+"was": ""
 },
 "5146599": {
 "d": "2026-12-07",
@@ -863,11 +866,6 @@
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
-"3042054": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "3042085": {
 "back": "2026-12-27",
 "note": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
@@ -1048,6 +1046,11 @@
 "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
 "status": "Injured Reserve"
 },
+"4233880": {
+"back": "2026-12-12",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "4233884": {
 "back": "2026-12-12",
 "note": "day-to-day",
@@ -1181,11 +1184,6 @@
 "5080232": {
 "back": "2027-01-25",
 "note": "ir",
-"status": "Injured Reserve"
-},
-"5136696": {
-"back": "",
-"note": "McWard (lower body) was on the ice for Tuesday's practice session, Mark Masters of TSN reports.",
 "status": "Injured Reserve"
 },
 "5146599": {
