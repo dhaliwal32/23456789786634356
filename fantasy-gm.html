@@ -2861,6 +2861,17 @@
   .gx-bx226 .fx2 b { color: var(--mute); }
   .gx-bx226 .dy b { color: var(--mute); }
   .gx-bx226 .sbd.lv332 .dy.td b { color: var(--ink); }
+  /* change 333 (install.py): even lists */
+  .gx-sc99.gx-rk106 > .gx-rk { padding-top: 0; padding-bottom: 0; }
+  .gx-sc99.gx-rk106 > .gx-rk > * { padding-top: 8px; padding-bottom: 8px; }
+  .gx-sc99.gx-rk106 > .gx-rk > .gx-face { padding-top: 0; padding-bottom: 0; }
+  .gx-sc99.gx-rk106 > .gx-rk.me { background: var(--card3, var(--card)); }
+  @media (max-width: 640px) {
+    .gx-sc99 { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
+  }
+  .gx-lk333 { display: flex; flex-direction: column; gap: 2px; min-width: 0; text-align: left; }
+  .gx-lk333 > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  @media (min-width: 641px) { .gx-lk333 { flex-direction: row; align-items: baseline; gap: 8px; } }
 </style>
 <script>(function(){var k="fantasy-islands-gm-theme";function pref(){try{return localStorage.getItem(k)||"auto"}catch(e){return"auto"}}function ap(){var v=pref(),d=v==="auto"?(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):v;document.documentElement.setAttribute("data-theme",d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d==="light"?"#f5f5f4":"#0c0d0f");}window.__themePref=pref;window.__setTheme=function(v){try{localStorage.setItem(k,v)}catch(e){}ap();window.dispatchEvent(new Event("gm-theme"));};ap();try{window.matchMedia("(prefers-color-scheme: light)").addEventListener("change",function(){ap();window.dispatchEvent(new Event("gm-theme"));});}catch(e){}})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2870,7 +2881,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="frlr36.14oze0m" data-file="build/app.js">
+<meta name="gx-build" content="157scpb.16xhd6f" data-file="build/app.js">
 </head>
 <body>
 <script>window.GAMES_DATA = null; document.write('<script src="games-data.js?t=' + Date.now() + '"><\/script>');</script>
@@ -5989,7 +6000,7 @@ function LeaguePage({ s, wk, go }) {
               <span className="n">{x.rec.n ? x.rec.w + "-" + x.rec.l + (x.rec.t ? "-" + x.rec.t : "") : "\u2013"}</span>
               <span className="n m-hide">{x.rec.n ? Math.round(x.rec.pf) : "\u2013"}</span>
               <span className="n m-hide">{Math.round(x.strength)}</span>
-              <span className="n">{od == null ? "\u2026" : <><span style={{ display: "inline-block", width: 38, height: 4, background: "var(--track)", verticalAlign: "middle", marginRight: 6 }}><span style={{ display: "block", height: 4, width: Math.round(od * 100) + "%", background: od >= 0.5 ? "var(--good)" : "var(--bad)" }}></span></span>{wpTxt(od)}</>}</span>
+              <span className="n">{od == null ? "\u2026" : <><span style={{ display: "inline-block", width: 38, height: 4, background: "var(--track)", verticalAlign: "middle", marginRight: 6 }}><span style={{ display: "block", height: 4, width: Math.round(od * 100) + "%", background: od >= 0.5 ? "var(--ink2)" : "var(--line2)" /* 333: plain */ }}></span></span>{wpTxt(od)}</>}</span>
             </div>
           );
         })}
@@ -6003,9 +6014,9 @@ function LeaguePage({ s, wk, go }) {
             <div key={g.a + "-" + g.b} className="gx-lm" role="button" style={i ? null : { borderTop: 0 }} onClick={() => { window.__MATCH_SEL = i; go("matchup"); }}>
               <span className={"truncate" + (g.a === s.me ? " font-semibold" : "")}>{teamName(s, g.a)}</span>
               <span className="n m-hide">{f1(g.sa)}</span>
-              <span className="n" style={{ color: la ? "var(--good)" : "var(--bad)" }}>{wpTxt(g.p)}</span>
-              <span style={{ display: "flex", height: 4, gap: 2 }}><i style={{ display: "block", width: Math.round(g.p * 100) + "%", background: la ? "var(--good)" : "var(--bad)" }}></i><i style={{ display: "block", flex: 1, background: la ? "var(--bad)" : "var(--good)" }}></i></span>
-              <span style={{ color: la ? "var(--bad)" : "var(--good)" }}>{wpTxt(1 - g.p)}</span>
+              <span className="n" style={{ color: la ? "var(--ink)" : "var(--mute)" }}>{wpTxt(g.p)}</span>
+              <span style={{ display: "flex", height: 4, gap: 2 }}><i style={{ display: "block", width: Math.round(g.p * 100) + "%", background: la ? "var(--ink2)" : "var(--line2)" }}></i><i style={{ display: "block", flex: 1, background: la ? "var(--line2)" : "var(--ink2)" }}></i></span>
+              <span style={{ color: la ? "var(--mute)" : "var(--ink)" }}>{wpTxt(1 - g.p)}</span>
               <span className="m-hide">{f1(g.sb)}</span>
               <span className="truncate text-right">{teamName(s, g.b)}</span>
             </div>
@@ -6014,7 +6025,7 @@ function LeaguePage({ s, wk, go }) {
         {games.length ? <div className="text-xs text-slate-500" style={{ paddingTop: 8, borderTop: "1px solid var(--line)" }}>Tap a matchup to open it on the Matchup page.</div> : null}
       </div>
       <button type="button" className="gx-lk" onClick={() => go("league", "playoffs")}>
-        <span>Playoff schedule</span><span className="text-sm text-slate-500" style={{ marginLeft: 8 }}>who has the most games in the playoff weeks</span>
+        <span className="gx-lk333"><span>Playoff schedule</span><span className="text-sm text-slate-500">who has the most games in the playoff weeks</span></span>
         <span className="sec-chev shut" style={{ margin: "0 4px 0 auto" }}></span>
       </button>
     </div>
