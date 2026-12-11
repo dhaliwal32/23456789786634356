@@ -17,6 +17,11 @@
 "k": "news",
 "nd": "2026-12-09"
 },
+"2562618": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
+},
 "2562622": {
 "d": "2026-12-08",
 "k": "back",
@@ -365,6 +370,11 @@
 "nd": "2026-12-10",
 "now": "2027-04-01",
 "was": "2026-12-08"
+},
+"4233884": {
+"d": "2026-12-10",
+"k": "new",
+"now": "2026-12-12"
 },
 "4268771": {
 "d": "2026-12-09",
@@ -758,6 +768,11 @@
 "note": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM repor",
 "status": "Injured Reserve"
 },
+"2562618": {
+"back": "2026-12-12",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "2563060": {
 "back": "2026-12-12",
 "note": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
@@ -1052,6 +1067,11 @@
 "back": "2027-04-01",
 "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
 "status": "Injured Reserve"
+},
+"4233884": {
+"back": "2026-12-12",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233890": {
 "back": "2026-12-12",
