@@ -2,7 +2,7 @@
 
 Read this first in any new session about Fantasy Islands GM. It covers everything through change 251 (Nov 9, 2026); changes 252 to 274 are described by the first line of each file in `changes/done/` and by `docs/notes/`. It adds to the Oct 11 handoff PDF, which still holds the background: league settings, data files and alert keys.
 
-**Next change number: 329.** Whoever installs a change bumps this number and adds one line to the change log at the bottom.
+**Next change number: 331.** Whoever installs a change bumps this number and adds one line to the change log at the bottom.
 
 ## 1. Who Kuvar is and how to talk to him
 
@@ -276,3 +276,4 @@ Recent rows (add new ones here):
 - 209 follow-up: Summary could add a week stat line (G, A, SOG).
 - 211 follow-up: if Watch still opens inside the home screen app, his iPhone may be older than iOS 17.
 - Don't bring back Player Talk / Reddit or 3D models unless he asks.
+| 330 | Design system (Dec 10): every CSS text size snaps to 10 sizes (`--fs-10` ... `--fs-30`), corner rounding to `--r-xs/sm/md/lg/pill` (4/8/12/16/999), odd-pixel padding/margin/gap go up to even, shadows `--sh-ring`, `--sh-1`, `--sh-2`, `--sh-stick`, easing `--ease`; even-width digits on the whole page (`tabular-nums`), themed text selection, focus ring and scrollbars. Use these tokens in new CSS. Colours and fonts unchanged |
