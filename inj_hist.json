@@ -33,11 +33,11 @@
 "was": "2026-12-11"
 },
 "2563060": {
-"d": "2026-12-09",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-09",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "2590829": {
 "d": "2026-12-08",
@@ -221,11 +221,11 @@
 "now": "2026-12-12"
 },
 "3941973": {
-"d": "2026-12-09",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-09",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "3941974": {
 "d": "2026-12-10",
@@ -336,11 +336,11 @@
 "was": "2026-12-08"
 },
 "4233627": {
-"d": "2026-12-10",
-"k": "later",
+"d": "2026-12-11",
+"k": "dtd",
 "nd": "2026-12-08",
 "now": "2026-12-12",
-"was": "2026-12-10"
+"was": "Out"
 },
 "4233637": {
 "d": "2026-12-10",
@@ -731,8 +731,8 @@
 },
 "2563060": {
 "back": "2026-12-12",
-"note": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "2590829": {
 "back": "2026-12-27",
@@ -921,8 +921,8 @@
 },
 "3941973": {
 "back": "2026-12-12",
-"note": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3942043": {
 "back": "2026-12-12",
@@ -1001,8 +1001,8 @@
 },
 "4233627": {
 "back": "2026-12-12",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233637": {
 "back": "2026-12-12",
