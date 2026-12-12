@@ -370,10 +370,11 @@
 "was": "Out"
 },
 "4233637": {
-"d": "2026-12-10",
-"k": "new",
-"nd": "2026-12-11",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "later",
+"nd": "2026-12-12",
+"now": "2026-12-13",
+"was": "2026-12-12"
 },
 "4233648": {
 "d": "2026-12-10",
@@ -1000,9 +1001,9 @@
 "status": "Day-To-Day"
 },
 "4233637": {
-"back": "2026-12-12",
-"note": "Thomas (lower body) is considered day-to-day, the team announced Friday.",
-"status": "Day-To-Day"
+"back": "2026-12-13",
+"note": "Thomas (lower body) will not play in Saturday's road contest against the Stars, per Elise Butler of the Blues' official site.",
+"status": "Out"
 },
 "4233643": {
 "back": "2026-12-26",
