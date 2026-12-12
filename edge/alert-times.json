@@ -950,5 +950,13 @@
 "goal": null,
 "period": 3,
 "clock": "19:21"
+},
+{
+"sent": "2026-12-12T18:20:22Z",
+"msg": "Goal by Charlie McAvoy (2)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "07:17"
 }
 ]
