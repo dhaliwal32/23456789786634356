@@ -491,6 +491,18 @@
    "via": "urgent",
    "sent_at": "2026-12-12T18:31:41Z",
    "seen": "2026-12-12T18:31:41Z"
+  },
+  {
+   "k": "2026-12-12|1ee6803e9fad",
+   "at": "2026-12-12T18:37:13Z",
+   "title": "Fantasy GM",
+   "text": "Silovs not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T18:37:13Z",
+   "seen": "2026-12-12T18:37:13Z"
   }
  ],
  "sent": {
