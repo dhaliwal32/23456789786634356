@@ -383,9 +383,9 @@
 "was": "2026-12-08"
 },
 "4233880": {
-"d": "2026-12-11",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "back",
+"was": "2026-12-12"
 },
 "4233884": {
 "d": "2026-12-12",
@@ -594,10 +594,9 @@
 "was": "2026-12-07"
 },
 "5149157": {
-"d": "2026-12-11",
-"k": "dtd",
-"now": "2026-12-12",
-"was": "Out"
+"d": "2026-12-12",
+"k": "back",
+"was": "2026-12-12"
 },
 "5149241": {
 "d": "2026-12-06",
@@ -1005,11 +1004,6 @@
 "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
 "status": "Injured Reserve"
 },
-"4233880": {
-"back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "4233890": {
 "back": "2027-01-24",
 "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
@@ -1159,11 +1153,6 @@
 "back": "2027-03-23",
 "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
 "status": "Injured Reserve"
-},
-"5149157": {
-"back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "5149204": {
 "back": "2026-12-31",
