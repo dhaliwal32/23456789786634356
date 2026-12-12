@@ -502,7 +502,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-12T18:37:13Z",
-   "seen": "2026-12-12T20:10:00Z"
+   "seen": "2026-12-12T20:15:57Z"
   },
   {
    "k": "2026-12-12|52481740e776",
@@ -538,7 +538,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-12T20:09:59Z",
-   "seen": "2026-12-12T20:09:59Z"
+   "seen": "2026-12-12T20:15:57Z"
+  },
+  {
+   "k": "2026-12-12|group328|460c28a8bd7f|63e9944f4715|f583907335ce",
+   "at": "2026-12-12T20:16:22Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: MIN (Hartman); TB (Mikheyev, Girgensons)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T20:16:22Z",
+   "seen": "2026-12-12T20:16:22Z"
   }
  ],
  "sent": {

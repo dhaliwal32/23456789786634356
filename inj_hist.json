@@ -188,11 +188,11 @@
 "was": "2026-12-06"
 },
 "3652598": {
-"d": "2026-12-11",
-"k": "dtd",
+"d": "2026-12-12",
+"k": "later",
 "nd": "2026-12-10",
-"now": "2026-12-12",
-"was": "Out"
+"now": "2026-12-15",
+"was": "2026-12-12"
 },
 "3735": {
 "d": "2026-12-12",
@@ -263,9 +263,10 @@
 },
 "3942335": {
 "d": "2026-12-12",
-"k": "new",
+"k": "later",
 "nd": "2026-12-12",
-"now": "2026-12-18"
+"now": "2026-12-19",
+"was": "2026-12-18"
 },
 "3942459": {
 "d": "2026-12-07",
@@ -871,7 +872,7 @@
 "status": "Out"
 },
 "3652598": {
-"back": "2026-12-12",
+"back": "2026-12-15",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
@@ -911,7 +912,7 @@
 "status": "Injured Reserve"
 },
 "3942335": {
-"back": "2026-12-18",
+"back": "2026-12-19",
 "note": "Kaprizov (lower body) was placed on injured reserve Saturday, per Michael Russo of The Athletic.",
 "status": "Injured Reserve"
 },
