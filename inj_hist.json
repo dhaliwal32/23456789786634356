@@ -98,9 +98,10 @@
 "was": "2026-12-10"
 },
 "3042021": {
-"d": "2026-12-10",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "later",
+"now": "2027-02-13",
+"was": "2026-12-12"
 },
 "3042037": {
 "d": "2026-12-11",
@@ -155,11 +156,11 @@
 "was": ""
 },
 "3149633": {
-"d": "2026-12-11",
-"k": "dtd",
+"d": "2026-12-12",
+"k": "later",
 "nd": "2026-12-07",
-"now": "2026-12-12",
-"was": "Out"
+"now": "2026-12-15",
+"was": "2026-12-12"
 },
 "3151036": {
 "d": "2026-12-06",
@@ -254,10 +255,10 @@
 "was": "2026-12-10"
 },
 "3942043": {
-"d": "2026-12-09",
+"d": "2026-12-12",
 "k": "later",
 "nd": "2026-12-04",
-"now": "2026-12-12",
+"now": "2026-12-15",
 "was": "2026-12-05"
 },
 "3942459": {
@@ -268,9 +269,9 @@
 "was": "2026-12-08"
 },
 "3942714": {
-"d": "2026-12-09",
+"d": "2026-12-12",
 "k": "later",
-"now": "2026-12-12",
+"now": "2026-12-15",
 "was": "2026-12-01"
 },
 "3942866": {
@@ -792,7 +793,7 @@
 "status": "Out"
 },
 "3042021": {
-"back": "2026-12-12",
+"back": "2027-02-13",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
@@ -852,9 +853,9 @@
 "status": "Injured Reserve"
 },
 "3149633": {
-"back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-15",
+"note": "out",
+"status": "Out"
 },
 "3151036": {
 "back": "2027-01-18",
@@ -922,7 +923,7 @@
 "status": "Out"
 },
 "3942043": {
-"back": "2026-12-12",
+"back": "2026-12-15",
 "note": "Appleton (undisclosed) was placed on injured reserve Friday.",
 "status": "Injured Reserve"
 },
@@ -932,7 +933,7 @@
 "status": "Injured Reserve"
 },
 "3942714": {
-"back": "2026-12-12",
+"back": "2026-12-15",
 "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer",
 "status": "Injured Reserve"
 },
