@@ -13,9 +13,9 @@
 "nd": "2026-12-09"
 },
 "2562618": {
-"d": "2026-12-10",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "back",
+"was": ""
 },
 "2562622": {
 "d": "2026-12-08",
@@ -469,9 +469,9 @@
 "was": "2026-12-12"
 },
 "4697404": {
-"d": "2026-12-08",
+"d": "2026-12-12",
 "k": "later",
-"now": "2026-12-12",
+"now": "2026-12-15",
 "was": "2026-11-27"
 },
 "4697405": {
@@ -551,10 +551,10 @@
 "was": "2026-12-10"
 },
 "5075840": {
-"d": "2026-12-08",
+"d": "2026-12-12",
 "k": "later",
 "nd": "2026-12-04",
-"now": "2026-12-12",
+"now": "2026-12-15",
 "was": "2026-11-14"
 },
 "5080148": {
@@ -728,11 +728,6 @@
 "back": "2026-12-15",
 "note": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM repor",
 "status": "Injured Reserve"
-},
-"2562618": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "2563060": {
 "back": "2026-12-13",
@@ -1075,7 +1070,7 @@
 "status": "Injured Reserve"
 },
 "4697404": {
-"back": "2026-12-12",
+"back": "2026-12-15",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -1105,7 +1100,7 @@
 "status": "Injured Reserve"
 },
 "5075840": {
-"back": "2026-12-12",
+"back": "2026-12-15",
 "note": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
 "status": "Injured Reserve"
 },
