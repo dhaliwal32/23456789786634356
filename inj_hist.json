@@ -47,9 +47,9 @@
 "was": "2026-12-03"
 },
 "2976844": {
-"d": "2026-12-10",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "back",
+"was": "2026-12-12"
 },
 "2976850": {
 "d": "2026-12-10",
@@ -88,7 +88,7 @@
 "3041969": {
 "d": "2026-12-12",
 "k": "sooner",
-"nd": "2026-12-09",
+"nd": "2026-12-12",
 "now": "2026-12-31",
 "was": "2027-02-13"
 },
@@ -763,11 +763,6 @@
 "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
 "status": "Injured Reserve"
 },
-"2976844": {
-"back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "2976850": {
 "back": "2026-12-15",
 "note": "Maatta (upper body) probably won't return Saturday versus the Jets but could return during the Wild's upcoming homestand, Michael Russo of The Athletic reports.",
@@ -785,7 +780,7 @@
 },
 "3041969": {
 "back": "2026-12-31",
-"note": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday.",
+"note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturda",
 "status": "Injured Reserve"
 },
 "3041994": {

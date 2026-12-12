@@ -502,7 +502,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-12T18:37:13Z",
-   "seen": "2026-12-12T18:59:31Z"
+   "seen": "2026-12-12T19:05:32Z"
+  },
+  {
+   "k": "2026-12-12|52481740e776",
+   "at": "2026-12-12T19:05:55Z",
+   "title": "Fantasy GM",
+   "text": "Hartman joined Boldy's line (MIN)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T19:05:55Z",
+   "seen": "2026-12-12T19:05:55Z"
   }
  ],
  "sent": {
