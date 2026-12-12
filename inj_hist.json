@@ -533,6 +533,11 @@
 "k": "back",
 "was": ""
 },
+"4697383": {
+"d": "2026-12-11",
+"k": "new",
+"now": "2026-12-12"
+},
 "4697399": {
 "d": "2026-12-11",
 "k": "later",
@@ -1132,6 +1137,11 @@
 "back": "2026-12-17",
 "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
 "status": "Injured Reserve"
+},
+"4697383": {
+"back": "2026-12-12",
+"note": "out",
+"status": "Out"
 },
 "4697399": {
 "back": "2026-12-14",
