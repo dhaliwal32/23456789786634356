@@ -67,9 +67,10 @@
 "was": "2026-12-10"
 },
 "3025524": {
-"d": "2026-12-11",
-"k": "new",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "later",
+"now": "2026-12-15",
+"was": "2026-12-12"
 },
 "3025535": {
 "d": "2026-12-11",
@@ -755,7 +756,7 @@
 "status": "Injured Reserve"
 },
 "3025524": {
-"back": "2026-12-12",
+"back": "2026-12-15",
 "note": "Van Riemsdyk will not practice Friday due to an upper-body injury.",
 "status": "Day-To-Day"
 },
