@@ -195,10 +195,10 @@
 "was": "Out"
 },
 "3735": {
-"d": "2026-12-06",
+"d": "2026-12-12",
 "k": "later",
 "nd": "2026-12-07",
-"now": "2026-12-12",
+"now": "2026-12-18",
 "was": "2026-12-03"
 },
 "3891922": {
@@ -508,11 +508,9 @@
 "was": "2026-12-08"
 },
 "4874734": {
-"d": "2026-12-06",
-"k": "later",
-"nd": "2026-12-10",
-"now": "2026-12-14",
-"was": "2026-12-06"
+"d": "2026-12-12",
+"k": "back",
+"was": "2026-12-14"
 },
 "4874736": {
 "d": "2026-12-10",
@@ -895,7 +893,7 @@
 "status": "Day-To-Day"
 },
 "3735": {
-"back": "2026-12-12",
+"back": "2026-12-18",
 "note": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
 "status": "Injured Reserve"
 },
@@ -1106,8 +1104,8 @@
 },
 "4697399": {
 "back": "2026-12-14",
-"note": "out",
-"status": "Out"
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4697404": {
 "back": "2026-12-12",
@@ -1122,11 +1120,6 @@
 "4874733": {
 "back": "2026-12-26",
 "note": "ir",
-"status": "Injured Reserve"
-},
-"4874734": {
-"back": "2026-12-14",
-"note": "Bolduc (undisclosed) was placed on injured reserve Thursday, per the NHL Media Site.",
 "status": "Injured Reserve"
 },
 "4874741": {
