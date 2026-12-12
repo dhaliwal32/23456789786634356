@@ -515,6 +515,18 @@
    "via": "urgent",
    "sent_at": "2026-12-12T16:52:40Z",
    "seen": "2026-12-12T16:52:40Z"
+  },
+  {
+   "k": "2026-12-12|d24baf1d807a",
+   "at": "2026-12-12T17:27:06Z",
+   "title": "Fantasy GM",
+   "text": "Martinook left Jarvis's line (CAR)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T17:27:06Z",
+   "seen": "2026-12-12T17:27:06Z"
   }
  ],
  "sent": {
