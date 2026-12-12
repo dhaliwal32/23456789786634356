@@ -69,6 +69,7 @@
 "3025524": {
 "d": "2026-12-12",
 "k": "later",
+"nd": "2026-12-12",
 "now": "2026-12-15",
 "was": "2026-12-12"
 },
@@ -190,7 +191,7 @@
 "3652598": {
 "d": "2026-12-12",
 "k": "later",
-"nd": "2026-12-10",
+"nd": "2026-12-12",
 "now": "2026-12-15",
 "was": "2026-12-12"
 },
@@ -758,8 +759,8 @@
 },
 "3025524": {
 "back": "2026-12-15",
-"note": "Van Riemsdyk will not practice Friday due to an upper-body injury.",
-"status": "Day-To-Day"
+"note": "Van Riemsdyk (upper body) isn't expected to play Saturday.",
+"status": "Out"
 },
 "3025535": {
 "back": "2027-01-30",
@@ -873,8 +874,8 @@
 },
 "3652598": {
 "back": "2026-12-15",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "Iafallo (lower body) isn't in the lineup for Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
+"status": "Out"
 },
 "3735": {
 "back": "2026-12-18",
