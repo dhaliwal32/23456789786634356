@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-05|6243a2d5e3e9",
-   "at": "2026-12-05T17:45:38Z",
-   "title": "Fantasy GM",
-   "text": "Newhook left Suzuki's line (MTL)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-05T17:45:38Z",
-   "seen": "2026-12-05T17:45:38Z"
-  },
-  {
-   "k": "2026-12-05|363eeff9a56f",
-   "at": "2026-12-05T18:06:40Z",
-   "title": "Fantasy GM",
-   "text": "Murashov not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-05T18:06:40Z",
-   "seen": "2026-12-05T18:24:37Z"
-  },
-  {
-   "k": "2026-12-05|group328|92d1d5a99ce5|93f6c7102a80",
-   "at": "2026-12-05T18:19:04Z",
-   "title": "Fantasy GM",
-   "text": "DET line shuffle: Danielson, Kasper",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-05T18:19:04Z",
-   "seen": "2026-12-05T18:19:04Z"
-  },
-  {
-   "k": "2026-12-05|6d3d0db0a6c5",
-   "at": "2026-12-05T18:30:41Z",
-   "title": "Fantasy GM",
-   "text": "Silovs confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-05T18:30:41Z",
-   "seen": "2026-12-05T19:55:16Z"
-  },
-  {
    "k": "2026-12-05|d672a2422d4a",
    "at": "2026-12-05T20:25:43Z",
    "title": "Fantasy GM",
@@ -527,6 +479,18 @@
    "via": "urgent",
    "sent_at": "2026-12-12T17:27:06Z",
    "seen": "2026-12-12T17:27:06Z"
+  },
+  {
+   "k": "2026-12-12|2a225294f5f0",
+   "at": "2026-12-12T18:31:41Z",
+   "title": "Fantasy GM",
+   "text": "Hartman joined MIN PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T18:31:41Z",
+   "seen": "2026-12-12T18:31:41Z"
   }
  ],
  "sent": {
