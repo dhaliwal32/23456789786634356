@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-04|e5f8e00c53a1",
-   "at": "2026-12-05T04:17:30Z",
-   "title": "Fantasy GM",
-   "text": "McKenna joined TOR PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-05T04:17:30Z",
-   "seen": "2026-12-05T04:17:30Z"
-  },
-  {
    "k": "2026-12-05|6243a2d5e3e9",
    "at": "2026-12-05T17:45:38Z",
    "title": "Fantasy GM",
@@ -491,6 +479,18 @@
    "via": "urgent",
    "sent_at": "2026-12-12T03:07:27Z",
    "seen": "2026-12-12T03:07:27Z"
+  },
+  {
+   "k": "2026-12-12|d5e9f28286a0",
+   "at": "2026-12-12T15:42:30Z",
+   "title": "Fantasy GM",
+   "text": "Buchnevich joined STL PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T15:42:30Z",
+   "seen": "2026-12-12T15:42:30Z"
   }
  ],
  "sent": {
