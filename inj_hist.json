@@ -37,6 +37,7 @@
 "2590824": {
 "d": "2026-12-12",
 "k": "new",
+"nd": "2026-12-12",
 "now": "2026-12-15"
 },
 "2590829": {
@@ -122,10 +123,9 @@
 "was": ""
 },
 "3042056": {
-"d": "2026-12-11",
-"k": "new",
-"nd": "2026-12-12",
-"now": "2026-12-12"
+"d": "2026-12-12",
+"k": "back",
+"was": ""
 },
 "3042081": {
 "d": "2026-12-08",
@@ -670,10 +670,10 @@
 "was": "2026-12-12"
 },
 "5488": {
-"d": "2026-12-10",
-"k": "dtd",
-"now": "2026-12-12",
-"was": "Out"
+"d": "2026-12-12",
+"k": "later",
+"now": "2026-12-13",
+"was": "2026-12-12"
 },
 "5509": {
 "d": "2026-12-12",
@@ -737,7 +737,7 @@
 },
 "2590824": {
 "back": "2026-12-15",
-"note": "out",
+"note": "Gibson (undisclosed) is not available Saturday versus the Panthers, Ansar Khan of MLive.com reports.",
 "status": "Out"
 },
 "2590829": {
@@ -794,11 +794,6 @@
 "back": "2027-02-13",
 "note": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
 "status": "Injured Reserve"
-},
-"3042056": {
-"back": "",
-"note": "Bertuzzi (undisclosed) will be a game-time decision against Utah on Saturday, according to Ben Pope of the Chicago Sun-Times.",
-"status": "Day-To-Day"
 },
 "3042085": {
 "back": "2026-12-27",
@@ -1206,9 +1201,9 @@
 "status": "Injured Reserve"
 },
 "5488": {
-"back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-13",
+"note": "out",
+"status": "Out"
 },
 "5509": {
 "back": "2026-12-27",
