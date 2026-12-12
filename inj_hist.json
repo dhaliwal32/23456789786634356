@@ -333,10 +333,10 @@
 "was": "2026-12-07"
 },
 "4233566": {
-"d": "2026-12-07",
+"d": "2026-12-12",
 "k": "later",
 "nd": "2026-12-07",
-"now": "2026-12-26",
+"now": "2026-12-12",
 "was": "2026-12-04"
 },
 "4233568": {
@@ -364,11 +364,9 @@
 "was": "2026-12-08"
 },
 "4233627": {
-"d": "2026-12-11",
-"k": "dtd",
-"nd": "2026-12-08",
-"now": "2026-12-12",
-"was": "Out"
+"d": "2026-12-12",
+"k": "back",
+"was": "2026-12-12"
 },
 "4233637": {
 "d": "2026-12-12",
@@ -972,7 +970,7 @@
 "status": "Injured Reserve"
 },
 "4233566": {
-"back": "2026-12-26",
+"back": "2026-12-12",
 "note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
 },
@@ -985,11 +983,6 @@
 "back": "2026-12-15",
 "note": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
 "status": "Out"
-},
-"4233627": {
-"back": "2026-12-12",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4233637": {
 "back": "2026-12-13",
