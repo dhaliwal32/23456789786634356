@@ -479,6 +479,18 @@
    "via": "urgent",
    "sent_at": "2026-12-11T23:02:28Z",
    "seen": "2026-12-11T23:54:53Z"
+  },
+  {
+   "k": "2026-12-11|group328|696a768fcb36|a8a5e0d09b68|b37666da65ce",
+   "at": "2026-12-12T00:12:09Z",
+   "title": "Fantasy GM",
+   "text": "DET line shuffle: Arvidsson, Brandsegg-Nyg\u00e5rd, Danielson",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-12T00:12:09Z",
+   "seen": "2026-12-12T00:12:09Z"
   }
  ],
  "sent": {
