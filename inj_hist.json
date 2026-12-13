@@ -218,6 +218,11 @@
 "k": "back",
 "was": "2026-12-20"
 },
+"3900169": {
+"d": "2026-12-13",
+"k": "new",
+"now": "2026-12-14"
+},
 "3900240": {
 "d": "2026-12-12",
 "k": "later",
@@ -431,6 +436,11 @@
 "nd": "2026-12-12",
 "now": "2026-12-20",
 "was": "2026-11-02"
+},
+"4565235": {
+"d": "2026-12-13",
+"k": "new",
+"now": "2026-12-14"
 },
 "4565275": {
 "d": "2026-12-10",
@@ -861,6 +871,11 @@
 "note": "Kane (lower body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
 "status": "Injured Reserve"
 },
+"3900169": {
+"back": "2026-12-14",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3900240": {
 "back": "2026-12-14",
 "note": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia.",
@@ -1005,6 +1020,11 @@
 "back": "2026-12-20",
 "note": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
 "status": "Injured Reserve"
+},
+"4565235": {
+"back": "2026-12-14",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4587588": {
 "back": "2026-12-27",
