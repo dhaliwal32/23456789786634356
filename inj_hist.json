@@ -718,6 +718,11 @@
 "k": "back",
 "was": "2026-12-20"
 },
+"5798": {
+"d": "2026-12-12",
+"k": "new",
+"now": "2026-12-14"
+},
 "5833": {
 "d": "2026-12-10",
 "k": "news",
@@ -1239,6 +1244,11 @@
 "back": "2026-12-16",
 "note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
+},
+"5798": {
+"back": "2026-12-14",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5828": {
 "back": "2027-03-11",
