@@ -998,5 +998,13 @@
 "goal": null,
 "period": 3,
 "clock": "05:53"
+},
+{
+"sent": "2026-12-13T02:32:01Z",
+"msg": "Assist by Mikko Rantanen (24)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "13:51"
 }
 ]
