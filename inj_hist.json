@@ -553,6 +553,7 @@
 "5052": {
 "d": "2026-12-12",
 "k": "new",
+"nd": "2026-12-12",
 "now": "2026-12-15"
 },
 "5075840": {
@@ -702,10 +703,9 @@
 "was": "2026-12-12"
 },
 "5622": {
-"d": "2026-12-10",
-"k": "later",
-"now": "2026-12-14",
-"was": "2026-12-12"
+"d": "2026-12-12",
+"k": "back",
+"was": "2026-12-14"
 },
 "5657": {
 "d": "2026-12-11",
@@ -1101,7 +1101,7 @@
 },
 "5052": {
 "back": "2026-12-15",
-"note": "day-to-day",
+"note": "Myers exited and won't return to Saturday's game against St. Louis because of a lower-body injury.",
 "status": "Day-To-Day"
 },
 "5075840": {
@@ -1228,11 +1228,6 @@
 "back": "2026-12-16",
 "note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
-},
-"5622": {
-"back": "2026-12-14",
-"note": "out",
-"status": "Out"
 },
 "5828": {
 "back": "2027-03-11",
