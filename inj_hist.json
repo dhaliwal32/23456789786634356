@@ -623,11 +623,11 @@
 "was": "2026-12-08"
 },
 "5291941": {
-"d": "2026-12-12",
-"k": "dtd",
+"d": "2026-12-14",
+"k": "later",
 "nd": "2026-12-14",
-"now": "2026-12-14",
-"was": "Out"
+"now": "2026-12-16",
+"was": "2026-12-14"
 },
 "5342529": {
 "d": "2026-12-11",
@@ -1131,7 +1131,7 @@
 "status": "Injured Reserve"
 },
 "5291941": {
-"back": "2026-12-14",
+"back": "2026-12-16",
 "note": "Martone (illness) is considered a game-time decision for Monday's matchup against the Panthers, Gabriela Carroll of The Philadelphia Inquirer reports.",
 "status": "Day-To-Day"
 },
