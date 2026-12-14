@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-07|weekly-10",
-   "at": "2026-12-07T15:00:18Z",
-   "title": "Fantasy GM",
-   "text": "Week 10: you 419, Baltej's 532 (lost by 113). App was 2% off on your players.",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-07T15:00:18Z",
-   "seen": "2026-12-07T18:57:45Z"
-  },
-  {
    "k": "2026-12-07|5e9b38da8447",
    "at": "2026-12-07T15:46:21Z",
    "title": "Fantasy GM",
@@ -491,6 +479,18 @@
    "via": "urgent",
    "sent_at": "2026-12-14T00:13:29Z",
    "seen": "2026-12-14T00:13:29Z"
+  },
+  {
+   "k": "2026-12-14|weekly-11",
+   "at": "2026-12-14T15:03:30Z",
+   "title": "Fantasy GM",
+   "text": "Week 11: you 648, Binod's 320 (won by 328). App was 44% off on your players.",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-14T15:03:30Z",
+   "seen": "2026-12-14T15:03:30Z"
   }
  ],
  "sent": {
