@@ -1,32 +1,6 @@
 {
  "entries": [
   {
-   "at": "2026-11-21T12:04:55-07:00",
-   "day": "2026-11-21",
-   "mode": "on",
-   "text": "Start Arvidsson; bench Michkov.",
-   "gain": 1.4,
-   "before": 135.6,
-   "after": 137.0,
-   "moves": [
-    {
-     "id": 3120307,
-     "n": "Viktor Arvidsson",
-     "from": 7,
-     "to": 3,
-     "why": ""
-    },
-    {
-     "id": 5149170,
-     "n": "Matvei Michkov",
-     "from": 3,
-     "to": 7,
-     "why": ""
-    }
-   ],
-   "result": "done"
-  },
-  {
    "at": "2026-11-22T22:01:07-07:00",
    "day": "2026-11-23",
    "mode": "on",
@@ -3484,10 +3458,64 @@
     }
    ],
    "result": "done"
+  },
+  {
+   "at": "2026-12-13T22:05:13-07:00",
+   "day": "2026-12-14",
+   "mode": "on",
+   "text": "Start Zegras, Michkov, Landeskog; bench Laferriere, Farabee, Meier (no game).",
+   "gain": 15.8,
+   "before": 27.2,
+   "after": 43.0,
+   "moves": [
+    {
+     "id": 4565230,
+     "n": "Trevor Zegras",
+     "from": 7,
+     "to": 3,
+     "why": ""
+    },
+    {
+     "id": 4697725,
+     "n": "Alex Laferriere",
+     "from": 3,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 4352750,
+     "n": "Joel Farabee",
+     "from": 3,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 3899978,
+     "n": "Timo Meier",
+     "from": 3,
+     "to": 7,
+     "why": "no game"
+    },
+    {
+     "id": 5149170,
+     "n": "Matvei Michkov",
+     "from": 7,
+     "to": 3,
+     "why": ""
+    },
+    {
+     "id": 2562609,
+     "n": "Gabriel Landeskog",
+     "from": 7,
+     "to": 3,
+     "why": ""
+    }
+   ],
+   "result": "done"
   }
  ],
  "state": {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "notes": 0,
   "sent": [],
   "planned": {}
