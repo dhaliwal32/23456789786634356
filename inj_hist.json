@@ -487,9 +487,9 @@
 "was": "2026-11-02"
 },
 "4565235": {
-"d": "2026-12-13",
-"k": "new",
-"now": "2026-12-14"
+"d": "2026-12-14",
+"k": "back",
+"was": "2026-12-14"
 },
 "4565275": {
 "d": "2026-12-10",
@@ -1009,11 +1009,6 @@
 "back": "2026-12-20",
 "note": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
 "status": "Injured Reserve"
-},
-"4565235": {
-"back": "2026-12-14",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4587588": {
 "back": "2026-12-27",
