@@ -1054,5 +1054,13 @@
 "goal": null,
 "period": 1,
 "clock": "08:17"
+},
+{
+"sent": "2026-12-14T01:35:41Z",
+"msg": "Assist by Alexis Lafreniere (19)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "13:18"
 }
 ]
