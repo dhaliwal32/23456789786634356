@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-06|dc92806a5fc3",
-   "at": "2026-12-06T23:34:13Z",
-   "title": "Fantasy GM",
-   "text": "Skinner confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-06T23:34:13Z",
-   "seen": "2026-12-07T00:54:13Z"
-  },
-  {
    "k": "2026-12-07|weekly-10",
    "at": "2026-12-07T15:00:18Z",
    "title": "Fantasy GM",
@@ -491,6 +479,18 @@
    "via": "urgent",
    "sent_at": "2026-12-13T21:16:17Z",
    "seen": "2026-12-13T21:16:17Z"
+  },
+  {
+   "k": "2026-12-13|18a613ba24e6",
+   "at": "2026-12-14T00:13:29Z",
+   "title": "Fantasy GM",
+   "text": "Holmstrom joined NYI PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-14T00:13:29Z",
+   "seen": "2026-12-14T00:13:29Z"
   }
  ],
  "sent": {
