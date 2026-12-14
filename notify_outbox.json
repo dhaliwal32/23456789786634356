@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-07|rw258|date|5161|2027-01-12|2026-12-27",
-   "at": "2026-12-07T18:52:42Z",
-   "title": "Fantasy GM",
-   "text": "Duchene return moved to Dec 27 (was Jan 12)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-07T18:52:42Z",
-   "seen": "2026-12-07T18:52:42Z"
-  },
-  {
    "k": "2026-12-07|6c480fff3de9",
    "at": "2026-12-07T22:39:24Z",
    "title": "Fantasy GM",
@@ -442,7 +430,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-14T15:03:30Z",
-   "seen": "2026-12-14T18:50:01Z"
+   "seen": "2026-12-14T18:56:13Z"
   },
   {
    "k": "2026-12-14|717c1a6d62e9",
