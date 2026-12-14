@@ -616,10 +616,10 @@
 "was": "2026-12-10"
 },
 "5216907": {
-"d": "2026-12-08",
+"d": "2026-12-14",
 "k": "later",
 "nd": "2026-12-11",
-"now": "2026-12-29",
+"now": "2026-12-19",
 "was": "2026-12-08"
 },
 "5291941": {
@@ -659,9 +659,8 @@
 },
 "5614": {
 "d": "2026-12-14",
-"k": "later",
-"now": "2026-12-14",
-"was": "2026-12-12"
+"k": "back",
+"was": "2026-12-14"
 },
 "5622": {
 "d": "2026-12-12",
@@ -1126,7 +1125,7 @@
 "status": "Injured Reserve"
 },
 "5216907": {
-"back": "2026-12-29",
+"back": "2026-12-19",
 "note": "Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News.",
 "status": "Injured Reserve"
 },
@@ -1158,11 +1157,6 @@
 "5592": {
 "back": "2027-01-09",
 "note": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
-"status": "Injured Reserve"
-},
-"5614": {
-"back": "2026-12-14",
-"note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
 "status": "Injured Reserve"
 },
 "5828": {
