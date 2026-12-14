@@ -259,6 +259,12 @@
 "now": "2026-12-19",
 "was": "2026-12-12"
 },
+"3904177": {
+"d": "2026-12-14",
+"k": "later",
+"now": "2026-12-18",
+"was": "2026-12-14"
+},
 "3904178": {
 "d": "2026-12-09",
 "k": "back",
@@ -341,6 +347,12 @@
 "d": "2026-12-12",
 "k": "new",
 "now": "2026-12-14"
+},
+"4024868": {
+"d": "2026-12-14",
+"k": "later",
+"now": "2026-12-26",
+"was": "2026-12-14"
 },
 "4024950": {
 "d": "2026-12-12",
@@ -501,10 +513,10 @@
 "was": "Out"
 },
 "4697399": {
-"d": "2026-12-11",
+"d": "2026-12-14",
 "k": "later",
 "nd": "2026-12-12",
-"now": "2026-12-14",
+"now": "2026-12-22",
 "was": "2026-12-12"
 },
 "4697404": {
@@ -879,7 +891,7 @@
 "status": "Injured Reserve"
 },
 "3904177": {
-"back": "2026-12-14",
+"back": "2026-12-18",
 "note": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
 "status": "Out"
 },
@@ -929,7 +941,7 @@
 "status": "Day-To-Day"
 },
 "4024868": {
-"back": "2026-12-14",
+"back": "2026-12-26",
 "note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
 "status": "Injured Reserve"
 },
@@ -1039,7 +1051,7 @@
 "status": "Day-To-Day"
 },
 "4697399": {
-"back": "2026-12-14",
+"back": "2026-12-22",
 "note": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
 "status": "Injured Reserve"
 },
