@@ -431,6 +431,18 @@
    "via": "urgent",
    "sent_at": "2026-12-15T15:12:51Z",
    "seen": "2026-12-15T15:12:51Z"
+  },
+  {
+   "k": "2026-12-15|6d3d0db0a6c5",
+   "at": "2026-12-15T16:17:11Z",
+   "title": "Fantasy GM",
+   "text": "Silovs confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-15T16:17:11Z",
+   "seen": "2026-12-15T16:17:11Z"
   }
  ],
  "sent": {
