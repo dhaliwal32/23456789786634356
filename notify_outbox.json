@@ -430,7 +430,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-15T16:17:11Z",
-   "seen": "2026-12-15T17:45:58Z"
+   "seen": "2026-12-15T17:51:56Z"
   },
   {
    "k": "2026-12-15|1e32ad211ebe",
@@ -443,6 +443,18 @@
    "via": "urgent",
    "sent_at": "2026-12-15T17:34:17Z",
    "seen": "2026-12-15T17:34:17Z"
+  },
+  {
+   "k": "2026-12-15|c0d3b02539c1",
+   "at": "2026-12-15T17:51:56Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-15T17:51:56Z",
+   "seen": "2026-12-15T17:51:56Z"
   }
  ],
  "sent": {
@@ -1988,6 +2000,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (10:39 AM):\ntoday: Start Skinner (85% to start); bench Sorokin. +1.6"
+  },
+  {
+   "at": "2026-12-15T17:51:57Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (10:51 AM):\ntoday: Start Sorokin (100% to start); bench Skinner. +3.5"
   }
  ]
 }
