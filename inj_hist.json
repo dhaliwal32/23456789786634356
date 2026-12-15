@@ -587,9 +587,8 @@
 },
 "5550": {
 "d": "2026-12-15",
-"k": "dtd",
-"now": "2026-12-16",
-"was": "Out"
+"k": "back",
+"was": "2026-12-16"
 },
 "5614": {
 "d": "2026-12-14",
@@ -1067,11 +1066,6 @@
 "back": "2027-09-15",
 "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
 "status": "Injured Reserve"
-},
-"5550": {
-"back": "2026-12-16",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "5592": {
 "back": "2027-01-09",
