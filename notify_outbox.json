@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-07|6c480fff3de9",
-   "at": "2026-12-07T22:39:24Z",
-   "title": "Fantasy GM",
-   "text": "Protas left Tuch's line (WSH)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-07T22:39:24Z",
-   "seen": "2026-12-07T22:39:24Z"
-  },
-  {
-   "k": "2026-12-07|rw258|date|5161|2026-12-27|2027-01-12",
-   "at": "2026-12-07T22:55:03Z",
-   "title": "Fantasy GM",
-   "text": "Duchene return moved to Jan 12 (was Dec 27)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-07T22:55:03Z",
-   "seen": "2026-12-07T22:55:03Z"
-  },
-  {
-   "k": "2026-12-07|ada87e434db5",
-   "at": "2026-12-08T01:48:20Z",
-   "title": "Fantasy GM",
-   "text": "Protas left Tuch's line (WSH)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-08T01:48:20Z",
-   "seen": "2026-12-08T01:48:20Z"
-  },
-  {
    "k": "2026-12-08|f746e33eea7e",
    "at": "2026-12-08T15:17:35Z",
    "title": "Fantasy GM",
@@ -443,6 +407,18 @@
    "via": "urgent",
    "sent_at": "2026-12-14T15:07:39Z",
    "seen": "2026-12-14T15:07:39Z"
+  },
+  {
+   "k": "2026-12-14|fcabdc0a6da2",
+   "at": "2026-12-15T02:22:00Z",
+   "title": "Fantasy GM",
+   "text": "Landeskog left Necas's line (COL)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-15T02:22:00Z",
+   "seen": "2026-12-15T02:22:00Z"
   }
  ],
  "sent": {
