@@ -430,7 +430,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-15T16:17:11Z",
-   "seen": "2026-12-15T17:27:55Z"
+   "seen": "2026-12-15T17:33:58Z"
+  },
+  {
+   "k": "2026-12-15|1e32ad211ebe",
+   "at": "2026-12-15T17:34:17Z",
+   "title": "Fantasy GM",
+   "text": "Buchnevich joined STL PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-15T17:34:17Z",
+   "seen": "2026-12-15T17:34:17Z"
   }
  ],
  "sent": {
