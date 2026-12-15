@@ -35,7 +35,7 @@
 "2590824": {
 "d": "2026-12-15",
 "k": "later",
-"nd": "2026-12-12",
+"nd": "2026-12-15",
 "now": "2026-12-17",
 "was": "2026-12-15"
 },
@@ -45,11 +45,11 @@
 "nd": "2026-12-08"
 },
 "2968818": {
-"d": "2026-12-14",
-"k": "dtd",
+"d": "2026-12-15",
+"k": "later",
 "nd": "2026-12-13",
-"now": "2026-12-15",
-"was": "Out"
+"now": "2027-01-01",
+"was": "2026-12-15"
 },
 "2976844": {
 "d": "2026-12-12",
@@ -327,10 +327,10 @@
 "was": "2026-12-12"
 },
 "4065019": {
-"d": "2026-12-12",
+"d": "2026-12-15",
 "k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-15",
+"now": "2026-12-17",
 "was": "2026-12-05"
 },
 "4233566": {
@@ -644,7 +644,7 @@
 },
 "2590824": {
 "back": "2026-12-17",
-"note": "out",
+"note": "Gibson (undisclosed) is day-to-day and won't be in the lineup for Tuesday's home matchup against the Kings, Ansar Khan of MLive.com reports.",
 "status": "Out"
 },
 "2590829": {
@@ -663,9 +663,9 @@
 "status": "Injured Reserve"
 },
 "2968818": {
-"back": "2026-12-15",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2027-01-01",
+"note": "out",
+"status": "Out"
 },
 "2976842": {
 "back": "2027-02-08",
@@ -868,7 +868,7 @@
 "status": "Injured Reserve"
 },
 "4065019": {
-"back": "2026-12-15",
+"back": "2026-12-17",
 "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
 "status": "Injured Reserve"
 },
