@@ -201,6 +201,11 @@
 "k": "back",
 "was": ""
 },
+"3151096": {
+"d": "2026-12-15",
+"k": "new",
+"now": "2026-12-16"
+},
 "3151297": {
 "d": "2026-12-15",
 "k": "back",
@@ -776,6 +781,11 @@
 "back": "2027-04-03",
 "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
 "status": "Injured Reserve"
+},
+"3151096": {
+"back": "2026-12-16",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3735": {
 "back": "2026-12-18",
