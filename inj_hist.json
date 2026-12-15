@@ -541,11 +541,9 @@
 "was": "2026-12-14"
 },
 "5216901": {
-"d": "2026-12-10",
-"k": "later",
-"nd": "2026-12-15",
-"now": "2026-12-15",
-"was": "2026-12-10"
+"d": "2026-12-15",
+"k": "back",
+"was": ""
 },
 "5216907": {
 "d": "2026-12-14",
@@ -1043,11 +1041,6 @@
 "5216877": {
 "back": "2027-05-01",
 "note": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
-"status": "Injured Reserve"
-},
-"5216901": {
-"back": "",
-"note": "O'Reilly (lower body) has been deemed a game-time decision for Tuesday's road clash against the Penguins, per Gabby Shirley of the Lightning's official site.",
 "status": "Injured Reserve"
 },
 "5216907": {
