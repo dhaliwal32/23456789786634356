@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-08|030b5a77c8f3",
-   "at": "2026-12-08T23:51:28Z",
-   "title": "Fantasy GM",
-   "text": "Bj\u00f6rck joined Connor's line (WPG)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-08T23:51:28Z",
-   "seen": "2026-12-08T23:51:28Z"
-  },
-  {
    "k": "2026-12-09|9a561865ea76",
    "at": "2026-12-09T13:38:57Z",
    "title": "Fantasy GM",
@@ -406,7 +394,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-15T16:17:11Z",
-   "seen": "2026-12-15T23:45:59Z"
+   "seen": "2026-12-15T23:52:24Z"
   },
   {
    "k": "2026-12-15|1e32ad211ebe",
@@ -430,7 +418,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-15T17:51:56Z",
-   "seen": "2026-12-15T23:45:58Z"
+   "seen": "2026-12-15T23:52:24Z"
   },
   {
    "k": "2026-12-15|4d147f465a43",
@@ -442,7 +430,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-15T23:45:58Z",
-   "seen": "2026-12-15T23:45:58Z"
+   "seen": "2026-12-15T23:52:24Z"
   }
  ],
  "sent": {
