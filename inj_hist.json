@@ -167,11 +167,9 @@
 "was": "2026-12-15"
 },
 "3648008": {
-"d": "2026-12-13",
-"k": "dtd",
-"nd": "2026-12-09",
-"now": "2026-12-15",
-"was": "Out"
+"d": "2026-12-15",
+"k": "back",
+"was": ""
 },
 "3652598": {
 "d": "2026-12-13",
@@ -760,11 +758,6 @@
 "back": "2027-09-15",
 "note": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
 "status": "Injured Reserve"
-},
-"3648008": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "3652598": {
 "back": "2026-12-15",
