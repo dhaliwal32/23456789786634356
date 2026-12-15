@@ -427,8 +427,10 @@
    "text": "Byfield joined LA PP1",
    "section": "mine",
    "urgent": true,
-   "sent": false,
-   "seen": "2026-12-15T13:03:57Z"
+   "sent": true,
+   "seen": "2026-12-15T13:03:57Z",
+   "via": "morning325",
+   "sent_at": "2026-12-15T14:03:46Z"
   }
  ],
  "sent": {
