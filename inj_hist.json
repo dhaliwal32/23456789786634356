@@ -47,7 +47,7 @@
 "2968818": {
 "d": "2026-12-15",
 "k": "later",
-"nd": "2026-12-13",
+"nd": "2026-12-15",
 "now": "2027-01-01",
 "was": "2026-12-15"
 },
@@ -357,11 +357,6 @@
 "k": "back",
 "was": "2026-12-12"
 },
-"4233637": {
-"d": "2026-12-13",
-"k": "back",
-"was": "2026-12-13"
-},
 "4233648": {
 "d": "2026-12-10",
 "k": "back",
@@ -428,10 +423,9 @@
 "nd": "2026-12-10"
 },
 "4697383": {
-"d": "2026-12-13",
-"k": "dtd",
-"now": "2026-12-15",
-"was": "Out"
+"d": "2026-12-15",
+"k": "back",
+"was": ""
 },
 "4697399": {
 "d": "2026-12-14",
@@ -664,7 +658,7 @@
 },
 "2968818": {
 "back": "2027-01-01",
-"note": "out",
+"note": "Lindholm (upper body) is expected to miss multiple weeks, per Scott McLaughlin of WEEI.",
 "status": "Out"
 },
 "2976842": {
@@ -882,6 +876,11 @@
 "note": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
 "status": "Out"
 },
+"4233637": {
+"back": "2026-12-17",
+"note": "out",
+"status": "Out"
+},
 "4233643": {
 "back": "2026-12-26",
 "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
@@ -951,11 +950,6 @@
 "back": "2026-12-17",
 "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
 "status": "Injured Reserve"
-},
-"4697383": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4697399": {
 "back": "2026-12-22",

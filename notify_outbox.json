@@ -430,7 +430,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-15T16:17:11Z",
-   "seen": "2026-12-15T17:33:58Z"
+   "seen": "2026-12-15T17:39:56Z"
   },
   {
    "k": "2026-12-15|1e32ad211ebe",
@@ -1982,6 +1982,12 @@
    "kind": "urgent",
    "title": "Fantasy GM",
    "body": "Autopilot set your lineup (8:54 AM):\ntoday: Start Silovs (85% to start); bench Skinner. +2.6"
+  },
+  {
+   "at": "2026-12-15T17:39:57Z",
+   "kind": "urgent",
+   "title": "Fantasy GM",
+   "body": "Autopilot set your lineup (10:39 AM):\ntoday: Start Skinner (85% to start); bench Sorokin. +1.6"
   }
  ]
 }
