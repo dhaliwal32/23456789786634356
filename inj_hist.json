@@ -631,11 +631,11 @@
 "was": "2026-12-08"
 },
 "5291941": {
-"d": "2026-12-14",
-"k": "later",
+"d": "2026-12-15",
+"k": "dtd",
 "nd": "2026-12-14",
 "now": "2026-12-16",
-"was": "2026-12-14"
+"was": "Out"
 },
 "5342529": {
 "d": "2026-12-11",
@@ -666,9 +666,10 @@
 "was": ""
 },
 "5550": {
-"d": "2026-12-14",
-"k": "new",
-"now": "2026-12-16"
+"d": "2026-12-15",
+"k": "dtd",
+"now": "2026-12-16",
+"was": "Out"
 },
 "5614": {
 "d": "2026-12-14",
@@ -1094,8 +1095,8 @@
 },
 "5291941": {
 "back": "2026-12-16",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5334662": {
 "back": "2027-01-30",
@@ -1119,8 +1120,8 @@
 },
 "5550": {
 "back": "2026-12-16",
-"note": "Toffoli (illness) won't play against Vancouver on Monday, Curtis Pashelka of The San Jose Mercury News reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5592": {
 "back": "2027-01-09",
