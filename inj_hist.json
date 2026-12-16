@@ -23,11 +23,11 @@
 "was": "2026-12-15"
 },
 "2590824": {
-"d": "2026-12-15",
-"k": "later",
+"d": "2026-12-16",
+"k": "dtd",
 "nd": "2026-12-15",
 "now": "2026-12-17",
-"was": "2026-12-15"
+"was": "Out"
 },
 "2968818": {
 "d": "2026-12-15",
@@ -256,11 +256,11 @@
 "was": ""
 },
 "4024854": {
-"d": "2026-12-14",
-"k": "later",
+"d": "2026-12-16",
+"k": "dtd",
 "nd": "2026-12-14",
 "now": "2026-12-19",
-"was": "2026-12-14"
+"was": "Out"
 },
 "4024868": {
 "d": "2026-12-14",
@@ -323,16 +323,22 @@
 "was": "2026-12-09"
 },
 "4233576": {
-"d": "2026-12-13",
-"k": "later",
+"d": "2026-12-16",
+"k": "dtd",
 "nd": "2026-12-07",
 "now": "2026-12-17",
-"was": "2026-12-09"
+"was": "Out"
 },
 "4233627": {
 "d": "2026-12-12",
 "k": "back",
 "was": "2026-12-12"
+},
+"4233637": {
+"d": "2026-12-16",
+"k": "dtd",
+"now": "2026-12-17",
+"was": "Out"
 },
 "4233648": {
 "d": "2026-12-10",
@@ -572,8 +578,8 @@
 },
 "2590824": {
 "back": "2026-12-17",
-"note": "Gibson (undisclosed) is day-to-day and won't be in the lineup for Tuesday's home matchup against the Kings, Ansar Khan of MLive.com reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "2590829": {
 "back": "2026-12-27",
@@ -752,8 +758,8 @@
 },
 "4024854": {
 "back": "2026-12-19",
-"note": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4024868": {
 "back": "2026-12-26",
@@ -802,13 +808,13 @@
 },
 "4233576": {
 "back": "2026-12-17",
-"note": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233637": {
 "back": "2026-12-17",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233643": {
 "back": "2026-12-26",
