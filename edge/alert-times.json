@@ -1182,5 +1182,13 @@
 "goal": null,
 "period": 2,
 "clock": "09:38"
+},
+{
+"sent": "2026-12-16T05:00:19Z",
+"msg": "Goal by Cole Hutson (14)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "08:31"
 }
 ]
