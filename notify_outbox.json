@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-09|group328|3b747dd6ff35|5458e2adf4f4|bd79734dd306|ff5da4677dad",
-   "at": "2026-12-09T16:34:15Z",
-   "title": "Fantasy GM",
-   "text": "Line shuffles: EDM (Kapanen); NYI (Eklund); TB (Gourde, James)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-09T16:34:15Z",
-   "seen": "2026-12-09T16:34:15Z"
-  },
-  {
    "k": "2026-12-09|2e5b3f4f210f",
    "at": "2026-12-09T19:25:22Z",
    "title": "Fantasy GM",
@@ -443,6 +431,18 @@
    "via": "urgent",
    "sent_at": "2026-12-16T15:46:39Z",
    "seen": "2026-12-16T15:46:39Z"
+  },
+  {
+   "k": "2026-12-16|group328|1d75a33f1b9c|4111334db989|540c5dcef960|84072bfb0861|f479d65979e4",
+   "at": "2026-12-16T18:09:11Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: MIN (Hartman); SJ (Toffoli); TB (Mikheyev, Goncalves, Cirelli)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-16T18:09:11Z",
+   "seen": "2026-12-16T18:09:11Z"
   }
  ],
  "sent": {
