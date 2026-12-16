@@ -1110,5 +1110,13 @@
 "goal": "2026-12-15T04:42:41Z",
 "period": 4,
 "clock": "1:39"
+},
+{
+"sent": "2026-12-16T00:14:02Z",
+"msg": "Goal by Jackson Blake (13)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "03:08"
 }
 ]
