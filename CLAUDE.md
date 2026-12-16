@@ -14,11 +14,9 @@ If `docs/how-to-make-a-change.md` is missing, tell Kuvar to add it (copy from hi
 If anything here and those docs disagree, the docs win, except where this file talks about how Claude Code works.
 
 ## Talking to Kuvar
-- He is not a programmer. Plain words, short answers, no jargon, no emojis.
 - When he asks for a change, make it go live right away, then show him phone and laptop pictures and say in one or two lines what changed. Do not ask for approval first.
 - Never ask for ESPN cookies or API keys. They are GitHub Secrets (ESPN_S2, SWID, NTFY_TOPIC, ODDS_API_KEY).
 - Never put the app password in the repo or in a message.
-- Always show any email and confirm before sending anything.
 - Every pop-up slides in smoothly, closes by tapping outside it, and returns him exactly where he was. He called this "set in stone for every change" (Nov 14). Details in the rulebook, section 1.
 - Phone alerts come from the app itself (gm_push.py, change 278). ntfy is switched off; do not bring it back unless he asks.
 
@@ -34,7 +32,7 @@ If anything here and those docs disagree, the docs win, except where this file t
 ## Test before going live
 1. In a scratch copy of the repo: put the change in `changes/`, run `python3 install.py live`. Must print "finished", not "STOPPED".
 2. `npm install --prefix /tmp/babel @babel/standalone@7`, then `node build_app.js`. Check: `grep -c '_defineProperty({}, ' build/app.js` is 0, no `import`/`require("react` lines, all files in `build/` parse.
-3. Look at it with Playwright at 390 wide (phone) and 1200 wide (laptop), dark mode (`window.__setTheme("dark")`), time zone America/Vancouver. Section 4 of the doc lists every trick (serving React locally, made-up ESPN games, password-locked data, where to click).
+3. Screenshots/checks: Claude in Chrome at 390 wide (phone) and 1200 wide (laptop), dark mode (`window.__setTheme("dark")`), time zone America/Vancouver. Section 4 of the doc lists every trick (serving React locally, made-up ESPN games, password-locked data, where to click).
 4. Watch for page errors and `console.error`.
 
 ## Going live
