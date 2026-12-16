@@ -443,6 +443,18 @@
    "via": "urgent",
    "sent_at": "2026-12-16T18:09:11Z",
    "seen": "2026-12-16T18:09:11Z"
+  },
+  {
+   "k": "2026-12-16|group328|1d050a16e954|c4dd3190eae7",
+   "at": "2026-12-16T19:19:53Z",
+   "title": "Fantasy GM",
+   "text": "COL line shuffle: Svechkov, Schwartz",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-16T19:19:53Z",
+   "seen": "2026-12-16T19:19:53Z"
   }
  ],
  "sent": {
