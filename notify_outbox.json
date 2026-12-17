@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-10|c0d3b02539c1",
-   "at": "2026-12-10T16:05:10Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T23:56:06Z"
-  },
-  {
-   "k": "2026-12-10|7122c8e5ec8e",
-   "at": "2026-12-10T16:05:10Z",
-   "title": "Fantasy GM",
-   "text": "Skinner not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-10T16:05:10Z",
-   "seen": "2026-12-10T23:56:06Z"
-  },
-  {
    "k": "2026-12-10|c78da17f0c20",
    "at": "2026-12-10T17:32:31Z",
    "title": "Fantasy GM",
@@ -479,6 +455,30 @@
    "via": "urgent",
    "sent_at": "2026-12-17T15:16:34Z",
    "seen": "2026-12-17T15:16:34Z"
+  },
+  {
+   "k": "2026-12-17|1ee6803e9fad",
+   "at": "2026-12-17T16:18:39Z",
+   "title": "Fantasy GM",
+   "text": "Silovs not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-17T16:18:39Z",
+   "seen": "2026-12-17T16:18:39Z"
+  },
+  {
+   "k": "2026-12-17|7b39b00ec1fa",
+   "at": "2026-12-17T16:19:05Z",
+   "title": "Fantasy GM",
+   "text": "Mikheyev left Guentzel's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-17T16:19:05Z",
+   "seen": "2026-12-17T16:19:05Z"
   }
  ],
  "sent": {
