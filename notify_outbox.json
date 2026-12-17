@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-10|6d3d0db0a6c5",
-   "at": "2026-12-10T17:38:13Z",
-   "title": "Fantasy GM",
-   "text": "Silovs confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-10T17:38:13Z",
-   "seen": "2026-12-10T23:56:06Z"
-  },
-  {
    "k": "2026-12-10|c9d87e4d6553",
    "at": "2026-12-10T18:02:46Z",
    "title": "Fantasy GM",
@@ -454,7 +442,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-17T16:18:39Z",
-   "seen": "2026-12-17T17:38:07Z"
+   "seen": "2026-12-17T17:44:08Z"
   },
   {
    "k": "2026-12-17|7b39b00ec1fa",
