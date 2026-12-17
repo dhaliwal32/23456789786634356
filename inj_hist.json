@@ -327,6 +327,7 @@
 "4024868": {
 "d": "2026-12-14",
 "k": "later",
+"nd": "2026-12-17",
 "now": "2026-12-26",
 "was": "2026-12-14"
 },
@@ -465,10 +466,10 @@
 "was": ""
 },
 "4697399": {
-"d": "2026-12-14",
+"d": "2026-12-17",
 "k": "later",
-"nd": "2026-12-12",
-"now": "2026-12-22",
+"nd": "2026-12-17",
+"now": "2026-12-18",
 "was": "2026-12-12"
 },
 "4697404": {
@@ -578,7 +579,7 @@
 "5216860": {
 "d": "2026-12-17",
 "k": "dtd",
-"nd": "2026-12-08",
+"nd": "2026-12-17",
 "now": "2026-12-18",
 "was": "Out"
 },
@@ -816,7 +817,7 @@
 },
 "4024868": {
 "back": "2026-12-26",
-"note": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
+"note": "Sergachev was on the ice in a regular jersey for Thursday's game-day skate, Cole Bagley of KSL Sports reports.",
 "status": "Injured Reserve"
 },
 "4024950": {
@@ -930,8 +931,8 @@
 "status": "Injured Reserve"
 },
 "4697399": {
-"back": "2026-12-22",
-"note": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
+"back": "2026-12-18",
+"note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
 "status": "Injured Reserve"
 },
 "4697404": {
@@ -1041,7 +1042,7 @@
 },
 "5216860": {
 "back": "2026-12-18",
-"note": "day-to-day",
+"note": "Demidov (undisclosed) will travel with the Canadiens for their upcoming three-game road trip, Stu Cowan of The Montreal Gazette reports.",
 "status": "Day-To-Day"
 },
 "5216877": {
