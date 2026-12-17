@@ -25,6 +25,11 @@
 "k": "back",
 "was": "2026-12-11"
 },
+"2563054": {
+"d": "2026-12-17",
+"k": "new",
+"now": "2026-12-28"
+},
 "2563060": {
 "d": "2026-12-16",
 "k": "dtd",
@@ -305,11 +310,9 @@
 "now": "2026-12-17"
 },
 "4062251": {
-"d": "2026-12-15",
-"k": "later",
-"nd": "2026-11-27",
-"now": "2026-12-17",
-"was": "2026-11-25"
+"d": "2026-12-17",
+"k": "back",
+"was": ""
 },
 "4064780": {
 "d": "2026-12-12",
@@ -595,6 +598,11 @@
 "note": "The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports.",
 "status": "Day-To-Day"
 },
+"2563054": {
+"back": "2026-12-28",
+"note": "out",
+"status": "Out"
+},
 "2563060": {
 "back": "2026-12-17",
 "note": "Kucherov (upper body) is considered a game-time decision for Thursday's game against Calgary, Erik Erlendsson of LightningInsider.com reports.",
@@ -813,11 +821,6 @@
 "4031645": {
 "back": "2027-03-21",
 "note": "ir",
-"status": "Injured Reserve"
-},
-"4062251": {
-"back": "",
-"note": "Kyrou (upper body) was put on injured reserve Friday.",
 "status": "Injured Reserve"
 },
 "4063268": {
