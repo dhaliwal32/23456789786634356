@@ -69,10 +69,10 @@
 "was": "2026-12-10"
 },
 "3025524": {
-"d": "2026-12-14",
+"d": "2026-12-17",
 "k": "later",
 "nd": "2026-12-12",
-"now": "2026-12-17",
+"now": "2026-12-22",
 "was": "2026-12-15"
 },
 "3025535": {
@@ -137,6 +137,12 @@
 "d": "2026-12-10",
 "k": "back",
 "was": ""
+},
+"3114778": {
+"d": "2026-12-17",
+"k": "later",
+"now": "2026-12-20",
+"was": "2026-12-17"
 },
 "3149633": {
 "d": "2026-12-12",
@@ -305,18 +311,18 @@
 "was": "2026-12-12"
 },
 "4065019": {
-"d": "2026-12-15",
+"d": "2026-12-17",
 "k": "later",
 "nd": "2026-12-05",
-"now": "2026-12-17",
+"now": "2026-12-20",
 "was": "2026-12-05"
 },
 "4233576": {
-"d": "2026-12-16",
-"k": "dtd",
+"d": "2026-12-17",
+"k": "later",
 "nd": "2026-12-07",
-"now": "2026-12-17",
-"was": "Out"
+"now": "2026-12-20",
+"was": "2026-12-17"
 },
 "4233627": {
 "d": "2026-12-12",
@@ -378,6 +384,12 @@
 "d": "2026-12-10",
 "k": "news",
 "nd": "2026-12-10"
+},
+"4588331": {
+"d": "2026-12-17",
+"k": "later",
+"now": "2026-12-28",
+"was": "2026-12-17"
 },
 "4697383": {
 "d": "2026-12-15",
@@ -612,7 +624,7 @@
 "status": "Day-To-Day"
 },
 "3025524": {
-"back": "2026-12-17",
+"back": "2026-12-22",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -687,7 +699,7 @@
 "status": "Injured Reserve"
 },
 "3114778": {
-"back": "2026-12-17",
+"back": "2026-12-20",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -802,7 +814,7 @@
 "status": "Injured Reserve"
 },
 "4065019": {
-"back": "2026-12-17",
+"back": "2026-12-20",
 "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
 "status": "Injured Reserve"
 },
@@ -817,9 +829,9 @@
 "status": "Injured Reserve"
 },
 "4233576": {
-"back": "2026-12-17",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-20",
+"note": "out",
+"status": "Out"
 },
 "4233637": {
 "back": "2026-12-17",
@@ -892,7 +904,7 @@
 "status": "Injured Reserve"
 },
 "4588331": {
-"back": "2026-12-17",
+"back": "2026-12-28",
 "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
 "status": "Injured Reserve"
 },
