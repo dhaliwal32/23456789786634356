@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-10|c9d87e4d6553",
-   "at": "2026-12-10T18:02:46Z",
-   "title": "Fantasy GM",
-   "text": "Zibanejad joined NYR PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-10T18:02:46Z",
-   "seen": "2026-12-10T18:02:46Z"
-  },
-  {
    "k": "2026-12-11|a485707c4cb6",
    "at": "2026-12-11T15:12:54Z",
    "title": "Fantasy GM",
@@ -442,7 +430,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-17T16:18:39Z",
-   "seen": "2026-12-17T17:56:21Z"
+   "seen": "2026-12-17T18:05:19Z"
   },
   {
    "k": "2026-12-17|7b39b00ec1fa",
