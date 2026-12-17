@@ -430,7 +430,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-17T16:18:39Z",
-   "seen": "2026-12-17T23:39:19Z"
+   "seen": "2026-12-17T23:45:19Z"
   },
   {
    "k": "2026-12-17|7b39b00ec1fa",
@@ -455,6 +455,18 @@
    "via": "urgent",
    "sent_at": "2026-12-17T20:32:04Z",
    "seen": "2026-12-17T20:32:04Z"
+  },
+  {
+   "k": "2026-12-17|group328|516f05f69042|a7e086e474b6|ca02fb7926ab",
+   "at": "2026-12-17T23:45:42Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: TB (Goncalves); WSH (Protas, Dubois)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-17T23:45:42Z",
+   "seen": "2026-12-17T23:45:42Z"
   }
  ],
  "sent": {
