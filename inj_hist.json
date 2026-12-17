@@ -646,9 +646,11 @@
 "was": "2027-03-11"
 },
 "5833": {
-"d": "2026-12-10",
-"k": "news",
-"nd": "2026-12-10"
+"d": "2026-12-17",
+"k": "sooner",
+"nd": "2026-12-10",
+"now": "2026-12-22",
+"was": "2027-01-02"
 }
 },
 "last": {
@@ -1073,7 +1075,7 @@
 "status": "Injured Reserve"
 },
 "5833": {
-"back": "2027-01-02",
+"back": "2026-12-22",
 "note": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
 "status": "Injured Reserve"
 }
