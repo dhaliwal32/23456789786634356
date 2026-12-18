@@ -467,6 +467,18 @@
    "via": "urgent",
    "sent_at": "2026-12-17T23:45:42Z",
    "seen": "2026-12-17T23:45:42Z"
+  },
+  {
+   "k": "2026-12-17|rw258|date|3114777|2026-12-17|2026-12-18",
+   "at": "2026-12-18T02:03:56Z",
+   "title": "Fantasy GM",
+   "text": "McCann return moved to Dec 18 (was Dec 17)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T02:03:56Z",
+   "seen": "2026-12-18T02:03:56Z"
   }
  ],
  "sent": {
