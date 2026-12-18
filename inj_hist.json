@@ -23,6 +23,7 @@
 "2562629": {
 "d": "2026-12-18",
 "k": "later",
+"nd": "2026-12-18",
 "now": "2026-12-29",
 "was": "2026-12-18"
 },
@@ -360,9 +361,9 @@
 },
 "4316983": {
 "d": "2026-12-18",
-"k": "dtd",
-"now": "2026-12-18",
-"was": "Out"
+"k": "later",
+"now": "2026-12-29",
+"was": "2026-12-18"
 },
 "4378656": {
 "d": "2026-12-18",
@@ -450,10 +451,8 @@
 },
 "5075840": {
 "d": "2026-12-18",
-"k": "later",
-"nd": "2026-12-04",
-"now": "2026-12-22",
-"was": "2026-11-14"
+"k": "back",
+"was": ""
 },
 "5080148": {
 "d": "2026-12-13",
@@ -590,8 +589,8 @@
 },
 "2562629": {
 "back": "2026-12-29",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week.",
+"status": "Injured Reserve"
 },
 "2563054": {
 "back": "2027-01-12",
@@ -864,9 +863,9 @@
 "status": "Injured Reserve"
 },
 "4316983": {
-"back": "2026-12-18",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-29",
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4352804": {
 "back": "2026-12-27",
@@ -967,11 +966,6 @@
 "back": "2026-12-19",
 "note": "day-to-day",
 "status": "Day-To-Day"
-},
-"5075840": {
-"back": "",
-"note": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
-"status": "Injured Reserve"
 },
 "5080155": {
 "back": "2027-03-30",
