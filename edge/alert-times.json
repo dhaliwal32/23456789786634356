@@ -1278,5 +1278,21 @@
 "goal": null,
 "period": 2,
 "clock": "12:28"
+},
+{
+"sent": "2026-12-18T02:30:02Z",
+"msg": "Assist by Colton Parayko (8)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "12:28"
+},
+{
+"sent": "2026-12-18T02:30:13Z",
+"msg": "Goal by Philip Broberg (9)",
+"from": "ESPN",
+"goal": "2026-12-18T01:20:29Z",
+"period": 2,
+"clock": "12:28"
 }
 ]
