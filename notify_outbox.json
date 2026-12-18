@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-11|a485707c4cb6",
-   "at": "2026-12-11T15:12:54Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-11T15:12:54Z",
-   "seen": "2026-12-11T22:56:37Z"
-  },
-  {
    "k": "2026-12-11|group328|7aa02a0228f1|9f469bb559dc",
    "at": "2026-12-11T18:43:48Z",
    "title": "Fantasy GM",
@@ -503,6 +491,18 @@
    "via": "urgent",
    "sent_at": "2026-12-18T15:11:09Z",
    "seen": "2026-12-18T15:11:09Z"
+  },
+  {
+   "k": "2026-12-18|a06a5c4efd57",
+   "at": "2026-12-18T16:56:39Z",
+   "title": "Fantasy GM",
+   "text": "Buchnevich joined STL PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T16:56:39Z",
+   "seen": "2026-12-18T16:56:39Z"
   }
  ],
  "sent": {
