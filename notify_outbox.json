@@ -551,6 +551,18 @@
    "via": "urgent",
    "sent_at": "2026-12-18T19:09:10Z",
    "seen": "2026-12-18T19:09:10Z"
+  },
+  {
+   "k": "2026-12-18|c0d3b02539c1",
+   "at": "2026-12-18T19:30:38Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T19:30:38Z",
+   "seen": "2026-12-18T19:30:38Z"
   }
  ],
  "sent": {
