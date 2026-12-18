@@ -445,6 +445,12 @@
 "k": "back",
 "was": ""
 },
+"5080160": {
+"d": "2026-12-18",
+"k": "sooner",
+"now": "2026-12-26",
+"was": "2027-01-02"
+},
 "5080169": {
 "d": "2026-12-16",
 "k": "new",
@@ -947,7 +953,7 @@
 "status": "Injured Reserve"
 },
 "5080160": {
-"back": "2027-01-02",
+"back": "2026-12-26",
 "note": "Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",
 "status": "Injured Reserve"
 },
