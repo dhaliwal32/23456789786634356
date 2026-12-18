@@ -428,6 +428,11 @@
 "now": "2026-12-22",
 "was": "2026-12-12"
 },
+"4697403": {
+"d": "2026-12-17",
+"k": "new",
+"now": "2026-12-19"
+},
 "4697404": {
 "d": "2026-12-16",
 "k": "later",
@@ -946,6 +951,11 @@
 "back": "2026-12-22",
 "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
 "status": "Injured Reserve"
+},
+"4697403": {
+"back": "2026-12-19",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4697404": {
 "back": "2026-12-29",
