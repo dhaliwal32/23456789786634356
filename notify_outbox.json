@@ -562,7 +562,31 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-18T19:30:38Z",
-   "seen": "2026-12-18T20:00:38Z"
+   "seen": "2026-12-18T20:23:31Z"
+  },
+  {
+   "k": "2026-12-18|628f6b471e75",
+   "at": "2026-12-18T20:23:57Z",
+   "title": "Fantasy GM",
+   "text": "McCann back in the SEA lineup",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T20:23:57Z",
+   "seen": "2026-12-18T20:23:57Z"
+  },
+  {
+   "k": "2026-12-18|group328|deb0b7833abb|e241f1f1d694",
+   "at": "2026-12-18T20:23:58Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: PIT (Kindel); SEA (McCann)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T20:23:58Z",
+   "seen": "2026-12-18T20:23:58Z"
   }
  ],
  "sent": {
