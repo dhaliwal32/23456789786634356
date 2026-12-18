@@ -515,6 +515,18 @@
    "via": "urgent",
    "sent_at": "2026-12-18T17:02:17Z",
    "seen": "2026-12-18T17:02:17Z"
+  },
+  {
+   "k": "2026-12-18|rw258|news|3114777|589b4a5b81",
+   "at": "2026-12-18T17:09:52Z",
+   "title": "Fantasy GM",
+   "text": "McCann injury news",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T17:09:52Z",
+   "seen": "2026-12-18T17:09:52Z"
   }
  ],
  "sent": {
