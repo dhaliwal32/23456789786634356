@@ -479,6 +479,16 @@
    "via": "urgent",
    "sent_at": "2026-12-18T02:03:56Z",
    "seen": "2026-12-18T02:03:56Z"
+  },
+  {
+   "k": "2026-12-18|1fc2bd514812",
+   "at": "2026-12-18T13:11:51Z",
+   "title": "Fantasy GM",
+   "text": "Rinzel joined CHI PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": false,
+   "seen": "2026-12-18T13:11:51Z"
   }
  ],
  "sent": {
