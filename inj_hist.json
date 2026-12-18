@@ -506,6 +506,11 @@
 "k": "back",
 "was": "2026-12-12"
 },
+"5149175": {
+"d": "2026-12-17",
+"k": "new",
+"now": "2026-12-18"
+},
 "5149180": {
 "d": "2026-12-17",
 "k": "dtd",
@@ -986,6 +991,11 @@
 "back": "2027-03-23",
 "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
 "status": "Injured Reserve"
+},
+"5149175": {
+"back": "2026-12-18",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5149180": {
 "back": "2026-12-19",
