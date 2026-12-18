@@ -562,7 +562,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-18T19:30:38Z",
-   "seen": "2026-12-18T22:16:35Z"
+   "seen": "2026-12-18T22:23:44Z"
   },
   {
    "k": "2026-12-18|628f6b471e75",
@@ -587,6 +587,18 @@
    "via": "urgent",
    "sent_at": "2026-12-18T20:23:58Z",
    "seen": "2026-12-18T20:23:58Z"
+  },
+  {
+   "k": "2026-12-18|6d3d0db0a6c5",
+   "at": "2026-12-18T22:23:44Z",
+   "title": "Fantasy GM",
+   "text": "Silovs confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T22:23:44Z",
+   "seen": "2026-12-18T22:23:44Z"
   }
  ],
  "sent": {
