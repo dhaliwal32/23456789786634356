@@ -47,9 +47,11 @@
 "was": "Out"
 },
 "2610321": {
-"d": "2026-12-17",
-"k": "new",
-"now": "2026-12-19"
+"d": "2026-12-18",
+"k": "later",
+"nd": "2026-12-18",
+"now": "2026-12-26",
+"was": "2026-12-19"
 },
 "2968818": {
 "d": "2026-12-15",
@@ -615,9 +617,9 @@
 "status": "Injured Reserve"
 },
 "2610321": {
-"back": "2026-12-19",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-26",
+"note": "Kuemper (undisclosed) was placed on injured reserve Friday.",
+"status": "Injured Reserve"
 },
 "2952729": {
 "back": "2027-07-01",

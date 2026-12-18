@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-11|group328|7aa02a0228f1|9f469bb559dc",
-   "at": "2026-12-11T18:43:48Z",
-   "title": "Fantasy GM",
-   "text": "TOR line shuffle: Paul, McKenna",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-11T18:43:48Z",
-   "seen": "2026-12-11T18:43:48Z"
-  },
-  {
    "k": "2026-12-11|63f437451d93",
    "at": "2026-12-11T23:02:28Z",
    "title": "Fantasy GM",
@@ -539,6 +527,30 @@
    "via": "urgent",
    "sent_at": "2026-12-18T18:37:47Z",
    "seen": "2026-12-18T18:37:47Z"
+  },
+  {
+   "k": "2026-12-18|7689e6ac05df",
+   "at": "2026-12-18T19:09:09Z",
+   "title": "Fantasy GM",
+   "text": "McCann back to active",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T19:09:09Z",
+   "seen": "2026-12-18T19:09:09Z"
+  },
+  {
+   "k": "2026-12-18|group328|8f5bb29f9348|d1933a94752c|d6aed02741f1",
+   "at": "2026-12-18T19:09:10Z",
+   "title": "Fantasy GM",
+   "text": "BOS line shuffle: Minten, Khusnutdinov, Mittelstadt",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-18T19:09:10Z",
+   "seen": "2026-12-18T19:09:10Z"
   }
  ],
  "sent": {
