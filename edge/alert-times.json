@@ -1342,5 +1342,13 @@
 "goal": null,
 "period": 3,
 "clock": "19:42"
+},
+{
+"sent": "2026-12-19T05:01:41Z",
+"msg": "Assist by Mitch Marner (34)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "00:22"
 }
 ]
