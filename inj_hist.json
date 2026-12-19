@@ -440,16 +440,20 @@
 "was": "2026-12-14"
 },
 "4587588": {
-"d": "2026-12-18",
-"k": "sooner",
-"nd": "2026-12-19",
-"now": "2026-12-20",
-"was": "2026-12-27"
+"d": "2026-12-19",
+"k": "back",
+"was": "2026-12-20"
 },
 "4587854": {
 "d": "2026-12-19",
 "k": "back",
 "was": "2027-04-08"
+},
+"4587933": {
+"d": "2026-12-19",
+"k": "later",
+"now": "2027-01-04",
+"was": "2026-12-26"
 },
 "4588331": {
 "d": "2026-12-17",
@@ -925,18 +929,13 @@
 "note": "Knight (illness) didn't participate in Saturday's practice, according to Ben Pope of the Chicago Sun-Times.",
 "status": "Day-To-Day"
 },
-"4587588": {
-"back": "2026-12-20",
-"note": "Dorofeyev (lower body) is expected to be a game-time decision against the Islanders on Sunday, Vince Z. Mercogliano of The Athletic reports.",
-"status": "Injured Reserve"
-},
 "4587904": {
 "back": "2026-12-27",
 "note": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
 "status": "Injured Reserve"
 },
 "4587933": {
-"back": "2026-12-26",
+"back": "2027-01-04",
 "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
 "status": "Injured Reserve"
 },
