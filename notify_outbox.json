@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-12|fe89ee6a5e2c",
-   "at": "2026-12-12T16:16:46Z",
-   "title": "Fantasy GM",
-   "text": "Doan joined Thompson's line (BUF)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-12T16:16:46Z",
-   "seen": "2026-12-12T16:16:46Z"
-  },
-  {
    "k": "2026-12-12|1cc671f0b2e1",
    "at": "2026-12-12T16:52:40Z",
    "title": "Fantasy GM",
@@ -575,6 +563,18 @@
    "via": "urgent",
    "sent_at": "2026-12-19T15:50:45Z",
    "seen": "2026-12-19T15:50:45Z"
+  },
+  {
+   "k": "2026-12-19|1f96478f7253",
+   "at": "2026-12-19T16:25:55Z",
+   "title": "Fantasy GM",
+   "text": "Stephenson joined SEA PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-19T16:25:55Z",
+   "seen": "2026-12-19T16:25:55Z"
   }
  ],
  "sent": {
