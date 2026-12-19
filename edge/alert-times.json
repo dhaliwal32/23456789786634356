@@ -1350,5 +1350,13 @@
 "goal": null,
 "period": 3,
 "clock": "00:22"
+},
+{
+"sent": "2026-12-19T05:30:00Z",
+"msg": "Goal by Mitch Marner (7)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "14:18"
 }
 ]
