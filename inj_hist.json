@@ -372,6 +372,7 @@
 "4565234": {
 "d": "2026-12-19",
 "k": "new",
+"nd": "2026-12-19",
 "now": "2026-12-20"
 },
 "4565235": {
@@ -536,6 +537,11 @@
 "d": "2026-12-15",
 "k": "back",
 "was": "2026-12-16"
+},
+"5592": {
+"d": "2026-12-19",
+"k": "news",
+"nd": "2026-12-19"
 },
 "5614": {
 "d": "2026-12-14",
@@ -873,7 +879,7 @@
 },
 "4565234": {
 "back": "2026-12-20",
-"note": "day-to-day",
+"note": "Knight (illness) didn't participate in Saturday's practice, according to Ben Pope of the Chicago Sun-Times.",
 "status": "Day-To-Day"
 },
 "4587588": {
@@ -1058,7 +1064,7 @@
 },
 "5592": {
 "back": "2027-01-09",
-"note": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
+"note": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
 "status": "Injured Reserve"
 },
 "5828": {
