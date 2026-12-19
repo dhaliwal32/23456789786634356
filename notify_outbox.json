@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-12|1ee6803e9fad",
-   "at": "2026-12-12T18:37:13Z",
-   "title": "Fantasy GM",
-   "text": "Silovs not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-12T18:37:13Z",
-   "seen": "2026-12-12T20:27:57Z"
-  },
-  {
    "k": "2026-12-12|52481740e776",
    "at": "2026-12-12T19:05:55Z",
    "title": "Fantasy GM",
@@ -562,7 +550,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-19T18:30:28Z",
-   "seen": "2026-12-19T18:36:28Z"
+   "seen": "2026-12-19T18:42:28Z"
   }
  ],
  "sent": {
