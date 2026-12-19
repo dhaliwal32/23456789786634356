@@ -531,6 +531,11 @@
 "k": "back",
 "was": "2026-12-16"
 },
+"5430": {
+"d": "2026-12-19",
+"k": "new",
+"now": "2026-12-22"
+},
 "5488": {
 "d": "2026-12-15",
 "k": "back",
@@ -1057,6 +1062,11 @@
 "back": "2027-01-30",
 "note": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
 "status": "Injured Reserve"
+},
+"5430": {
+"back": "2026-12-22",
+"note": "out",
+"status": "Out"
 },
 "5509": {
 "back": "2027-01-02",
