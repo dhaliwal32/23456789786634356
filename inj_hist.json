@@ -101,6 +101,11 @@
 "now": "2026-12-31",
 "was": "2027-02-13"
 },
+"3042002": {
+"d": "2026-12-18",
+"k": "new",
+"now": "2026-12-20"
+},
 "3042019": {
 "d": "2026-12-13",
 "k": "later",
@@ -679,6 +684,11 @@
 "back": "2027-04-01",
 "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
 "status": "Injured Reserve"
+},
+"3042002": {
+"back": "2026-12-20",
+"note": "Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.",
+"status": "Day-To-Day"
 },
 "3042014": {
 "back": "2027-04-10",
