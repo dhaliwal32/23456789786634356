@@ -540,8 +540,10 @@
 },
 "5592": {
 "d": "2026-12-19",
-"k": "news",
-"nd": "2026-12-19"
+"k": "sooner",
+"nd": "2026-12-19",
+"now": "2026-12-26",
+"was": "2027-01-09"
 },
 "5614": {
 "d": "2026-12-14",
@@ -1058,7 +1060,7 @@
 "status": "Injured Reserve"
 },
 "5592": {
-"back": "2027-01-09",
+"back": "2026-12-26",
 "note": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
 "status": "Injured Reserve"
 },
