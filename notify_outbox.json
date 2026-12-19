@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-12|d14373a0910e",
-   "at": "2026-12-12T23:47:30Z",
-   "title": "Fantasy GM",
-   "text": "Brandsegg-Nyg\u00e5rd joined DeBrincat's line (DET)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-12T23:47:30Z",
-   "seen": "2026-12-12T23:47:30Z"
-  },
-  {
    "k": "2026-12-13|172335e6b141",
    "at": "2026-12-13T21:16:17Z",
    "title": "Fantasy GM",
@@ -502,7 +490,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-19T18:30:28Z",
-   "seen": "2026-12-19T23:47:00Z"
+   "seen": "2026-12-19T23:53:00Z"
   },
   {
    "k": "2026-12-19|b8a3253a2a22",
