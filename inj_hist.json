@@ -174,7 +174,7 @@
 "3735": {
 "d": "2026-12-19",
 "k": "later",
-"nd": "2026-12-18",
+"nd": "2026-12-19",
 "now": "2026-12-27",
 "was": "2026-12-03"
 },
@@ -365,9 +365,14 @@
 "4565225": {
 "d": "2026-12-19",
 "k": "later",
-"nd": "2026-12-18",
+"nd": "2026-12-19",
 "now": "2026-12-27",
 "was": "2026-11-02"
+},
+"4565234": {
+"d": "2026-12-19",
+"k": "new",
+"now": "2026-12-20"
 },
 "4565235": {
 "d": "2026-12-14",
@@ -708,7 +713,7 @@
 },
 "3735": {
 "back": "2026-12-27",
-"note": "Kane (lower body) will not be in the lineup versus Ottawa on Friday, Scott Powers of The Athletic reports.",
+"note": "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
 "status": "Injured Reserve"
 },
 "3900240": {
@@ -863,8 +868,13 @@
 },
 "4565225": {
 "back": "2026-12-27",
-"note": "Byram (upper body) will not be in action against the Senators on Friday, Scott Powers of The Athletic reports.",
+"note": "Byram (upper body) still has no timeline for his return, Ben Pope of the Chicago Sun-Times reports Saturday.",
 "status": "Injured Reserve"
+},
+"4565234": {
+"back": "2026-12-20",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4587588": {
 "back": "2026-12-20",
