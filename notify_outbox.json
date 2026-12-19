@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-12|1cc671f0b2e1",
-   "at": "2026-12-12T16:52:40Z",
-   "title": "Fantasy GM",
-   "text": "Barkov left Tkachuk's line (FLA)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-12T16:52:40Z",
-   "seen": "2026-12-12T16:52:40Z"
-  },
-  {
-   "k": "2026-12-12|d24baf1d807a",
-   "at": "2026-12-12T17:27:06Z",
-   "title": "Fantasy GM",
-   "text": "Martinook left Jarvis's line (CAR)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-12T17:27:06Z",
-   "seen": "2026-12-12T17:27:06Z"
-  },
-  {
    "k": "2026-12-12|2a225294f5f0",
    "at": "2026-12-12T18:31:41Z",
    "title": "Fantasy GM",
@@ -575,6 +551,18 @@
    "via": "urgent",
    "sent_at": "2026-12-19T16:25:55Z",
    "seen": "2026-12-19T16:25:55Z"
+  },
+  {
+   "k": "2026-12-19|d470e7f89513",
+   "at": "2026-12-19T18:00:53Z",
+   "title": "Fantasy GM",
+   "text": "Nemec joined CGY PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-19T18:00:53Z",
+   "seen": "2026-12-19T18:00:53Z"
   }
  ],
  "sent": {
