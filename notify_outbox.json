@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-12|7122c8e5ec8e",
-   "at": "2026-12-12T20:09:59Z",
-   "title": "Fantasy GM",
-   "text": "Skinner not starting",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-12T20:09:59Z",
-   "seen": "2026-12-12T20:27:57Z"
-  },
-  {
    "k": "2026-12-12|group328|460c28a8bd7f|63e9944f4715|f583907335ce",
    "at": "2026-12-12T20:16:22Z",
    "title": "Fantasy GM",
@@ -526,7 +514,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-19T18:30:28Z",
-   "seen": "2026-12-19T20:07:37Z"
+   "seen": "2026-12-19T20:11:55Z"
+  },
+  {
+   "k": "2026-12-19|b8a3253a2a22",
+   "at": "2026-12-19T20:12:19Z",
+   "title": "Fantasy GM",
+   "text": "Borikov joined Keller's line (UTA)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-19T20:12:19Z",
+   "seen": "2026-12-19T20:12:19Z"
   }
  ],
  "sent": {
