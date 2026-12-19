@@ -502,7 +502,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-19T18:30:28Z",
-   "seen": "2026-12-19T22:59:55Z"
+   "seen": "2026-12-19T23:07:05Z"
   },
   {
    "k": "2026-12-19|b8a3253a2a22",
@@ -515,6 +515,18 @@
    "via": "urgent",
    "sent_at": "2026-12-19T20:12:19Z",
    "seen": "2026-12-19T20:12:19Z"
+  },
+  {
+   "k": "2026-12-19|b9f786e3b97a",
+   "at": "2026-12-19T23:07:26Z",
+   "title": "Fantasy GM",
+   "text": "McTavish joined STL PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-19T23:07:26Z",
+   "seen": "2026-12-19T23:07:26Z"
   }
  ],
  "sent": {
