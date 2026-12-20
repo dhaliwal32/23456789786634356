@@ -297,10 +297,9 @@
 "was": "2026-12-08"
 },
 "4268767": {
-"d": "2026-12-19",
-"k": "new",
-"nd": "2026-12-19",
-"now": "2026-12-20"
+"d": "2026-12-20",
+"k": "back",
+"was": "2026-12-20"
 },
 "4268771": {
 "d": "2026-12-15",
@@ -837,11 +836,6 @@
 "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
 "status": "Injured Reserve"
 },
-"4268767": {
-"back": "2026-12-20",
-"note": "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press.",
-"status": "Day-To-Day"
-},
 "4316983": {
 "back": "2026-12-29",
 "note": "ir",
@@ -944,7 +938,7 @@
 },
 "4697683": {
 "back": "2026-12-20",
-"note": "Although Daws entered Saturday's 4-2 win over Dallas in the third period to replace Stuart Skinner (illness), Daws is also dealing with an illness.",
+"note": "day-to-day",
 "status": "Day-To-Day"
 },
 "4874721": {
