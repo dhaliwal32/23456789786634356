@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-13|172335e6b141",
-   "at": "2026-12-13T21:16:17Z",
-   "title": "Fantasy GM",
-   "text": "Hryckowian joined Rantanen's line (DAL)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-13T21:16:17Z",
-   "seen": "2026-12-13T21:16:17Z"
-  },
-  {
    "k": "2026-12-13|18a613ba24e6",
    "at": "2026-12-14T00:13:29Z",
    "title": "Fantasy GM",
@@ -598,7 +586,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-20T20:46:16Z",
-   "seen": "2026-12-20T21:15:48Z"
+   "seen": "2026-12-20T21:21:48Z"
   }
  ],
  "sent": {
