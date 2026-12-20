@@ -190,6 +190,7 @@
 "3899938": {
 "d": "2026-12-19",
 "k": "new",
+"nd": "2026-12-19",
 "now": "2026-12-20"
 },
 "3900169": {
@@ -355,6 +356,7 @@
 "4268767": {
 "d": "2026-12-19",
 "k": "new",
+"nd": "2026-12-19",
 "now": "2026-12-20"
 },
 "4268771": {
@@ -371,6 +373,7 @@
 "4352800": {
 "d": "2026-12-19",
 "k": "new",
+"nd": "2026-12-19",
 "now": "2026-12-20"
 },
 "4378656": {
@@ -449,6 +452,11 @@
 "nd": "2026-12-16",
 "now": "2026-12-29",
 "was": "2026-11-27"
+},
+"4697683": {
+"d": "2026-12-19",
+"k": "new",
+"now": "2026-12-20"
 },
 "4874721": {
 "d": "2026-12-18",
@@ -789,7 +797,7 @@
 },
 "3899938": {
 "back": "2026-12-20",
-"note": "day-to-day",
+"note": "Rantanen (upper body) isn't likely to play Sunday versus Winnipeg, per Mike Heika of the Stars' official site.",
 "status": "Day-To-Day"
 },
 "3900240": {
@@ -894,7 +902,7 @@
 },
 "4268767": {
 "back": "2026-12-20",
-"note": "day-to-day",
+"note": "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press.",
 "status": "Day-To-Day"
 },
 "4316983": {
@@ -904,7 +912,7 @@
 },
 "4352800": {
 "back": "2026-12-20",
-"note": "day-to-day",
+"note": "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
 "status": "Day-To-Day"
 },
 "4352804": {
@@ -986,6 +994,11 @@
 "back": "2026-12-29",
 "note": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
 "status": "Injured Reserve"
+},
+"4697683": {
+"back": "2026-12-20",
+"note": "Although Daws entered Saturday's 4-2 win over Dallas in the third period to replace Stuart Skinner (illness), Daws is also dealing with an illness.",
+"status": "Day-To-Day"
 },
 "4874721": {
 "back": "2027-01-02",
