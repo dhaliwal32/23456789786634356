@@ -548,7 +548,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-20T20:40:17Z",
+   "seen": "2026-12-20T20:46:17Z",
    "via": "morning325",
    "sent_at": "2026-12-20T14:11:42Z"
   },
@@ -587,6 +587,18 @@
    "via": "urgent",
    "sent_at": "2026-12-20T18:08:21Z",
    "seen": "2026-12-20T18:08:21Z"
+  },
+  {
+   "k": "2026-12-20|4d147f465a43",
+   "at": "2026-12-20T20:46:16Z",
+   "title": "Fantasy GM",
+   "text": "Skinner not confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-20T20:46:16Z",
+   "seen": "2026-12-20T20:46:16Z"
   }
  ],
  "sent": {
