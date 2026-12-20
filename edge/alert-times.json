@@ -1414,5 +1414,13 @@
 "goal": null,
 "period": 2,
 "clock": "06:59"
+},
+{
+"sent": "2026-12-20T01:40:59Z",
+"msg": "Assist by Artemi Panarin (24)",
+"from": "ESPN",
+"goal": "2026-12-20T01:40:03Z",
+"period": 2,
+"clock": "16:14"
 }
 ]
