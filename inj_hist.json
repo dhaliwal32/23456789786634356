@@ -79,9 +79,10 @@
 "was": ""
 },
 "3042002": {
-"d": "2026-12-18",
-"k": "new",
-"now": "2026-12-20"
+"d": "2026-12-20",
+"k": "later",
+"now": "2026-12-22",
+"was": "2026-12-20"
 },
 "3042019": {
 "d": "2026-12-19",
@@ -339,9 +340,10 @@
 "now": "2026-12-27"
 },
 "4419646": {
-"d": "2026-12-18",
-"k": "new",
-"now": "2026-12-20"
+"d": "2026-12-20",
+"k": "later",
+"now": "2026-12-22",
+"was": "2026-12-20"
 },
 "4565225": {
 "d": "2026-12-19",
@@ -646,9 +648,9 @@
 "status": "Injured Reserve"
 },
 "3042002": {
-"back": "2026-12-20",
-"note": "Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.",
-"status": "Day-To-Day"
+"back": "2026-12-22",
+"note": "out",
+"status": "Out"
 },
 "3042014": {
 "back": "2027-04-10",
@@ -866,9 +868,9 @@
 "status": "Out"
 },
 "4419646": {
-"back": "2026-12-20",
-"note": "Chaffee (lower body) won't return to Friday's game versus the Golden Knights.",
-"status": "Day-To-Day"
+"back": "2026-12-22",
+"note": "out",
+"status": "Out"
 },
 "4419778": {
 "back": "2026-12-29",
