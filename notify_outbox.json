@@ -536,7 +536,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-20T22:38:40Z",
+   "seen": "2026-12-20T22:44:39Z",
    "via": "morning325",
    "sent_at": "2026-12-20T14:11:42Z"
   },
@@ -611,6 +611,18 @@
    "via": "urgent",
    "sent_at": "2026-12-20T22:27:01Z",
    "seen": "2026-12-20T22:27:01Z"
+  },
+  {
+   "k": "2026-12-20|0e7d2f2401ea",
+   "at": "2026-12-20T22:45:00Z",
+   "title": "Fantasy GM",
+   "text": "Schenn joined NYI PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-20T22:45:00Z",
+   "seen": "2026-12-20T22:45:00Z"
   }
  ],
  "sent": {
