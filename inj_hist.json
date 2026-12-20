@@ -459,11 +459,11 @@
 "was": "2026-12-18"
 },
 "5052": {
-"d": "2026-12-18",
-"k": "dtd",
-"nd": "2026-12-12",
-"now": "2026-12-19",
-"was": "Out"
+"d": "2026-12-19",
+"k": "later",
+"nd": "2026-12-19",
+"now": "2026-12-20",
+"was": "2026-12-19"
 },
 "5075840": {
 "d": "2026-12-18",
@@ -983,9 +983,9 @@
 "status": "Injured Reserve"
 },
 "5052": {
-"back": "2026-12-19",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-20",
+"note": "Myers (lower body) is expected to miss Saturday's game against Dallas, per Mike Heika of the Stars' official site.",
+"status": "Out"
 },
 "5080143": {
 "back": "2026-12-21",
