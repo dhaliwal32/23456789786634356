@@ -313,10 +313,9 @@
 "was": "2026-12-18"
 },
 "4352800": {
-"d": "2026-12-19",
-"k": "new",
-"nd": "2026-12-19",
-"now": "2026-12-20"
+"d": "2026-12-20",
+"k": "back",
+"was": ""
 },
 "4378656": {
 "d": "2026-12-18",
@@ -434,10 +433,10 @@
 },
 "5052": {
 "d": "2026-12-20",
-"k": "dtd",
+"k": "later",
 "nd": "2026-12-19",
-"now": "2026-12-20",
-"was": "Out"
+"now": "2026-12-22",
+"was": "2026-12-20"
 },
 "5075840": {
 "d": "2026-12-18",
@@ -480,9 +479,8 @@
 },
 "5149175": {
 "d": "2026-12-20",
-"k": "dtd",
-"now": "2026-12-20",
-"was": "Out"
+"k": "back",
+"was": "2026-12-20"
 },
 "5149180": {
 "d": "2026-12-19",
@@ -842,11 +840,6 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
-"4352800": {
-"back": "",
-"note": "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
-"status": "Day-To-Day"
-},
 "4352804": {
 "back": "2026-12-27",
 "note": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
@@ -968,9 +961,9 @@
 "status": "Injured Reserve"
 },
 "5052": {
-"back": "2026-12-20",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-22",
+"note": "out",
+"status": "Out"
 },
 "5080143": {
 "back": "2026-12-21",
@@ -1006,11 +999,6 @@
 "back": "2027-03-23",
 "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
 "status": "Injured Reserve"
-},
-"5149175": {
-"back": "2026-12-20",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "5149209": {
 "back": "2027-01-01",

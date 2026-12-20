@@ -536,7 +536,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-20T22:03:54Z",
+   "seen": "2026-12-20T22:08:54Z",
    "via": "morning325",
    "sent_at": "2026-12-20T14:11:42Z"
   },
@@ -587,6 +587,18 @@
    "via": "urgent",
    "sent_at": "2026-12-20T20:46:16Z",
    "seen": "2026-12-20T21:57:47Z"
+  },
+  {
+   "k": "2026-12-20|group328|95132159bb80|a2bc8ade8d63",
+   "at": "2026-12-20T22:09:26Z",
+   "title": "Fantasy GM",
+   "text": "TB line shuffle: Goncalves, Pelletier",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-20T22:09:26Z",
+   "seen": "2026-12-20T22:09:26Z"
   }
  ],
  "sent": {
