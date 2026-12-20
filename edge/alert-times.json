@@ -1390,5 +1390,13 @@
 "goal": null,
 "period": 1,
 "clock": "10:03"
+},
+{
+"sent": "2026-12-20T00:28:00Z",
+"msg": "Assist by Roope Hintz (19)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "06:04"
 }
 ]
