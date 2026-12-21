@@ -110,9 +110,9 @@
 "was": "Out"
 },
 "3042085": {
-"d": "2026-12-17",
-"k": "news",
-"nd": "2026-12-17"
+"d": "2026-12-21",
+"k": "back",
+"was": ""
 },
 "3094261": {
 "d": "2026-12-19",
@@ -712,11 +712,6 @@
 "back": "2026-12-21",
 "note": "day-to-day",
 "status": "Day-To-Day"
-},
-"3042085": {
-"back": "",
-"note": "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve.",
-"status": "Injured Reserve"
 },
 "3042086": {
 "back": "2026-12-30",
