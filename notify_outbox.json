@@ -610,7 +610,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-21T15:02:38Z",
-   "seen": "2026-12-21T15:43:42Z"
+   "seen": "2026-12-21T15:49:55Z"
+  },
+  {
+   "k": "2026-12-21|group328|32151e4687f5|367b131ac054",
+   "at": "2026-12-21T15:49:54Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: BOS (Minten); WPG (Bj\u00f6rck)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-21T15:49:54Z",
+   "seen": "2026-12-21T15:49:54Z"
   }
  ],
  "sent": {
