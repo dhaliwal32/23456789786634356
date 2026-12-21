@@ -342,6 +342,11 @@
 "k": "back",
 "was": "2026-12-17"
 },
+"4233668": {
+"d": "2026-12-20",
+"k": "new",
+"now": "2026-12-22"
+},
 "4233720": {
 "d": "2026-12-13",
 "k": "later",
@@ -874,6 +879,11 @@
 "back": "2026-12-26",
 "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
+},
+"4233668": {
+"back": "2026-12-22",
+"note": "out",
+"status": "Out"
 },
 "4233720": {
 "back": "2027-04-06",
