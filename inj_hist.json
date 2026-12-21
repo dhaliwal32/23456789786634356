@@ -98,6 +98,11 @@
 "now": "2026-12-26",
 "was": "2026-12-10"
 },
+"3042020": {
+"d": "2026-12-21",
+"k": "new",
+"now": "2026-12-27"
+},
 "3042081": {
 "d": "2026-12-20",
 "k": "dtd",
@@ -690,6 +695,11 @@
 "3042019": {
 "back": "2026-12-26",
 "note": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
+"status": "Injured Reserve"
+},
+"3042020": {
+"back": "2026-12-27",
+"note": "ir-nr",
 "status": "Injured Reserve"
 },
 "3042021": {
