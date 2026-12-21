@@ -314,6 +314,11 @@
 "k": "back",
 "was": ""
 },
+"4063240": {
+"d": "2026-12-20",
+"k": "new",
+"now": "2026-12-22"
+},
 "4065019": {
 "d": "2026-12-20",
 "k": "later",
@@ -547,6 +552,11 @@
 "d": "2026-12-16",
 "k": "new",
 "now": "2027-09-15"
+},
+"5080176": {
+"d": "2026-12-20",
+"k": "new",
+"now": "2026-12-26"
 },
 "5080223": {
 "d": "2026-12-20",
@@ -861,6 +871,11 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
+"4063240": {
+"back": "2026-12-22",
+"note": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
+"status": "Day-To-Day"
+},
 "4063268": {
 "back": "2027-01-02",
 "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
@@ -1024,6 +1039,11 @@
 "5080169": {
 "back": "2027-09-15",
 "note": "out",
+"status": "Out"
+},
+"5080176": {
+"back": "2026-12-26",
+"note": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburg",
 "status": "Out"
 },
 "5080177": {
