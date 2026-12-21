@@ -635,6 +635,18 @@
    "via": "urgent",
    "sent_at": "2026-12-21T18:35:47Z",
    "seen": "2026-12-21T18:35:47Z"
+  },
+  {
+   "k": "2026-12-21|group328|0e77a561fd5c|710702590801",
+   "at": "2026-12-21T19:06:32Z",
+   "title": "Fantasy GM",
+   "text": "WSH line shuffle: Protas, Dubois",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-21T19:06:32Z",
+   "seen": "2026-12-21T19:06:32Z"
   }
  ],
  "sent": {
