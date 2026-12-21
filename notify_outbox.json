@@ -623,6 +623,18 @@
    "via": "urgent",
    "sent_at": "2026-12-20T22:50:39Z",
    "seen": "2026-12-20T23:55:30Z"
+  },
+  {
+   "k": "2026-12-21|weekly-12",
+   "at": "2026-12-21T15:02:38Z",
+   "title": "Fantasy GM",
+   "text": "Week 12: you 591, Injury 538 (won by 53). App was 19% off on your players.",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-21T15:02:38Z",
+   "seen": "2026-12-21T15:02:38Z"
   }
  ],
  "sent": {
