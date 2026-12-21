@@ -647,6 +647,18 @@
    "via": "urgent",
    "sent_at": "2026-12-21T19:06:32Z",
    "seen": "2026-12-21T19:06:32Z"
+  },
+  {
+   "k": "2026-12-21|423110bd28c7",
+   "at": "2026-12-21T23:47:10Z",
+   "title": "Fantasy GM",
+   "text": "Barkov left Tkachuk's line (FLA)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-21T23:47:10Z",
+   "seen": "2026-12-21T23:47:10Z"
   }
  ],
  "sent": {
