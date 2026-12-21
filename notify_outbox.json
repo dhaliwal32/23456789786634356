@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-13|18a613ba24e6",
-   "at": "2026-12-14T00:13:29Z",
-   "title": "Fantasy GM",
-   "text": "Holmstrom joined NYI PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-14T00:13:29Z",
-   "seen": "2026-12-14T00:13:29Z"
-  },
-  {
    "k": "2026-12-14|weekly-11",
    "at": "2026-12-14T15:03:30Z",
    "title": "Fantasy GM",
@@ -536,7 +524,7 @@
    "section": "lineup",
    "urgent": true,
    "sent": true,
-   "seen": "2026-12-21T00:12:32Z",
+   "seen": "2026-12-21T00:18:32Z",
    "via": "morning325",
    "sent_at": "2026-12-20T14:11:42Z"
   },
