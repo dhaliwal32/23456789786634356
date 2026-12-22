@@ -302,6 +302,11 @@
 "now": "2026-12-22",
 "was": "Out"
 },
+"4233889": {
+"d": "2026-12-22",
+"k": "new",
+"now": "2026-12-26"
+},
 "4268767": {
 "d": "2026-12-20",
 "k": "back",
@@ -577,11 +582,9 @@
 "was": "2027-01-09"
 },
 "5833": {
-"d": "2026-12-21",
-"k": "sooner",
-"nd": "2026-12-17",
-"now": "2026-12-22",
-"was": "2027-01-02"
+"d": "2026-12-22",
+"k": "back",
+"was": "2026-12-22"
 }
 },
 "last": {
@@ -855,6 +858,11 @@
 "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
 "status": "Injured Reserve"
 },
+"4233889": {
+"back": "2026-12-26",
+"note": "out",
+"status": "Out"
+},
 "4233890": {
 "back": "2027-01-24",
 "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
@@ -1098,11 +1106,6 @@
 "5828": {
 "back": "2027-03-11",
 "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Con",
-"status": "Injured Reserve"
-},
-"5833": {
-"back": "2026-12-22",
-"note": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of S",
 "status": "Injured Reserve"
 }
 }
