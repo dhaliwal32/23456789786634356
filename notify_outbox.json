@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-15|6d3d0db0a6c5",
-   "at": "2026-12-15T16:17:11Z",
-   "title": "Fantasy GM",
-   "text": "Silovs confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-15T16:17:11Z",
-   "seen": "2026-12-15T23:56:40Z"
-  },
-  {
-   "k": "2026-12-15|1e32ad211ebe",
-   "at": "2026-12-15T17:34:17Z",
-   "title": "Fantasy GM",
-   "text": "Buchnevich joined STL PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-15T17:34:17Z",
-   "seen": "2026-12-15T17:34:17Z"
-  },
-  {
-   "k": "2026-12-15|c0d3b02539c1",
-   "at": "2026-12-15T17:51:56Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-15T17:51:56Z",
-   "seen": "2026-12-16T01:54:19Z"
-  },
-  {
    "k": "2026-12-15|4d147f465a43",
    "at": "2026-12-15T23:45:58Z",
    "title": "Fantasy GM",
@@ -647,6 +611,18 @@
    "via": "urgent",
    "sent_at": "2026-12-22T15:59:01Z",
    "seen": "2026-12-22T16:05:01Z"
+  },
+  {
+   "k": "2026-12-22|group328|259d714815ce|66d6e7b9ee1d|c997bb5cebc8",
+   "at": "2026-12-22T18:04:15Z",
+   "title": "Fantasy GM",
+   "text": "Line shuffles: TB (D'Astous); DAL (Hyry); WPG (Bj\u00f6rck)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-22T18:04:15Z",
+   "seen": "2026-12-22T18:04:15Z"
   }
  ],
  "sent": {
