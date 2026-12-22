@@ -450,11 +450,9 @@
 "was": "2026-12-18"
 },
 "5052": {
-"d": "2026-12-20",
-"k": "dtd",
-"nd": "2026-12-19",
-"now": "2026-12-22",
-"was": "Out"
+"d": "2026-12-22",
+"k": "back",
+"was": ""
 },
 "5075840": {
 "d": "2026-12-18",
@@ -559,6 +557,7 @@
 "5430": {
 "d": "2026-12-22",
 "k": "later",
+"nd": "2026-12-22",
 "now": "2027-01-12",
 "was": "2026-12-22"
 },
@@ -987,11 +986,6 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
-"5052": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "5080155": {
 "back": "2027-03-30",
 "note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -1089,7 +1083,7 @@
 },
 "5430": {
 "back": "2027-01-12",
-"note": "ir",
+"note": "Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday.",
 "status": "Injured Reserve"
 },
 "5509": {
