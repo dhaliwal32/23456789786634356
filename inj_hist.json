@@ -115,9 +115,10 @@
 "was": "2026-12-20"
 },
 "3114743": {
-"d": "2026-12-22",
-"k": "new",
-"now": "2026-12-26"
+"d": "2026-12-23",
+"k": "dtd",
+"now": "2026-12-26",
+"was": "Out"
 },
 "3114777": {
 "d": "2026-12-18",
@@ -130,24 +131,24 @@
 "was": "2026-12-17"
 },
 "3124": {
-"d": "2026-12-22",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-22",
 "now": "2026-12-26",
-"was": "2026-12-22"
+"was": "Out"
 },
 "3151096": {
-"d": "2026-12-22",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "now": "2026-12-26",
-"was": "2026-12-22"
+"was": "Out"
 },
 "3151981": {
-"d": "2026-12-22",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-21",
 "now": "2026-12-26",
-"was": "2026-12-22"
+"was": "Out"
 },
 "3735": {
 "d": "2026-12-19",
@@ -182,11 +183,16 @@
 "now": "2027-01-02",
 "was": "2026-12-18"
 },
+"3904186": {
+"d": "2026-12-23",
+"k": "new",
+"now": "2026-12-26"
+},
 "3941946": {
-"d": "2026-12-20",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "now": "2026-12-26",
-"was": "2026-12-20"
+"was": "Out"
 },
 "3942043": {
 "d": "2026-12-20",
@@ -206,6 +212,12 @@
 "nd": "2026-12-17",
 "now": "2026-12-31",
 "was": "2026-12-01"
+},
+"3942905": {
+"d": "2026-12-23",
+"k": "dtd",
+"now": "2026-12-27",
+"was": "Out"
 },
 "3988782": {
 "d": "2026-12-16",
@@ -252,10 +264,11 @@
 "was": "2026-12-22"
 },
 "4063401": {
-"d": "2026-12-22",
-"k": "new",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-22",
-"now": "2026-12-26"
+"now": "2026-12-26",
+"was": "Out"
 },
 "4065019": {
 "d": "2026-12-22",
@@ -297,10 +310,11 @@
 "now": "2026-12-27"
 },
 "4233889": {
-"d": "2026-12-22",
-"k": "new",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-22",
-"now": "2026-12-26"
+"now": "2026-12-26",
+"was": "Out"
 },
 "4268767": {
 "d": "2026-12-20",
@@ -411,11 +425,11 @@
 "now": "2026-12-26"
 },
 "4697683": {
-"d": "2026-12-20",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-20",
 "now": "2026-12-26",
-"was": "2026-12-20"
+"was": "Out"
 },
 "4874721": {
 "d": "2026-12-18",
@@ -479,27 +493,23 @@
 "now": "2027-09-15"
 },
 "5080176": {
-"d": "2026-12-20",
-"k": "new",
-"nd": "2026-12-22",
-"now": "2026-12-26"
-},
-"5080223": {
-"d": "2026-12-22",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-22",
 "now": "2026-12-26",
-"was": "2026-12-22"
+"was": "Out"
+},
+"5080223": {
+"d": "2026-12-23",
+"k": "dtd",
+"nd": "2026-12-22",
+"now": "2026-12-26",
+"was": "Out"
 },
 "5080232": {
 "d": "2026-12-17",
 "k": "back",
 "was": "2027-01-25"
-},
-"5136617": {
-"d": "2026-12-22",
-"k": "back",
-"was": "2026-12-26"
 },
 "5149170": {
 "d": "2026-12-22",
@@ -523,18 +533,18 @@
 "was": ""
 },
 "5216860": {
-"d": "2026-12-20",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-17",
 "now": "2026-12-26",
-"was": "2026-12-18"
+"was": "Out"
 },
 "5216878": {
-"d": "2026-12-22",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-22",
 "now": "2026-12-26",
-"was": "2026-12-22"
+"was": "Out"
 },
 "5216907": {
 "d": "2026-12-19",
@@ -544,11 +554,11 @@
 "was": "2026-12-08"
 },
 "5246": {
-"d": "2026-12-22",
-"k": "later",
+"d": "2026-12-23",
+"k": "dtd",
 "nd": "2026-12-22",
 "now": "2026-12-26",
-"was": "2026-12-22"
+"was": "Out"
 },
 "5291934": {
 "d": "2026-12-22",
@@ -561,9 +571,10 @@
 "was": "2026-12-16"
 },
 "5361709": {
-"d": "2026-12-22",
-"k": "new",
-"now": "2026-12-26"
+"d": "2026-12-23",
+"k": "dtd",
+"now": "2026-12-26",
+"was": "Out"
 },
 "5430": {
 "d": "2026-12-22",
@@ -708,13 +719,13 @@
 },
 "3114743": {
 "back": "2026-12-26",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3124": {
 "back": "2026-12-26",
-"note": "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3151036": {
 "back": "2027-01-18",
@@ -728,8 +739,8 @@
 },
 "3151096": {
 "back": "2026-12-26",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3151297": {
 "back": "2027-09-15",
@@ -738,8 +749,8 @@
 },
 "3151981": {
 "back": "2026-12-26",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3735": {
 "back": "2026-12-27",
@@ -761,6 +772,11 @@
 "note": "Blackwood (ankle) underwent a procedure Friday and is expected to miss multiple more weeks, Jesse Montano of Altitude Sports Radio reports.",
 "status": "Out"
 },
+"3904186": {
+"back": "2026-12-26",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3904188": {
 "back": "2027-02-20",
 "note": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday.",
@@ -768,8 +784,8 @@
 },
 "3941946": {
 "back": "2026-12-26",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3942043": {
 "back": "2026-12-28",
@@ -788,8 +804,8 @@
 },
 "3942905": {
 "back": "2026-12-27",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3988782": {
 "back": "2026-12-27",
@@ -823,8 +839,8 @@
 },
 "4063401": {
 "back": "2026-12-26",
-"note": "Girard (lower body) won't play against Buffalo on Tuesday, Michelle Crechiolo of the Penguins' official site reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4065019": {
 "back": "2026-12-26",
@@ -853,8 +869,8 @@
 },
 "4233889": {
 "back": "2026-12-26",
-"note": "Luukkonen (lower body) won't be in the lineup for Tuesday's road matchup against Pittsburgh, Rachel Lenzi of The Buffalo News reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233890": {
 "back": "2027-01-24",
@@ -953,8 +969,8 @@
 },
 "4697683": {
 "back": "2026-12-26",
-"note": "Head coach Scott Arniel said Sunday that he doesn't think Daws (illness/undisclosed) will travel with the team for Tuesday's game in Nashville, Ken Wiebe of The",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4874721": {
 "back": "2027-01-02",
@@ -1008,8 +1024,8 @@
 },
 "5080176": {
 "back": "2026-12-26",
-"note": "Kulich (lower body) won't play against Pittsburgh on Tuesday, Rachel Lenzi of The Buffalo News reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5080177": {
 "back": "2027-02-12",
@@ -1018,8 +1034,13 @@
 },
 "5080223": {
 "back": "2026-12-26",
-"note": "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
+"5136617": {
+"back": "2026-12-26",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5146599": {
 "back": "2027-01-26",
@@ -1058,8 +1079,8 @@
 },
 "5216860": {
 "back": "2026-12-26",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5216877": {
 "back": "2027-05-01",
@@ -1068,8 +1089,8 @@
 },
 "5216878": {
 "back": "2026-12-26",
-"note": "Parekh  (upper body) is slated to miss Tuesday's matchup against Dallas, according to Pat Steinberg of QR Calgary 770 AM.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5216907": {
 "back": "2026-12-26",
@@ -1078,8 +1099,8 @@
 },
 "5246": {
 "back": "2026-12-26",
-"note": "Chiarot (upper body) won't play against Toronto on Tuesday, according to Michael Whitaker of The Hockey News.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5291934": {
 "back": "2026-12-26",
@@ -1093,8 +1114,8 @@
 },
 "5361709": {
 "back": "2026-12-26",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5430": {
 "back": "2027-01-17",
