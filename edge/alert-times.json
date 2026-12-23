@@ -1542,5 +1542,13 @@
 "goal": null,
 "period": 2,
 "clock": "12:52"
+},
+{
+"sent": "2026-12-23T01:26:01Z",
+"msg": "Goal by Jack Hughes (18)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "10:58"
 }
 ]
