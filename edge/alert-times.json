@@ -1518,5 +1518,13 @@
 "goal": null,
 "period": 3,
 "clock": "11:06"
+},
+{
+"sent": "2026-12-23T00:10:02Z",
+"msg": "Goal by Matthew Schaefer (12)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "00:54"
 }
 ]
