@@ -635,6 +635,18 @@
    "via": "urgent",
    "sent_at": "2026-12-23T18:35:30Z",
    "seen": "2026-12-23T18:35:30Z"
+  },
+  {
+   "k": "2026-12-23|f995d4c6d036",
+   "at": "2026-12-23T19:08:08Z",
+   "title": "Fantasy GM",
+   "text": "Hryckowian joined DAL PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-23T19:08:08Z",
+   "seen": "2026-12-23T19:08:08Z"
   }
  ],
  "sent": {
