@@ -1574,5 +1574,13 @@
 "goal": null,
 "period": 3,
 "clock": "17:31"
+},
+{
+"sent": "2026-12-23T05:08:00Z",
+"msg": "Goal by Leo Carlsson (11)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "18:11"
 }
 ]
