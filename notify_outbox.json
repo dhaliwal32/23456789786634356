@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-15|dc92806a5fc3",
-   "at": "2026-12-16T00:38:44Z",
-   "title": "Fantasy GM",
-   "text": "Skinner confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-16T00:38:44Z",
-   "seen": "2026-12-16T00:55:38Z"
-  },
-  {
    "k": "2026-12-16|c3fe16158db6",
    "at": "2026-12-16T15:46:39Z",
    "title": "Fantasy GM",
@@ -635,6 +623,18 @@
    "via": "urgent",
    "sent_at": "2026-12-22T23:46:58Z",
    "seen": "2026-12-23T00:35:22Z"
+  },
+  {
+   "k": "2026-12-22|dc92806a5fc3",
+   "at": "2026-12-23T00:41:21Z",
+   "title": "Fantasy GM",
+   "text": "Skinner confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-23T00:41:21Z",
+   "seen": "2026-12-23T00:41:21Z"
   }
  ],
  "sent": {
