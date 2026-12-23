@@ -136,6 +136,12 @@
 "now": "2026-12-26",
 "was": "2026-12-22"
 },
+"3151096": {
+"d": "2026-12-22",
+"k": "later",
+"now": "2026-12-26",
+"was": "2026-12-22"
+},
 "3151981": {
 "d": "2026-12-22",
 "k": "later",
@@ -305,6 +311,11 @@
 "d": "2026-12-22",
 "k": "back",
 "was": "2026-12-22"
+},
+"4233875": {
+"d": "2026-12-22",
+"k": "new",
+"now": "2026-12-27"
 },
 "4233889": {
 "d": "2026-12-22",
@@ -753,9 +764,9 @@
 "status": "Injured Reserve"
 },
 "3151096": {
-"back": "2026-12-22",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-26",
+"note": "out",
+"status": "Out"
 },
 "3151297": {
 "back": "2027-09-15",
@@ -871,6 +882,11 @@
 "back": "2027-04-06",
 "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
 "status": "Injured Reserve"
+},
+"4233875": {
+"back": "2026-12-27",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233889": {
 "back": "2026-12-26",
