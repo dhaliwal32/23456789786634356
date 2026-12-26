@@ -6,6 +6,12 @@
 "now": "2026-12-31",
 "was": "2026-12-27"
 },
+"2590861": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2027-01-11",
+"was": "2026-12-26"
+},
 "2593315": {
 "d": "2026-12-20",
 "k": "later",
@@ -288,6 +294,12 @@
 "now": "2027-01-04",
 "was": "2026-12-26"
 },
+"4588205": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2026-12-31",
+"was": "2026-12-26"
+},
 "4697394": {
 "d": "2026-12-20",
 "k": "later",
@@ -469,7 +481,7 @@
 "status": "Injured Reserve"
 },
 "2590861": {
-"back": "2026-12-26",
+"back": "2027-01-11",
 "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning",
 "status": "Injured Reserve"
 },
@@ -789,7 +801,7 @@
 "status": "Injured Reserve"
 },
 "4588205": {
-"back": "2026-12-26",
+"back": "2026-12-31",
 "note": "ir",
 "status": "Injured Reserve"
 },
