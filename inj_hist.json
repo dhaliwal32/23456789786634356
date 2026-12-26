@@ -195,6 +195,12 @@
 "k": "back",
 "was": "2026-12-19"
 },
+"4024950": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2026-12-28",
+"was": "2026-12-26"
+},
 "4062251": {
 "d": "2026-12-26",
 "k": "new",
@@ -717,7 +723,7 @@
 "status": "Out"
 },
 "4024950": {
-"back": "2026-12-26",
+"back": "2026-12-28",
 "note": "Chychrun (upper body) was placed on injured reserve Monday.",
 "status": "Injured Reserve"
 },
