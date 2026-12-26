@@ -336,6 +336,11 @@
 "now": "2027-01-02",
 "was": "2026-12-20"
 },
+"4419679": {
+"d": "2026-12-26",
+"k": "new",
+"now": "2026-12-28"
+},
 "4419778": {
 "d": "2026-12-23",
 "k": "later",
@@ -683,8 +688,8 @@
 },
 "3151981": {
 "back": "2026-12-27",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "3735": {
 "back": "2026-12-27",
@@ -834,6 +839,11 @@
 "4419646": {
 "back": "2027-01-02",
 "note": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday.",
+"status": "Out"
+},
+"4419679": {
+"back": "2026-12-28",
+"note": "Koepke (illness) is expected to miss Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
 "status": "Out"
 },
 "4419778": {
