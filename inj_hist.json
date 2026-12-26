@@ -19,6 +19,12 @@
 "now": "2027-01-09",
 "was": "2026-12-20"
 },
+"2610321": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2026-12-28",
+"was": "2026-12-26"
+},
 "2976847": {
 "d": "2026-12-22",
 "k": "back",
@@ -71,6 +77,12 @@
 "nd": "2026-12-19",
 "now": "2026-12-28",
 "was": "2026-12-20"
+},
+"3096217": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2027-01-09",
+"was": "2026-12-26"
 },
 "3114743": {
 "d": "2026-12-23",
@@ -212,6 +224,12 @@
 "d": "2026-12-25",
 "k": "new",
 "now": "2026-12-31"
+},
+"4233643": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2027-01-30",
+"was": "2026-12-26"
 },
 "4233668": {
 "d": "2026-12-22",
@@ -359,6 +377,12 @@
 "k": "back",
 "was": "2026-12-21"
 },
+"5080160": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2026-12-30",
+"was": "2026-12-26"
+},
 "5080162": {
 "d": "2026-12-20",
 "k": "back",
@@ -491,7 +515,7 @@
 "status": "Injured Reserve"
 },
 "2610321": {
-"back": "2026-12-26",
+"back": "2026-12-28",
 "note": "Kuemper (undisclosed) was placed on injured reserve Friday.",
 "status": "Injured Reserve"
 },
@@ -576,7 +600,7 @@
 "status": "Out"
 },
 "3096217": {
-"back": "2026-12-26",
+"back": "2027-01-09",
 "note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
 "status": "Injured Reserve"
 },
@@ -721,7 +745,7 @@
 "status": "Injured Reserve"
 },
 "4233643": {
-"back": "2026-12-26",
+"back": "2027-01-30",
 "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
 "status": "Injured Reserve"
 },
@@ -876,7 +900,7 @@
 "status": "Injured Reserve"
 },
 "5080160": {
-"back": "2026-12-26",
+"back": "2026-12-30",
 "note": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
 "status": "Injured Reserve"
 },
