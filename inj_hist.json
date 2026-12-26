@@ -71,6 +71,12 @@
 "k": "back",
 "was": ""
 },
+"3042086": {
+"d": "2026-12-26",
+"k": "later",
+"now": "2027-01-09",
+"was": "2026-12-30"
+},
 "3094261": {
 "d": "2026-12-19",
 "k": "later",
@@ -576,7 +582,7 @@
 "status": "Injured Reserve"
 },
 "3042086": {
-"back": "2026-12-30",
+"back": "2027-01-09",
 "note": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.",
 "status": "Injured Reserve"
 },
