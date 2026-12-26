@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-19|b8a3253a2a22",
-   "at": "2026-12-19T20:12:19Z",
-   "title": "Fantasy GM",
-   "text": "Borikov joined Keller's line (UTA)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-19T20:12:19Z",
-   "seen": "2026-12-19T20:12:19Z"
-  },
-  {
    "k": "2026-12-19|b9f786e3b97a",
    "at": "2026-12-19T23:07:26Z",
    "title": "Fantasy GM",
@@ -358,7 +346,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-26T18:56:13Z",
-   "seen": "2026-12-26T20:10:01Z"
+   "seen": "2026-12-26T20:14:26Z"
   },
   {
    "k": "2026-12-26|group328|a982703a6b34|f894318efa0c",
