@@ -155,10 +155,11 @@
 "now": "2026-12-26"
 },
 "3941946": {
-"d": "2026-12-23",
-"k": "dtd",
-"now": "2026-12-26",
-"was": "Out"
+"d": "2026-12-26",
+"k": "later",
+"nd": "2026-12-26",
+"now": "2026-12-30",
+"was": "2026-12-26"
 },
 "3942043": {
 "d": "2026-12-20",
@@ -445,11 +446,11 @@
 "was": ""
 },
 "5216860": {
-"d": "2026-12-23",
-"k": "dtd",
+"d": "2026-12-26",
+"k": "later",
 "nd": "2026-12-17",
-"now": "2026-12-26",
-"was": "Out"
+"now": "2026-12-27",
+"was": "2026-12-26"
 },
 "5216878": {
 "d": "2026-12-23",
@@ -691,9 +692,9 @@
 "status": "Injured Reserve"
 },
 "3941946": {
-"back": "2026-12-26",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-30",
+"note": "Borgen (undisclosed) won't play Saturday against the Islanders or Sunday against the Devils, according to Russ Macias of The Hockey News.",
+"status": "Out"
 },
 "3942043": {
 "back": "2026-12-28",
@@ -986,9 +987,9 @@
 "status": "Injured Reserve"
 },
 "5216860": {
-"back": "2026-12-26",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-27",
+"note": "out",
+"status": "Out"
 },
 "5216877": {
 "back": "2027-05-01",
