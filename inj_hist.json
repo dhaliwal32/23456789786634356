@@ -515,11 +515,11 @@
 "was": "2026-12-26"
 },
 "5216878": {
-"d": "2026-12-23",
-"k": "dtd",
+"d": "2026-12-26",
+"k": "later",
 "nd": "2026-12-22",
-"now": "2026-12-26",
-"was": "Out"
+"now": "2026-12-29",
+"was": "2026-12-26"
 },
 "5216907": {
 "d": "2026-12-19",
@@ -556,10 +556,8 @@
 },
 "5592": {
 "d": "2026-12-26",
-"k": "sooner",
-"nd": "2026-12-19",
-"now": "2026-12-26",
-"was": "2027-01-09"
+"k": "back",
+"was": "2026-12-26"
 },
 "5828": {
 "d": "2026-12-26",
@@ -1014,9 +1012,9 @@
 "status": "Injured Reserve"
 },
 "5216878": {
-"back": "2026-12-26",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-29",
+"note": "out",
+"status": "Out"
 },
 "5216907": {
 "back": "2026-12-26",
@@ -1056,11 +1054,6 @@
 "5517": {
 "back": "2027-09-15",
 "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
-"status": "Injured Reserve"
-},
-"5592": {
-"back": "2026-12-26",
-"note": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
 "status": "Injured Reserve"
 }
 }
