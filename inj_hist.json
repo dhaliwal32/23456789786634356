@@ -219,11 +219,9 @@
 "was": "2026-12-26"
 },
 "4065019": {
-"d": "2026-12-22",
-"k": "later",
-"nd": "2026-12-22",
-"now": "2026-12-26",
-"was": "2026-12-05"
+"d": "2026-12-26",
+"k": "back",
+"was": ""
 },
 "4233566": {
 "d": "2026-12-23",
@@ -332,7 +330,7 @@
 "4588205": {
 "d": "2026-12-26",
 "k": "later",
-"now": "2026-12-31",
+"now": "2027-01-02",
 "was": "2026-12-26"
 },
 "4697394": {
@@ -757,11 +755,6 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
-"4065019": {
-"back": "",
-"note": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
-"status": "Injured Reserve"
-},
 "4233566": {
 "back": "2027-01-16",
 "note": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports.",
@@ -853,7 +846,7 @@
 "status": "Injured Reserve"
 },
 "4588205": {
-"back": "2026-12-31",
+"back": "2027-01-02",
 "note": "ir",
 "status": "Injured Reserve"
 },
