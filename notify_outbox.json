@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-20|c0d3b02539c1",
-   "at": "2026-12-20T22:50:39Z",
-   "title": "Fantasy GM",
-   "text": "Sorokin confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-20T22:50:39Z",
-   "seen": "2026-12-20T23:55:30Z"
-  },
-  {
    "k": "2026-12-21|weekly-12",
    "at": "2026-12-21T15:02:38Z",
    "title": "Fantasy GM",
@@ -299,6 +287,18 @@
    "via": "urgent",
    "sent_at": "2026-12-27T22:43:38Z",
    "seen": "2026-12-27T22:49:37Z"
+  },
+  {
+   "k": "2026-12-27|group328|4e5ad8a0d5b6|970409fc68e1",
+   "at": "2026-12-27T23:45:00Z",
+   "title": "Fantasy GM",
+   "text": "MTL line shuffle: Bolduc, Texier",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-27T23:45:00Z",
+   "seen": "2026-12-27T23:45:00Z"
   }
  ],
  "sent": {
