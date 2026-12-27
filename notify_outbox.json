@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-19|group328|1b80538f1ee2|e38f11564a2e",
-   "at": "2026-12-19T23:59:21Z",
-   "title": "Fantasy GM",
-   "text": "TB line shuffle: Goncalves, O'Reilly",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-19T23:59:21Z",
-   "seen": "2026-12-19T23:59:21Z"
-  },
-  {
    "k": "2026-12-19|7366c6e53ea3",
    "at": "2026-12-20T06:28:53Z",
    "title": "Fantasy GM",
@@ -347,6 +335,18 @@
    "via": "urgent",
    "sent_at": "2026-12-26T18:56:38Z",
    "seen": "2026-12-26T18:56:38Z"
+  },
+  {
+   "k": "2026-12-26|137ac6ca56e5",
+   "at": "2026-12-27T02:56:32Z",
+   "title": "Fantasy GM",
+   "text": "Crouse joined Keller's line (UTA)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-27T02:56:32Z",
+   "seen": "2026-12-27T02:56:32Z"
   }
  ],
  "sent": {
