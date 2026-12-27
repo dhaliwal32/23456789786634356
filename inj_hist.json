@@ -406,6 +406,11 @@
 "k": "new",
 "now": "2026-12-29"
 },
+"4894702": {
+"d": "2026-12-27",
+"k": "new",
+"now": "2027-01-16"
+},
 "4895214": {
 "d": "2026-12-27",
 "k": "later",
@@ -970,6 +975,11 @@
 "back": "2026-12-29",
 "note": "day-to-day",
 "status": "Day-To-Day"
+},
+"4894702": {
+"back": "2027-01-16",
+"note": "Reinhardt (abdomen) underwent a successful appendectomy Saturday and is expected to miss a couple weeks, Rick Dhaliwal of CHEK reports Sunday.",
+"status": "Out"
 },
 "4895214": {
 "back": "2027-01-05",
