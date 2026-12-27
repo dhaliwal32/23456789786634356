@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-20|0e7d2f2401ea",
-   "at": "2026-12-20T22:45:00Z",
-   "title": "Fantasy GM",
-   "text": "Schenn joined NYI PP1",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-20T22:45:00Z",
-   "seen": "2026-12-20T22:45:00Z"
-  },
-  {
    "k": "2026-12-20|c0d3b02539c1",
    "at": "2026-12-20T22:50:39Z",
    "title": "Fantasy GM",
@@ -310,7 +298,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-27T22:43:38Z",
-   "seen": "2026-12-27T22:43:38Z"
+   "seen": "2026-12-27T22:49:37Z"
   }
  ],
  "sent": {
