@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-20|group328|7688ce1b205f|bedf5b5cbd93",
-   "at": "2026-12-20T18:08:21Z",
-   "title": "Fantasy GM",
-   "text": "BOS line shuffle: Mittelstadt, Khusnutdinov",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-20T18:08:21Z",
-   "seen": "2026-12-20T18:08:21Z"
-  },
-  {
-   "k": "2026-12-20|4d147f465a43",
-   "at": "2026-12-20T20:46:16Z",
-   "title": "Fantasy GM",
-   "text": "Skinner not confirmed",
-   "section": "lineup",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-20T20:46:16Z",
-   "seen": "2026-12-20T21:57:47Z"
-  },
-  {
-   "k": "2026-12-20|group328|95132159bb80|a2bc8ade8d63",
-   "at": "2026-12-20T22:09:26Z",
-   "title": "Fantasy GM",
-   "text": "TB line shuffle: Goncalves, Pelletier",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-20T22:09:26Z",
-   "seen": "2026-12-20T22:09:26Z"
-  },
-  {
-   "k": "2026-12-20|123f5eade342",
-   "at": "2026-12-20T22:27:01Z",
-   "title": "Fantasy GM",
-   "text": "Borikov left Keller's line (UTA)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-20T22:27:01Z",
-   "seen": "2026-12-20T22:27:01Z"
-  },
-  {
    "k": "2026-12-20|0e7d2f2401ea",
    "at": "2026-12-20T22:45:00Z",
    "title": "Fantasy GM",
@@ -347,6 +299,18 @@
    "via": "urgent",
    "sent_at": "2026-12-27T17:56:07Z",
    "seen": "2026-12-27T17:56:07Z"
+  },
+  {
+   "k": "2026-12-27|a485707c4cb6",
+   "at": "2026-12-27T22:43:38Z",
+   "title": "Fantasy GM",
+   "text": "Sorokin not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-27T22:43:38Z",
+   "seen": "2026-12-27T22:43:38Z"
   }
  ],
  "sent": {
