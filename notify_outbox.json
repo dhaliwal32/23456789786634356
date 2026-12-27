@@ -331,8 +331,10 @@
    "text": "PHI line shuffle: Michkov, Martone",
    "section": "mine",
    "urgent": true,
-   "sent": false,
-   "seen": "2026-12-27T13:40:24Z"
+   "sent": true,
+   "seen": "2026-12-27T13:40:24Z",
+   "via": "morning325",
+   "sent_at": "2026-12-27T14:09:19Z"
   }
  ],
  "sent": {
