@@ -227,7 +227,7 @@
 "4233566": {
 "d": "2026-12-23",
 "k": "later",
-"nd": "2026-12-21",
+"nd": "2026-12-27",
 "now": "2027-01-16",
 "was": "2026-12-21"
 },
@@ -800,8 +800,8 @@
 },
 "4233566": {
 "back": "2027-01-16",
-"note": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports.",
-"status": "Out"
+"note": "Pettersson (upper body) was placed on injured reserve Sunday.",
+"status": "Injured Reserve"
 },
 "4233568": {
 "back": "2026-12-29",
@@ -874,7 +874,7 @@
 "status": "Out"
 },
 "4419679": {
-"back": "2026-12-28",
+"back": "",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
