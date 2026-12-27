@@ -1590,5 +1590,13 @@
 "goal": null,
 "period": 1,
 "clock": "11:30"
+},
+{
+"sent": "2026-12-27T01:10:01Z",
+"msg": "Assist by Jesper Bratt (22)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "05:19"
 }
 ]
