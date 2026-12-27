@@ -1654,5 +1654,13 @@
 "goal": null,
 "period": 1,
 "clock": "17:55"
+},
+{
+"sent": "2026-12-27T23:08:00Z",
+"msg": "Assist by Dylan Holloway (16)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "04:03"
 }
 ]
