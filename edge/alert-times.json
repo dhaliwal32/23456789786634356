@@ -1598,5 +1598,13 @@
 "goal": null,
 "period": 2,
 "clock": "05:19"
+},
+{
+"sent": "2026-12-27T01:15:00Z",
+"msg": "Assist by Matthew Knies (13)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "02:39"
 }
 ]
