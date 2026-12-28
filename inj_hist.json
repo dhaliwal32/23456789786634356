@@ -30,7 +30,7 @@
 "2593315": {
 "d": "2026-12-28",
 "k": "sooner",
-"now": "2026-12-28",
+"now": "2026-12-30",
 "was": "2027-01-09"
 },
 "2610321": {
@@ -254,7 +254,7 @@
 "d": "2026-12-28",
 "k": "later",
 "nd": "2026-12-28",
-"now": "2027-01-05",
+"now": "2027-01-07",
 "was": "2026-12-28"
 },
 "4024950": {
@@ -695,7 +695,7 @@
 "status": "Day-To-Day"
 },
 "2593315": {
-"back": "2026-12-28",
+"back": "2026-12-30",
 "note": "ir",
 "status": "Injured Reserve"
 },
@@ -855,9 +855,9 @@
 "status": "Out"
 },
 "4002": {
-"back": "2027-01-05",
-"note": "Bogosian (lower body) won't play this week, Dylan Loucks of The Hockey News reports Monday.",
-"status": "Out"
+"back": "2027-01-07",
+"note": "ir",
+"status": "Injured Reserve"
 },
 "4024989": {
 "back": "2027-01-07",
