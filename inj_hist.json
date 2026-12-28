@@ -1,5 +1,10 @@
 {
 "ev": {
+"2562622": {
+"d": "2026-12-28",
+"k": "new",
+"now": "2026-12-28"
+},
 "2590829": {
 "d": "2026-12-19",
 "k": "later",
@@ -9,9 +14,8 @@
 },
 "2590861": {
 "d": "2026-12-28",
-"k": "later",
-"now": "2026-12-28",
-"was": "2026-12-26"
+"k": "back",
+"was": ""
 },
 "2593315": {
 "d": "2026-12-28",
@@ -643,6 +647,11 @@
 "note": "Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday.",
 "status": "Injured Reserve"
 },
+"2562622": {
+"back": "2026-12-28",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "2562629": {
 "back": "2026-12-29",
 "note": "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week.",
@@ -656,11 +665,6 @@
 "2590829": {
 "back": "2026-12-31",
 "note": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-"status": "Injured Reserve"
-},
-"2590861": {
-"back": "",
-"note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning",
 "status": "Injured Reserve"
 },
 "2593315": {
