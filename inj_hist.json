@@ -2,8 +2,8 @@
 "ev": {
 "2562622": {
 "d": "2026-12-28",
-"k": "new",
-"now": "2026-12-28"
+"k": "back",
+"was": "2026-12-28"
 },
 "2590829": {
 "d": "2026-12-19",
@@ -201,8 +201,8 @@
 },
 "3942924": {
 "d": "2026-12-28",
-"k": "new",
-"now": "2026-12-28"
+"k": "back",
+"was": "2026-12-28"
 },
 "3988782": {
 "d": "2026-12-27",
@@ -389,10 +389,10 @@
 },
 "4697403": {
 "d": "2026-12-28",
-"k": "dtd",
-"nd": "2026-12-19",
-"now": "2026-12-28",
-"was": "Out"
+"k": "later",
+"nd": "2026-12-28",
+"now": "2026-12-30",
+"was": "2026-12-28"
 },
 "4697413": {
 "d": "2026-12-28",
@@ -598,11 +598,6 @@
 "back": "2027-01-30",
 "note": "Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday.",
 "status": "Injured Reserve"
-},
-"2562622": {
-"back": "2026-12-28",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "2562629": {
 "back": "2026-12-29",
@@ -819,11 +814,6 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
-"3942924": {
-"back": "2026-12-28",
-"note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard.",
-"status": "Day-To-Day"
-},
 "3988782": {
 "back": "2026-12-31",
 "note": "out",
@@ -990,9 +980,9 @@
 "status": "Injured Reserve"
 },
 "4697403": {
-"back": "2026-12-28",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2026-12-30",
+"note": "Mukhamadullin (undisclosed) will not suit up in Monday's road matchup versus the Capitals, according to Tom Gulitti of NHL.com.",
+"status": "Out"
 },
 "4697404": {
 "back": "2026-12-29",
