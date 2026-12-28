@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-21|225535e7ce26",
-   "at": "2026-12-21T18:35:47Z",
-   "title": "Fantasy GM",
-   "text": "Protas left Tuch's line (WSH)",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-21T18:35:47Z",
-   "seen": "2026-12-21T18:35:47Z"
-  },
-  {
    "k": "2026-12-21|group328|0e77a561fd5c|710702590801",
    "at": "2026-12-21T19:06:32Z",
    "title": "Fantasy GM",
@@ -286,7 +274,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:02:35Z",
-   "seen": "2026-12-28T18:35:29Z"
+   "seen": "2026-12-28T18:41:14Z"
   },
   {
    "k": "2026-12-28|group328|0cbdd9150a4c|3b1c78e0ffca|e898c3933c0f",
@@ -310,7 +298,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:33:17Z",
-   "seen": "2026-12-28T18:35:07Z"
+   "seen": "2026-12-28T18:41:08Z"
   },
   {
    "k": "2026-12-28|221a7f64bb95",
