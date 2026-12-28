@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-21|group328|0e77a561fd5c|710702590801",
-   "at": "2026-12-21T19:06:32Z",
-   "title": "Fantasy GM",
-   "text": "WSH line shuffle: Protas, Dubois",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-21T19:06:32Z",
-   "seen": "2026-12-21T19:06:32Z"
-  },
-  {
    "k": "2026-12-21|423110bd28c7",
    "at": "2026-12-21T23:47:10Z",
    "title": "Fantasy GM",
@@ -298,7 +286,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:33:17Z",
-   "seen": "2026-12-28T19:05:08Z"
+   "seen": "2026-12-28T19:11:07Z"
   },
   {
    "k": "2026-12-28|221a7f64bb95",
