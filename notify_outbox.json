@@ -286,7 +286,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:02:35Z",
-   "seen": "2026-12-28T16:57:21Z"
+   "seen": "2026-12-28T17:03:38Z"
   },
   {
    "k": "2026-12-28|group328|0cbdd9150a4c|3b1c78e0ffca|e898c3933c0f",
@@ -310,7 +310,19 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:33:17Z",
-   "seen": "2026-12-28T16:57:11Z"
+   "seen": "2026-12-28T17:03:11Z"
+  },
+  {
+   "k": "2026-12-28|221a7f64bb95",
+   "at": "2026-12-28T17:03:38Z",
+   "title": "Fantasy GM",
+   "text": "Novak joined PIT PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-28T17:03:38Z",
+   "seen": "2026-12-28T17:03:38Z"
   }
  ],
  "sent": {
