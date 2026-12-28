@@ -17,6 +17,11 @@
 "k": "back",
 "was": ""
 },
+"2592095": {
+"d": "2026-12-28",
+"k": "new",
+"now": "2026-12-29"
+},
 "2593315": {
 "d": "2026-12-28",
 "k": "sooner",
@@ -147,11 +152,9 @@
 "was": "2026-12-28"
 },
 "3124": {
-"d": "2026-12-27",
-"k": "dtd",
-"nd": "2026-12-22",
-"now": "2026-12-29",
-"was": "Out"
+"d": "2026-12-28",
+"k": "back",
+"was": ""
 },
 "3151096": {
 "d": "2026-12-27",
@@ -176,11 +179,6 @@
 "nd": "2026-12-26",
 "now": "2026-12-30",
 "was": "Out"
-},
-"3735": {
-"d": "2026-12-26",
-"k": "back",
-"was": ""
 },
 "3899938": {
 "d": "2026-12-26",
@@ -243,10 +241,10 @@
 "was": "2026-12-27"
 },
 "4002": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "k": "later",
-"nd": "2026-12-27",
-"now": "2027-01-01",
+"nd": "2026-12-28",
+"now": "2027-01-05",
 "was": "2026-12-28"
 },
 "4024950": {
@@ -667,6 +665,11 @@
 "note": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
 "status": "Injured Reserve"
 },
+"2592095": {
+"back": "2026-12-29",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "2593315": {
 "back": "2026-12-28",
 "note": "ir",
@@ -739,13 +742,8 @@
 },
 "3120307": {
 "back": "2026-12-29",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
-"3124": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "3151036": {
 "back": "2027-01-18",
@@ -769,6 +767,11 @@
 },
 "3151981": {
 "back": "2026-12-30",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
+"3735": {
+"back": "2026-12-29",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
@@ -828,8 +831,8 @@
 "status": "Out"
 },
 "4002": {
-"back": "2027-01-01",
-"note": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports.",
+"back": "2027-01-05",
+"note": "Bogosian (lower body) won't play this week, Dylan Loucks of The Hockey News reports Monday.",
 "status": "Out"
 },
 "4024989": {
