@@ -524,6 +524,11 @@
 "k": "back",
 "was": ""
 },
+"5149209": {
+"d": "2026-12-28",
+"k": "back",
+"was": "2027-01-01"
+},
 "5172": {
 "d": "2026-12-28",
 "k": "back",
@@ -551,10 +556,8 @@
 },
 "5216907": {
 "d": "2026-12-28",
-"k": "later",
-"nd": "2026-12-14",
-"now": "2026-12-29",
-"was": "2026-12-08"
+"k": "back",
+"was": "2026-12-29"
 },
 "5246": {
 "d": "2026-12-26",
@@ -1096,11 +1099,6 @@
 "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
 "status": "Injured Reserve"
 },
-"5149209": {
-"back": "2027-01-01",
-"note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports.",
-"status": "Injured Reserve"
-},
 "5161": {
 "back": "2027-01-12",
 "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
@@ -1135,11 +1133,6 @@
 "back": "2027-01-14",
 "note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
 "status": "Out"
-},
-"5216907": {
-"back": "2026-12-29",
-"note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road tri",
-"status": "Injured Reserve"
 },
 "5291934": {
 "back": "2026-12-29",
