@@ -180,6 +180,11 @@
 "now": "2026-12-30",
 "was": "Out"
 },
+"3735": {
+"d": "2026-12-28",
+"k": "news",
+"nd": "2026-12-28"
+},
 "3899938": {
 "d": "2026-12-26",
 "k": "later",
@@ -395,9 +400,9 @@
 "was": "2026-12-27"
 },
 "4588004": {
-"d": "2026-12-27",
-"k": "new",
-"now": "2026-12-29"
+"d": "2026-12-28",
+"k": "back",
+"was": "2026-12-29"
 },
 "4588178": {
 "d": "2026-12-27",
@@ -772,7 +777,7 @@
 },
 "3735": {
 "back": "2026-12-29",
-"note": "day-to-day",
+"note": "Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports.",
 "status": "Day-To-Day"
 },
 "3899938": {
@@ -949,11 +954,6 @@
 "back": "2027-01-04",
 "note": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
 "status": "Injured Reserve"
-},
-"4588004": {
-"back": "2026-12-29",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4588178": {
 "back": "2027-01-04",
