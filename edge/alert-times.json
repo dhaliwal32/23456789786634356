@@ -1718,5 +1718,13 @@
 "goal": null,
 "period": 3,
 "clock": "01:12"
+},
+{
+"sent": "2026-12-28T03:37:00Z",
+"msg": "Assist by Leo Carlsson (29)",
+"from": "NHL",
+"goal": null,
+"period": 3,
+"clock": "16:19"
 }
 ]
