@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "k": "2026-12-21|weekly-12",
-   "at": "2026-12-21T15:02:38Z",
-   "title": "Fantasy GM",
-   "text": "Week 12: you 591, Injury 538 (won by 53). App was 19% off on your players.",
-   "section": "mine",
-   "urgent": true,
-   "sent": true,
-   "via": "urgent",
-   "sent_at": "2026-12-21T15:02:38Z",
-   "seen": "2026-12-21T18:59:29Z"
-  },
-  {
    "k": "2026-12-21|group328|32151e4687f5|367b131ac054",
    "at": "2026-12-21T15:49:54Z",
    "title": "Fantasy GM",
@@ -310,7 +298,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:02:35Z",
-   "seen": "2026-12-28T15:02:35Z"
+   "seen": "2026-12-28T15:08:34Z"
   }
  ],
  "sent": {
