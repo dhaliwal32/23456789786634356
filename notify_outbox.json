@@ -286,7 +286,7 @@
    "sent": true,
    "via": "urgent",
    "sent_at": "2026-12-28T15:33:17Z",
-   "seen": "2026-12-28T20:10:51Z"
+   "seen": "2026-12-28T20:18:22Z"
   },
   {
    "k": "2026-12-28|221a7f64bb95",
@@ -311,6 +311,18 @@
    "via": "urgent",
    "sent_at": "2026-12-28T18:03:43Z",
    "seen": "2026-12-28T18:03:43Z"
+  },
+  {
+   "k": "2026-12-28|fab829933e1d",
+   "at": "2026-12-28T20:18:47Z",
+   "title": "Fantasy GM",
+   "text": "James joined Guentzel's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-28T20:18:47Z",
+   "seen": "2026-12-28T20:18:47Z"
   }
  ],
  "sent": {
