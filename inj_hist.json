@@ -154,11 +154,11 @@
 "was": "2027-09-15"
 },
 "3151981": {
-"d": "2026-12-27",
-"k": "later",
+"d": "2026-12-28",
+"k": "dtd",
 "nd": "2026-12-26",
 "now": "2026-12-30",
-"was": "2026-12-27"
+"was": "Out"
 },
 "3735": {
 "d": "2026-12-26",
@@ -262,6 +262,12 @@
 "nd": "2026-12-27",
 "now": "2027-01-16",
 "was": "2026-12-21"
+},
+"4233568": {
+"d": "2026-12-28",
+"k": "dtd",
+"now": "2026-12-29",
+"was": "Out"
 },
 "4233583": {
 "d": "2026-12-25",
@@ -386,11 +392,11 @@
 "was": "2026-12-12"
 },
 "4697403": {
-"d": "2026-12-27",
-"k": "later",
+"d": "2026-12-28",
+"k": "dtd",
 "nd": "2026-12-19",
 "now": "2026-12-28",
-"was": "2026-12-27"
+"was": "Out"
 },
 "4697413": {
 "d": "2026-12-26",
@@ -410,11 +416,11 @@
 "was": "2026-12-26"
 },
 "4712036": {
-"d": "2026-12-26",
-"k": "later",
+"d": "2026-12-28",
+"k": "dtd",
 "nd": "2026-12-26",
 "now": "2026-12-30",
-"was": "2026-12-27"
+"was": "Out"
 },
 "4874721": {
 "d": "2026-12-26",
@@ -510,10 +516,10 @@
 "was": "2026-12-28"
 },
 "5136617": {
-"d": "2026-12-27",
-"k": "later",
+"d": "2026-12-28",
+"k": "dtd",
 "now": "2026-12-29",
-"was": "2026-12-27"
+"was": "Out"
 },
 "5149170": {
 "d": "2026-12-26",
@@ -718,8 +724,8 @@
 },
 "3151981": {
 "back": "2026-12-30",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3899938": {
 "back": "2027-02-08",
@@ -818,8 +824,8 @@
 },
 "4233568": {
 "back": "2026-12-29",
-"note": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4233583": {
 "back": "2026-12-31",
@@ -923,8 +929,8 @@
 },
 "4697403": {
 "back": "2026-12-28",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4697404": {
 "back": "2026-12-29",
@@ -943,8 +949,8 @@
 },
 "4712036": {
 "back": "2026-12-30",
-"note": "Swayman (illness) won't travel to New Jersey for Sunday's game, Joe Haggerty of Boston Sports Journal reports.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4874721": {
 "back": "2027-01-12",
@@ -1023,8 +1029,8 @@
 },
 "5136617": {
 "back": "2026-12-29",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5146599": {
 "back": "2027-01-26",
