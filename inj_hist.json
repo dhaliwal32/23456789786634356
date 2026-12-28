@@ -227,6 +227,11 @@
 "now": "2027-01-03",
 "was": "2026-12-27"
 },
+"3942924": {
+"d": "2026-12-28",
+"k": "new",
+"now": "2026-12-28"
+},
 "3988782": {
 "d": "2026-12-27",
 "k": "later",
@@ -255,6 +260,7 @@
 "4062251": {
 "d": "2026-12-28",
 "k": "later",
+"nd": "2026-12-28",
 "now": "2026-12-30",
 "was": "2026-12-28"
 },
@@ -269,6 +275,11 @@
 "nd": "2026-12-22",
 "now": "2026-12-29",
 "was": "2026-12-26"
+},
+"4065019": {
+"d": "2026-12-28",
+"k": "news",
+"nd": "2026-12-28"
 },
 "4233566": {
 "d": "2026-12-23",
@@ -577,6 +588,7 @@
 "5216901": {
 "d": "2026-12-28",
 "k": "new",
+"nd": "2026-12-28",
 "now": "2027-01-14"
 },
 "5216907": {
@@ -801,6 +813,11 @@
 "note": "out",
 "status": "Out"
 },
+"3942924": {
+"back": "2026-12-28",
+"note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard.",
+"status": "Day-To-Day"
+},
 "3988782": {
 "back": "2026-12-31",
 "note": "out",
@@ -833,8 +850,8 @@
 },
 "4062251": {
 "back": "2026-12-30",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
+"status": "Out"
 },
 "4063268": {
 "back": "2027-01-02",
@@ -848,7 +865,7 @@
 },
 "4065019": {
 "back": "2026-12-29",
-"note": "out",
+"note": "Hagel (lower body) is set to miss Monday's game against Carolina.",
 "status": "Out"
 },
 "4233566": {
@@ -1108,7 +1125,7 @@
 },
 "5216901": {
 "back": "2027-01-14",
-"note": "out",
+"note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
 "status": "Out"
 },
 "5216907": {
