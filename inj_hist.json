@@ -470,18 +470,14 @@
 "was": "2026-12-26"
 },
 "4697683": {
-"d": "2026-12-28",
-"k": "later",
-"nd": "2026-12-20",
-"now": "2027-01-04",
-"was": "2026-12-26"
+"d": "2026-12-29",
+"k": "back",
+"was": "2027-01-04"
 },
 "4712036": {
-"d": "2026-12-28",
-"k": "dtd",
-"nd": "2026-12-26",
-"now": "2026-12-30",
-"was": "Out"
+"d": "2026-12-29",
+"k": "back",
+"was": ""
 },
 "4874721": {
 "d": "2026-12-26",
@@ -1011,16 +1007,6 @@
 "back": "2026-12-31",
 "note": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
 "status": "Injured Reserve"
-},
-"4697683": {
-"back": "2027-01-04",
-"note": "ir",
-"status": "Injured Reserve"
-},
-"4712036": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4874721": {
 "back": "2027-01-12",
