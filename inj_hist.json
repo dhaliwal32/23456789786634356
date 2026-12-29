@@ -50,11 +50,9 @@
 "was": "2026-12-22"
 },
 "3025524": {
-"d": "2026-12-26",
-"k": "later",
-"nd": "2026-12-12",
-"now": "2026-12-29",
-"was": "2026-12-15"
+"d": "2026-12-29",
+"k": "back",
+"was": "2026-12-29"
 },
 "3025535": {
 "d": "2026-12-27",
@@ -699,11 +697,6 @@
 "2976842": {
 "back": "2027-02-08",
 "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
-"status": "Injured Reserve"
-},
-"3025524": {
-"back": "2026-12-29",
-"note": "ir",
 "status": "Injured Reserve"
 },
 "3025535": {
