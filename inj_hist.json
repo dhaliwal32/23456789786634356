@@ -120,6 +120,7 @@
 "3151137": {
 "d": "2026-12-29",
 "k": "later",
+"nd": "2026-12-29",
 "now": "2027-02-09",
 "was": "2026-12-29"
 },
@@ -247,10 +248,9 @@
 "was": "2026-12-21"
 },
 "4233568": {
-"d": "2026-12-28",
-"k": "dtd",
-"now": "2026-12-29",
-"was": "Out"
+"d": "2026-12-29",
+"k": "back",
+"was": "2026-12-29"
 },
 "4233583": {
 "d": "2026-12-25",
@@ -728,7 +728,7 @@
 },
 "3151137": {
 "back": "2027-02-09",
-"note": "out",
+"note": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday.",
 "status": "Out"
 },
 "3151297": {
@@ -835,11 +835,6 @@
 "back": "2027-01-16",
 "note": "Pettersson (upper body) was placed on injured reserve Sunday.",
 "status": "Injured Reserve"
-},
-"4233568": {
-"back": "2026-12-29",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4233583": {
 "back": "2026-12-31",
