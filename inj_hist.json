@@ -86,6 +86,11 @@
 "k": "back",
 "was": "2026-12-21"
 },
+"3042083": {
+"d": "2026-12-28",
+"k": "new",
+"now": "2026-12-29"
+},
 "3042085": {
 "d": "2026-12-21",
 "k": "back",
@@ -693,6 +698,11 @@
 "back": "2027-02-13",
 "note": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
 "status": "Injured Reserve"
+},
+"3042083": {
+"back": "2026-12-29",
+"note": "out",
+"status": "Out"
 },
 "3042086": {
 "back": "2027-01-09",
