@@ -88,8 +88,10 @@
 },
 "3042083": {
 "d": "2026-12-28",
-"k": "new",
-"now": "2026-12-29"
+"k": "later",
+"nd": "2026-12-28",
+"now": "2026-12-31",
+"was": "2026-12-29"
 },
 "3042085": {
 "d": "2026-12-21",
@@ -276,9 +278,10 @@
 "now": "2026-12-31"
 },
 "4233627": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "k": "later",
-"now": "2027-01-09",
+"nd": "2026-12-28",
+"now": "2027-01-28",
 "was": "2026-12-28"
 },
 "4233643": {
@@ -366,9 +369,10 @@
 },
 "4588175": {
 "d": "2026-12-28",
-"k": "new",
+"k": "later",
 "nd": "2026-12-28",
-"now": "2026-12-29"
+"now": "2026-12-31",
+"was": "2026-12-29"
 },
 "4588178": {
 "d": "2026-12-28",
@@ -709,8 +713,8 @@
 "status": "Injured Reserve"
 },
 "3042083": {
-"back": "2026-12-29",
-"note": "out",
+"back": "2026-12-31",
+"note": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus ",
 "status": "Out"
 },
 "3042086": {
@@ -899,8 +903,8 @@
 "status": "Injured Reserve"
 },
 "4233627": {
-"back": "2027-01-09",
-"note": "out",
+"back": "2027-01-28",
+"note": "Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The Athletic reports.",
 "status": "Out"
 },
 "4233643": {
@@ -984,9 +988,9 @@
 "status": "Injured Reserve"
 },
 "4588175": {
-"back": "2026-12-29",
-"note": "D'Astous (undisclosed) will not finish Monday's game versus the Hurricanes.",
-"status": "Day-To-Day"
+"back": "2026-12-31",
+"note": "out",
+"status": "Out"
 },
 "4588178": {
 "back": "2027-01-09",
