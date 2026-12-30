@@ -167,6 +167,11 @@
 "k": "back",
 "was": "2026-12-31"
 },
+"3942866": {
+"d": "2026-12-30",
+"k": "new",
+"now": "2027-01-18"
+},
 "3942905": {
 "d": "2026-12-23",
 "k": "later",
@@ -263,6 +268,11 @@
 "d": "2026-12-29",
 "k": "back",
 "was": "2026-12-30"
+},
+"4233890": {
+"d": "2026-12-30",
+"k": "back",
+"was": "2027-01-24"
 },
 "4316983": {
 "d": "2026-12-29",
@@ -744,6 +754,11 @@
 "note": "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
 "status": "Injured Reserve"
 },
+"3942866": {
+"back": "2027-01-18",
+"note": "ir",
+"status": "Injured Reserve"
+},
 "3942905": {
 "back": "2027-01-03",
 "note": "ir",
@@ -817,11 +832,6 @@
 "4233875": {
 "back": "2027-01-15",
 "note": "Robertson (lower body) was placed on injured reserve Sunday.",
-"status": "Injured Reserve"
-},
-"4233890": {
-"back": "2027-01-24",
-"note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
 "status": "Injured Reserve"
 },
 "4316983": {
