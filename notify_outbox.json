@@ -299,6 +299,18 @@
    "via": "urgent",
    "sent_at": "2026-12-29T23:50:33Z",
    "seen": "2026-12-29T23:50:33Z"
+  },
+  {
+   "k": "2026-12-29|2ff1d856d3d6",
+   "at": "2026-12-30T00:37:55Z",
+   "title": "Fantasy GM",
+   "text": "Knight confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-30T00:37:55Z",
+   "seen": "2026-12-30T00:37:55Z"
   }
  ],
  "sent": {
