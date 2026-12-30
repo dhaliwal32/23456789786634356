@@ -75,11 +75,6 @@
 "k": "back",
 "was": "2027-09-15"
 },
-"3042019": {
-"d": "2026-12-29",
-"k": "back",
-"was": ""
-},
 "3042083": {
 "d": "2026-12-30",
 "k": "dtd",
@@ -163,6 +158,11 @@
 "d": "2026-12-29",
 "k": "back",
 "was": ""
+},
+"3571762": {
+"d": "2026-12-30",
+"k": "new",
+"now": "2027-01-02"
 },
 "3735": {
 "d": "2026-12-30",
@@ -576,6 +576,7 @@
 "5216879": {
 "d": "2026-12-30",
 "k": "later",
+"nd": "2026-12-30",
 "now": "2027-01-07",
 "was": "2027-01-01"
 },
@@ -685,6 +686,11 @@
 "note": "Horvat (lower body) was placed on injured reserve Monday.",
 "status": "Injured Reserve"
 },
+"3042019": {
+"back": "2027-01-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3042021": {
 "back": "2027-02-13",
 "note": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
@@ -734,6 +740,11 @@
 "back": "2027-02-09",
 "note": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday.",
 "status": "Out"
+},
+"3571762": {
+"back": "2027-01-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3735": {
 "back": "2027-01-01",
@@ -1042,7 +1053,7 @@
 },
 "5216879": {
 "back": "2027-01-07",
-"note": "ir",
+"note": "Silaev has been diagnosed with a concussion and placed on injured reserve, the team announced Wednesday.",
 "status": "Injured Reserve"
 },
 "5216901": {
