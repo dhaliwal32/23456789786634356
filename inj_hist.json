@@ -75,6 +75,11 @@
 "k": "back",
 "was": "2027-09-15"
 },
+"3042019": {
+"d": "2026-12-30",
+"k": "news",
+"nd": "2026-12-30"
+},
 "3042083": {
 "d": "2026-12-30",
 "k": "dtd",
@@ -162,6 +167,7 @@
 "3571762": {
 "d": "2026-12-30",
 "k": "new",
+"nd": "2026-12-30",
 "now": "2027-01-02"
 },
 "3735": {
@@ -607,6 +613,11 @@
 "now": "2027-01-01",
 "was": "Out"
 },
+"5291952": {
+"d": "2026-12-30",
+"k": "new",
+"now": "2027-01-02"
+},
 "5361709": {
 "d": "2026-12-26",
 "k": "back",
@@ -688,7 +699,7 @@
 },
 "3042019": {
 "back": "2027-01-02",
-"note": "day-to-day",
+"note": "Pulock couldn't complete Wednesday's game against Washington due to an upper-body injury.",
 "status": "Day-To-Day"
 },
 "3042021": {
@@ -743,7 +754,7 @@
 },
 "3571762": {
 "back": "2027-01-02",
-"note": "day-to-day",
+"note": "Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington.",
 "status": "Day-To-Day"
 },
 "3735": {
@@ -1064,6 +1075,11 @@
 "5291934": {
 "back": "2027-01-01",
 "note": "day-to-day",
+"status": "Day-To-Day"
+},
+"5291952": {
+"back": "2027-01-02",
+"note": "Eklund sustained an upper-body injury and exited Wednesday's game as a result.",
 "status": "Day-To-Day"
 },
 "5334662": {
