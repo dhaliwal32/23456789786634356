@@ -13,8 +13,9 @@
 },
 "2563060": {
 "d": "2026-12-30",
-"k": "new",
-"now": "2027-01-09"
+"k": "later",
+"now": "2027-01-30",
+"was": "2027-01-09"
 },
 "2590829": {
 "d": "2026-12-29",
@@ -58,10 +59,11 @@
 "nd": "2026-12-27"
 },
 "3025540": {
-"d": "2026-12-27",
-"k": "new",
+"d": "2026-12-30",
+"k": "dtd",
 "nd": "2026-12-27",
-"now": "2026-12-31"
+"now": "2026-12-31",
+"was": "Out"
 },
 "3042019": {
 "d": "2026-12-29",
@@ -110,11 +112,6 @@
 "k": "back",
 "was": ""
 },
-"3151096": {
-"d": "2026-12-29",
-"k": "back",
-"was": "2026-12-29"
-},
 "3151137": {
 "d": "2026-12-29",
 "k": "later",
@@ -128,11 +125,11 @@
 "was": ""
 },
 "3735": {
-"d": "2026-12-29",
-"k": "later",
+"d": "2026-12-30",
+"k": "dtd",
 "nd": "2026-12-29",
 "now": "2027-01-01",
-"was": "2026-12-29"
+"was": "Out"
 },
 "3899938": {
 "d": "2026-12-26",
@@ -147,11 +144,6 @@
 "nd": "2026-12-18",
 "now": "2027-01-16",
 "was": "2026-12-18"
-},
-"3904186": {
-"d": "2026-12-29",
-"k": "back",
-"was": "2026-12-31"
 },
 "3941946": {
 "d": "2026-12-26",
@@ -403,9 +395,10 @@
 "was": ""
 },
 "4874719": {
-"d": "2026-12-29",
-"k": "new",
-"now": "2027-01-01"
+"d": "2026-12-30",
+"k": "dtd",
+"now": "2027-01-01",
+"was": "Out"
 },
 "4874721": {
 "d": "2026-12-26",
@@ -454,9 +447,9 @@
 "was": "2026-12-27"
 },
 "4915856": {
-"d": "2026-12-26",
+"d": "2026-12-30",
 "k": "later",
-"now": "2027-01-02",
+"now": "2027-01-07",
 "was": "2026-12-26"
 },
 "4996085": {
@@ -552,10 +545,10 @@
 "was": "2026-12-26"
 },
 "5291934": {
-"d": "2026-12-29",
-"k": "later",
+"d": "2026-12-30",
+"k": "dtd",
 "now": "2027-01-01",
-"was": "2026-12-29"
+"was": "Out"
 },
 "5361709": {
 "d": "2026-12-26",
@@ -592,7 +585,7 @@
 "status": "Injured Reserve"
 },
 "2563060": {
-"back": "2027-01-09",
+"back": "2027-01-30",
 "note": "suspension",
 "status": "Suspension"
 },
@@ -623,8 +616,8 @@
 },
 "3025540": {
 "back": "2026-12-31",
-"note": "DeSmith (personal) Robert Tiffin of NHL.com in Sunday's road clash against the Canadiens and is expected to miss the Stars' two-game road trip, per Robert Tiffi",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3041994": {
 "back": "2027-04-01",
@@ -706,6 +699,11 @@
 "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
 "status": "Injured Reserve"
 },
+"3151096": {
+"back": "2026-12-31",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3151137": {
 "back": "2027-02-09",
 "note": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday.",
@@ -718,8 +716,8 @@
 },
 "3735": {
 "back": "2027-01-01",
-"note": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3899938": {
 "back": "2027-02-08",
@@ -735,6 +733,11 @@
 "back": "2027-01-16",
 "note": "ir",
 "status": "Injured Reserve"
+},
+"3904186": {
+"back": "2026-12-31",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3904188": {
 "back": "2027-02-20",
@@ -928,8 +931,8 @@
 },
 "4874719": {
 "back": "2027-01-01",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "4874721": {
 "back": "2027-01-12",
@@ -962,7 +965,7 @@
 "status": "Out"
 },
 "4915856": {
-"back": "2027-01-02",
+"back": "2027-01-07",
 "note": "out",
 "status": "Out"
 },
@@ -1043,8 +1046,8 @@
 },
 "5291934": {
 "back": "2027-01-01",
-"note": "out",
-"status": "Out"
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5334662": {
 "back": "2027-01-30",
