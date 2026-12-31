@@ -483,11 +483,11 @@
 "was": "2026-12-26"
 },
 "5103536": {
-"d": "2026-12-29",
-"k": "dtd",
-"nd": "2026-12-28",
-"now": "2026-12-30",
-"was": "Out"
+"d": "2026-12-30",
+"k": "later",
+"nd": "2026-12-30",
+"now": "2027-01-02",
+"was": "2026-12-30"
 },
 "5103599": {
 "d": "2026-12-27",
@@ -1020,9 +1020,9 @@
 "status": "Injured Reserve"
 },
 "5103536": {
-"back": "2026-12-30",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2027-01-02",
+"note": "Bains (upper body) won't play Wednesday versus the Kraken, Canucks play-by-play announcer Brendan Batchelor reports.",
+"status": "Out"
 },
 "5146599": {
 "back": "2027-01-26",
