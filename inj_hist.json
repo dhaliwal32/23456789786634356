@@ -43,10 +43,9 @@
 "was": "2026-12-30"
 },
 "2610321": {
-"d": "2026-12-30",
-"k": "later",
-"now": "2027-01-02",
-"was": "2026-12-26"
+"d": "2026-12-31",
+"k": "back",
+"was": ""
 },
 "2968818": {
 "d": "2026-12-31",
@@ -620,11 +619,6 @@
 "back": "2027-01-30",
 "note": "suspension",
 "status": "Suspension"
-},
-"2610321": {
-"back": "",
-"note": "Kuemper (undisclosed) was placed on injured reserve Friday.",
-"status": "Injured Reserve"
 },
 "2952729": {
 "back": "2027-07-01",
