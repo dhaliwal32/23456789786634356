@@ -171,11 +171,6 @@
 "k": "back",
 "was": "2026-12-31"
 },
-"3942866": {
-"d": "2026-12-30",
-"k": "back",
-"was": "2027-01-18"
-},
 "3942905": {
 "d": "2026-12-23",
 "k": "later",
@@ -782,6 +777,11 @@
 "3942714": {
 "back": "2026-12-31",
 "note": "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
+"status": "Injured Reserve"
+},
+"3942866": {
+"back": "2027-01-18",
+"note": "ir",
 "status": "Injured Reserve"
 },
 "3942905": {
