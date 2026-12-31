@@ -335,6 +335,18 @@
    "via": "urgent",
    "sent_at": "2026-12-31T18:45:30Z",
    "seen": "2026-12-31T18:45:30Z"
+  },
+  {
+   "k": "2026-12-31|dd413d3a41c2",
+   "at": "2026-12-31T19:51:00Z",
+   "title": "Fantasy GM",
+   "text": "Bowman joined Eichel's line (VGK)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-31T19:51:00Z",
+   "seen": "2026-12-31T19:51:00Z"
   }
  ],
  "sent": {
