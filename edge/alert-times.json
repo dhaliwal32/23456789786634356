@@ -1886,5 +1886,13 @@
 "goal": null,
 "period": 3,
 "clock": "18:18"
+},
+{
+"sent": "2026-12-31T03:59:20Z",
+"msg": "Assist by Jordan Eberle (16)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "15:47"
 }
 ]
