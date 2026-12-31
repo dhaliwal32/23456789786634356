@@ -323,6 +323,18 @@
    "via": "urgent",
    "sent_at": "2026-12-31T18:10:42Z",
    "seen": "2026-12-31T18:10:42Z"
+  },
+  {
+   "k": "2026-12-31|e724aee4cfba",
+   "at": "2026-12-31T18:45:30Z",
+   "title": "Fantasy GM",
+   "text": "Goncalves left Guentzel's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-31T18:45:30Z",
+   "seen": "2026-12-31T18:45:30Z"
   }
  ],
  "sent": {
