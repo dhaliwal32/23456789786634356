@@ -122,9 +122,8 @@
 },
 "3151096": {
 "d": "2026-12-31",
-"k": "later",
-"now": "2027-01-02",
-"was": "2026-12-31"
+"k": "back",
+"was": "2027-01-02"
 },
 "3151137": {
 "d": "2026-12-29",
@@ -158,6 +157,12 @@
 "nd": "2026-12-26",
 "now": "2027-02-08",
 "was": "2026-12-20"
+},
+"3904186": {
+"d": "2026-12-31",
+"k": "later",
+"now": "2027-01-02",
+"was": "2026-12-31"
 },
 "3941946": {
 "d": "2026-12-31",
@@ -731,11 +736,6 @@
 "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
 "status": "Injured Reserve"
 },
-"3151096": {
-"back": "2027-01-02",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "3151137": {
 "back": "2027-02-09",
 "note": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday.",
@@ -772,9 +772,9 @@
 "status": "Injured Reserve"
 },
 "3904186": {
-"back": "2026-12-31",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2027-01-02",
+"note": "out",
+"status": "Out"
 },
 "3904188": {
 "back": "2027-02-20",
