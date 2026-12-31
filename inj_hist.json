@@ -53,6 +53,12 @@
 "k": "back",
 "was": "2027-07-01"
 },
+"2968818": {
+"d": "2026-12-31",
+"k": "later",
+"now": "2027-01-05",
+"was": "2027-01-01"
+},
 "3025524": {
 "d": "2026-12-29",
 "k": "back",
@@ -191,10 +197,10 @@
 "was": "2026-12-20"
 },
 "3941946": {
-"d": "2026-12-30",
+"d": "2026-12-31",
 "k": "later",
 "nd": "2026-12-26",
-"now": "2027-01-02",
+"now": "2027-01-05",
 "was": "2026-12-26"
 },
 "3942043": {
@@ -672,7 +678,7 @@
 "status": "Injured Reserve"
 },
 "2968818": {
-"back": "2027-01-01",
+"back": "2027-01-05",
 "note": "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site.",
 "status": "Injured Reserve"
 },
@@ -792,7 +798,7 @@
 "status": "Injured Reserve"
 },
 "3941946": {
-"back": "2027-01-02",
+"back": "2027-01-05",
 "note": "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site.",
 "status": "Injured Reserve"
 },
