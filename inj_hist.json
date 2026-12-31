@@ -64,11 +64,9 @@
 "nd": "2026-12-27"
 },
 "3025540": {
-"d": "2026-12-30",
-"k": "dtd",
-"nd": "2026-12-27",
-"now": "2026-12-31",
-"was": "Out"
+"d": "2026-12-31",
+"k": "back",
+"was": ""
 },
 "3042014": {
 "d": "2026-12-31",
@@ -687,11 +685,6 @@
 "back": "2027-01-30",
 "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
 "status": "Injured Reserve"
-},
-"3025540": {
-"back": "",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "3041994": {
 "back": "2027-04-01",
