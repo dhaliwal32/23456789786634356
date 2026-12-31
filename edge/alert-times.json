@@ -1910,5 +1910,13 @@
 "goal": null,
 "period": 1,
 "clock": "12:05"
+},
+{
+"sent": "2026-12-31T19:38:01Z",
+"msg": "Assist by Alexander Nikishin (5)",
+"from": "NHL",
+"goal": null,
+"period": 1,
+"clock": "13:24"
 }
 ]
