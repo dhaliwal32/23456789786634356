@@ -307,8 +307,10 @@
    "text": "Pageau joined NYI PP1",
    "section": "mine",
    "urgent": true,
-   "sent": false,
-   "seen": "2026-12-31T13:10:03Z"
+   "sent": true,
+   "seen": "2026-12-31T13:10:03Z",
+   "via": "morning325",
+   "sent_at": "2026-12-31T14:11:36Z"
   }
  ],
  "sent": {
