@@ -287,6 +287,18 @@
    "via": "urgent",
    "sent_at": "2026-12-30T19:37:31Z",
    "seen": "2026-12-30T20:56:06Z"
+  },
+  {
+   "k": "2026-12-30|372a212e0e01",
+   "at": "2026-12-31T03:57:08Z",
+   "title": "Fantasy GM",
+   "text": "Goncalves left Kucherov's line (TB)",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2026-12-31T03:57:08Z",
+   "seen": "2026-12-31T03:57:08Z"
   }
  ],
  "sent": {
