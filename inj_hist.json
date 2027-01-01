@@ -210,11 +210,6 @@
 "now": "2027-02-23",
 "was": "2026-12-20"
 },
-"3900169": {
-"d": "2027-01-01",
-"k": "back",
-"was": "2027-01-03"
-},
 "3904186": {
 "d": "2027-01-01",
 "k": "dtd",
@@ -570,10 +565,11 @@
 "was": "2026-12-27"
 },
 "5073306": {
-"d": "2026-12-31",
-"k": "new",
+"d": "2027-01-01",
+"k": "later",
 "nd": "2026-12-31",
-"now": "2027-01-02"
+"now": "2027-01-07",
+"was": "2027-01-02"
 },
 "5080160": {
 "d": "2026-12-27",
@@ -851,6 +847,11 @@
 "note": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
 "status": "Injured Reserve"
 },
+"3900169": {
+"back": "2027-01-03",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3900240": {
 "back": "2027-01-09",
 "note": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday.",
@@ -1082,7 +1083,7 @@
 "status": "Injured Reserve"
 },
 "5073306": {
-"back": "2027-01-02",
+"back": "2027-01-07",
 "note": "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports.",
 "status": "Day-To-Day"
 },
