@@ -53,6 +53,13 @@
 "now": "2027-01-05",
 "was": "2027-01-01"
 },
+"2976842": {
+"d": "2026-12-31",
+"k": "later",
+"nd": "2026-12-31",
+"now": "2027-02-16",
+"was": "2027-02-08"
+},
 "3025524": {
 "d": "2026-12-29",
 "k": "back",
@@ -535,8 +542,9 @@
 },
 "5209793": {
 "d": "2026-12-31",
-"k": "new",
-"now": "2026-12-31"
+"k": "later",
+"now": "2027-01-02",
+"was": "2026-12-31"
 },
 "5216860": {
 "d": "2026-12-29",
@@ -642,8 +650,8 @@
 "status": "Injured Reserve"
 },
 "2976842": {
-"back": "2027-02-08",
-"note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
+"back": "2027-02-16",
+"note": "Faksa is dealing with muscle and ligament damage in the knee area resulting from the skate cut that has kept him out of the lineup since Dec. 3, Stars radio ana",
 "status": "Injured Reserve"
 },
 "3025535": {
@@ -1057,9 +1065,9 @@
 "status": "Injured Reserve"
 },
 "5209793": {
-"back": "2026-12-31",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"back": "2027-01-02",
+"note": "out",
+"status": "Out"
 },
 "5216860": {
 "back": "2027-01-30",
