@@ -443,6 +443,18 @@
    "via": "urgent",
    "sent_at": "2027-01-01T18:46:21Z",
    "seen": "2027-01-01T19:30:35Z"
+  },
+  {
+   "k": "2027-01-01|c4e9b8fa198d",
+   "at": "2027-01-01T19:36:35Z",
+   "title": "Fantasy GM",
+   "text": "Knight not starting",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2027-01-01T19:36:35Z",
+   "seen": "2027-01-01T19:36:35Z"
   }
  ],
  "sent": {
