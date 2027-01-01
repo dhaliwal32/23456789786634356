@@ -2,7 +2,7 @@
 
 Read this first in any new session about Fantasy Islands GM. It covers everything through change 251 (Nov 9, 2026); changes 252 to 274 are described by the first line of each file in `changes/done/` and by `docs/notes/`. It adds to the Oct 11 handoff PDF, which still holds the background: league settings, data files and alert keys.
 
-**Next change number: 344.** Whoever installs a change bumps this number and adds one line to the change log at the bottom. (Changes 337 to 343 are live and are described in `docs/notes/`; their rows are not in the change log yet.)
+**Next change number: 345.** Whoever installs a change bumps this number and adds one line to the change log at the bottom. (Changes 337 to 344 are live and are described in `docs/notes/`; their rows are not in the change log yet.)
 
 ## 1. Who Kuvar is and how to talk to him
 
