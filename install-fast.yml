@@ -28,11 +28,11 @@ jobs:
         with:
           node-version: "20"
       - run: npm install --prefix /tmp/babel @babel/standalone
-      - name: Add changes 340 and 341 (first run only)
+      - name: Add changes 340 to 342 (first run only)
         run: |
-          ls changes/done/341-* && exit 0
-          git fetch --depth 1 origin 4fa814769e9c70ebb4100a49308b81ef1a678cb0
-          git checkout FETCH_HEAD -- changes/340-scoreboard-points-fit.py changes/341-week-plan.py docs/notes/change-340-and-install-fix.md docs/notes/change-341-week-plan.md
+          ls changes/done/342-* && exit 0
+          git fetch --depth 1 origin b2cc1bcd84c3f66f07754eed5d4043e58aa20f58
+          git checkout FETCH_HEAD -- "changes/34[0-2]-*.py" "docs/notes/change-34[0-2]-*.md"
       - run: python install.py live
       - run: node build_app.js
         continue-on-error: true
