@@ -359,6 +359,18 @@
    "via": "urgent",
    "sent_at": "2026-12-31T23:50:12Z",
    "seen": "2027-01-01T00:33:11Z"
+  },
+  {
+   "k": "2026-12-31|dc92806a5fc3",
+   "at": "2027-01-01T00:39:12Z",
+   "title": "Fantasy GM",
+   "text": "Skinner confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2027-01-01T00:39:12Z",
+   "seen": "2027-01-01T00:39:12Z"
   }
  ],
  "sent": {
