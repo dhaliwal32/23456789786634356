@@ -65,6 +65,11 @@
 "now": "2027-02-16",
 "was": "2027-02-08"
 },
+"3020803": {
+"d": "2027-01-01",
+"k": "new",
+"now": "2027-01-02"
+},
 "3025524": {
 "d": "2026-12-29",
 "k": "back",
@@ -165,6 +170,11 @@
 "now": "2027-02-23",
 "was": "2026-12-20"
 },
+"3900169": {
+"d": "2027-01-01",
+"k": "new",
+"now": "2027-01-03"
+},
 "3904186": {
 "d": "2027-01-01",
 "k": "dtd",
@@ -236,6 +246,11 @@
 "d": "2026-12-31",
 "k": "back",
 "was": "2027-01-03"
+},
+"4063569": {
+"d": "2027-01-01",
+"k": "new",
+"now": "2027-01-04"
 },
 "4065019": {
 "d": "2027-01-01",
@@ -493,6 +508,11 @@
 "now": "2027-01-07",
 "was": "2026-12-26"
 },
+"4968": {
+"d": "2027-01-01",
+"k": "new",
+"now": "2027-01-03"
+},
 "4996085": {
 "d": "2026-12-27",
 "k": "later",
@@ -619,6 +639,11 @@
 "k": "back",
 "was": ""
 },
+"5291935": {
+"d": "2027-01-01",
+"k": "new",
+"now": "2027-01-02"
+},
 "5291952": {
 "d": "2026-12-30",
 "k": "new",
@@ -680,6 +705,11 @@
 "back": "2027-02-16",
 "note": "Faksa is dealing with muscle and ligament damage in the knee area resulting from the skate cut that has kept him out of the lineup since Dec. 3, Stars radio ana",
 "status": "Injured Reserve"
+},
+"3020803": {
+"back": "2027-01-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "3025535": {
 "back": "2027-01-30",
@@ -801,6 +831,11 @@
 "note": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
 "status": "Injured Reserve"
 },
+"3900169": {
+"back": "2027-01-03",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "3900240": {
 "back": "2027-01-09",
 "note": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday.",
@@ -860,6 +895,11 @@
 "back": "2027-01-02",
 "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
 "status": "Injured Reserve"
+},
+"4063569": {
+"back": "2027-01-04",
+"note": "out",
+"status": "Out"
 },
 "4065019": {
 "back": "2027-01-05",
@@ -1026,6 +1066,11 @@
 "note": "out",
 "status": "Out"
 },
+"4968": {
+"back": "2027-01-03",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
 "4996085": {
 "back": "2027-01-16",
 "note": "ir",
@@ -1112,6 +1157,11 @@
 "status": "Injured Reserve"
 },
 "5238086": {
+"back": "2027-01-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
+},
+"5291935": {
 "back": "2027-01-02",
 "note": "day-to-day",
 "status": "Day-To-Day"
