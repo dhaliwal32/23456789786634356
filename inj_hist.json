@@ -164,11 +164,6 @@
 "now": "2027-01-04",
 "was": "2026-12-29"
 },
-"3124": {
-"d": "2026-12-28",
-"k": "back",
-"was": ""
-},
 "3151137": {
 "d": "2026-12-29",
 "k": "later",
@@ -670,11 +665,9 @@
 "was": "2026-12-26"
 },
 "5291934": {
-"d": "2026-12-30",
-"k": "dtd",
-"nd": "2027-01-01",
-"now": "2027-01-01",
-"was": "Out"
+"d": "2027-01-01",
+"k": "back",
+"was": ""
 },
 "5291952": {
 "d": "2026-12-30",
@@ -787,6 +780,11 @@
 "back": "2027-01-04",
 "note": "ir",
 "status": "Injured Reserve"
+},
+"3124": {
+"back": "2027-01-03",
+"note": "out",
+"status": "Out"
 },
 "3151036": {
 "back": "2027-01-18",
@@ -1116,11 +1114,6 @@
 "5238086": {
 "back": "2027-01-02",
 "note": "day-to-day",
-"status": "Day-To-Day"
-},
-"5291934": {
-"back": "",
-"note": "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
 "status": "Day-To-Day"
 },
 "5291952": {
