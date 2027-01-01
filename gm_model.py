@@ -19,7 +19,6 @@ PRIOR_GAMES = 20
 TEAM_PRIOR = 15
 DAYS_AHEAD = 35
 ET = ZoneInfo("America/New_York")
-STATS = "https://api.nhle.com/stats/rest/en"
 WEB = "https://api-web.nhle.com/v1"
 HDR = {"User-Agent": "Mozilla/5.0"}
 ALIAS = {"LAK": "LA", "NJD": "NJ", "SJS": "SJ", "TBL": "TB", "ARI": "UTA", "UTAH": "UTA"}
@@ -55,11 +54,10 @@ def team_code(txt):
 
 
 def stats(kind, season):
+    """A season table built from the saved games (change 339: the NHL no longer sends the app its own tables)."""
     try:
-        r = requests.get(f"{STATS}/{kind}", headers=HDR, timeout=60,
-                         params={"limit": -1, "cayenneExp": f"seasonId={season} and gameTypeId=2"})
-        r.raise_for_status()
-        return r.json().get("data", [])
+        import nhl_games
+        return nhl_games.stats(kind, season)
     except Exception as ex:
         print(f"(model) could not load {kind} {season}: {ex}")
         return []
@@ -72,7 +70,7 @@ def skater_table(season):
         out[(norm(r.get("skaterFullName")), grp)] = {
             "gp": r.get("gamesPlayed") or 0, "G": r.get("goals") or 0, "A": r.get("assists") or 0,
             "PM": r.get("plusMinus") or 0, "PPP": r.get("ppPoints") or 0, "SHP": r.get("shPoints") or 0,
-            "SOG": r.get("shots") or 0, "HIT": 0, "BLK": 0}
+            "SOG": r.get("shots") or 0, "HIT": 0, "BLK": 0, "team": r.get("teamAbbrevs")}
     for r in stats("skater/realtime", season):
         grp = "D" if r.get("positionCode") == "D" else "F"
         k = (norm(r.get("skaterFullName")), grp)
@@ -80,6 +78,14 @@ def skater_table(season):
             out[k]["HIT"] = r.get("hits") or 0
             out[k]["BLK"] = r.get("blockedShots") or 0
     return out
+
+
+def other_spelling(table, p, grp):
+    """The one skater on his team and position with the same last name and first letter: ESPN and the NHL spell a few
+    first names differently, like Zack and Zachary Bolduc (change 339)."""
+    w = norm(p["n"]).split()
+    hit = [k for k, v in table.items() if k[1] == grp and v.get("team") == p["t"] and k[0][:1] == w[0][:1] and k[0].split()[-1] == w[-1]]
+    return hit[0] if len(hit) == 1 else None
 
 
 def goalie_table(season):
@@ -182,7 +188,7 @@ def goalie_pts(sv, team, T, L, opp=None, home=None, b2b=False, od=None):
 
 
 def build(players):
-    print("(model) downloading NHL stats…")
+    print("(model) reading NHL stats…")
     SL, ST = skater_table(LAST), skater_table(THIS)
     GL, GT = goalie_table(LAST), goalie_table(THIS)
     T, L = team_table()
@@ -213,7 +219,10 @@ def build(players):
             ng += 1
         else:
             grp = "D" if p["p"] == "D" else "F"
-            r = rates(grp, SL.get((key, grp)), ST.get((key, grp)))
+            k = (key, grp)
+            if k not in ST and k not in SL and p.get("gp"):
+                k = other_spelling(ST, p, grp) or k
+            r = rates(grp, SL.get(k), ST.get(k))
             if not r:
                 continue
             base[pid] = round(skater_pts(r, T, L), 2)
@@ -228,4 +237,11 @@ def build(players):
     ex = next((p for p in players if str(p["id"]) in base and p["ft"]), None)
     if ex:
         print(f"(model) example: {ex['n']}  base {base[str(ex['id'])]}  next games: {list(proj.get(str(ex['id']), {}).items())[:3]}")
-    return {"asof": datetime.now().isoformat(timespec="seconds"), "base": base, "proj": proj, "odds": ODDS}
+    try:
+        import nhl_games
+        fresh = nhl_games.health(THIS)
+        print(f"(model) player stats through {fresh['through']}, {fresh['behind']} game day(s) of the last two weeks missing")
+    except Exception as ex:
+        print(f"(model) could not check how current the stats are: {ex}")
+        fresh = None
+    return {"asof": datetime.now().isoformat(timespec="seconds"), "base": base, "proj": proj, "odds": ODDS, "stats": fresh}

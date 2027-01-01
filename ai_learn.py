@@ -149,75 +149,14 @@ def load_gz(path, default=None):
         return default
 
 
-def stats_query(kind, start, end):
-    exp = f'gameDate<="{end} 23:59:59" and gameDate>="{start}" and gameTypeId=2'
-    js = E.http_json(f"{E.STATS}/{kind}", {"isAggregate": "false", "isGame": "true", "limit": -1, "cayenneExp": exp})
-    data = js.get("data") or []
-    total = js.get("total")
-    if isinstance(total, int) and total > len(data):
-        raise OverflowError(f"{kind} {start}..{end}: got {len(data)} of {total} rows")
-    return data
-
-
-def _num(r, *keys):
-    for k in keys:
-        if r.get(k) is not None:
-            return r.get(k)
-    return None
-
-
 def fetch_range(start, end):
-    """Every regular-season player-game between two dates (inclusive), in history format."""
-    try:
-        parts = {k: stats_query(k, start, end)
-                 for k in ("skater/summary", "skater/realtime", "skater/timeonice", "goalie/summary")}
-    except OverflowError:
-        d0, d1 = date.fromisoformat(start), date.fromisoformat(end)
-        if d0 >= d1:
-            raise
-        mid = d0 + (d1 - d0) // 2
-        return fetch_range(start, mid.isoformat()) + fetch_range((mid + timedelta(days=1)).isoformat(), end)
-    sk = {}
-    for r in parts["skater/summary"]:
-        k = (r.get("gameId"), r.get("playerId"))
-        sk[k] = {"g": r.get("gameId"), "d": str(r.get("gameDate"))[:10], "p": r.get("playerId"),
-                 "n": r.get("skaterFullName"), "t": E.ab(r.get("teamAbbrev")),
-                 "o": E.ab(r.get("opponentTeamAbbrev")) or None, "h": {"H": 1, "R": 0}.get(r.get("homeRoad")),
-                 "pos": "D" if r.get("positionCode") == "D" else "F",
-                 "G": r.get("goals") or 0, "A": r.get("assists") or 0, "PM": r.get("plusMinus") or 0,
-                 "PPP": r.get("ppPoints") or 0, "SHP": r.get("shPoints") or 0, "SOG": r.get("shots") or 0,
-                 "HIT": 0, "BLK": 0, "toi": r.get("timeOnIcePerGame"), "pptoi": None}
-    for r in parts["skater/realtime"]:
-        k = (r.get("gameId"), r.get("playerId"))
-        if k in sk:
-            sk[k]["HIT"] = r.get("hits") or 0
-            sk[k]["BLK"] = r.get("blockedShots") or 0
-    for r in parts["skater/timeonice"]:
-        k = (r.get("gameId"), r.get("playerId"))
-        if k in sk:
-            sk[k]["pptoi"] = _num(r, "ppTimeOnIce", "ppTimeOnIcePerGame")
-            if sk[k]["toi"] is None:
-                sk[k]["toi"] = _num(r, "timeOnIce", "timeOnIcePerGame")
-    go = []
-    for r in parts["goalie/summary"]:
-        go.append({"g": r.get("gameId"), "d": str(r.get("gameDate"))[:10], "p": r.get("playerId"),
-                   "n": r.get("goalieFullName"), "t": E.ab(r.get("teamAbbrev")),
-                   "o": E.ab(r.get("opponentTeamAbbrev")) or None, "h": {"H": 1, "R": 0}.get(r.get("homeRoad")),
-                   "pos": "G", "GS": r.get("gamesStarted") or 0, "W": r.get("wins") or 0,
-                   "OTL": r.get("otLosses") or 0, "GA": r.get("goalsAgainst") or 0, "SV": r.get("saves") or 0,
-                   "SA": r.get("shotsAgainst"), "SO": r.get("shutouts") or 0, "toi": r.get("timeOnIce")})
-    rows = list(sk.values()) + go
-    teams = {}
-    for r in rows:
-        teams.setdefault(r["g"], set()).add(r["t"])
-    for r in rows:
-        if not r.get("o"):
-            other = [t for t in teams.get(r["g"], ()) if t != r["t"]]
-            r["o"] = other[0] if len(other) == 1 else None
-    return rows
+    """Every regular-season player-game between two dates (inclusive), in history format (change 339: graded games
+    from ai/labels, anything still missing from the open NHL site)."""
+    import nhl_games
+    return nhl_games.range_rows(start, end, HERE)
 
 
-def update_history(root, today, fetch, log=print, pause=0.2):
+def update_history(root, today, fetch, log=print, pause=0.2, failed=None):
     ipath = H(root, "history", "index.json")
     idx = E.read_json(ipath, {})
     n = 0
@@ -238,6 +177,8 @@ def update_history(root, today, fetch, log=print, pause=0.2):
                         time.sleep(pause)
                 except Exception as ex:
                     log(f"(learn) could not download {key}: {type(ex).__name__}: {ex}")
+                    if failed is not None:
+                        failed.append(key)
             d0 += timedelta(days=7)
     E.write_json(ipath, idx)
     if n:
@@ -387,6 +328,8 @@ class State:
         vals = {k: float(r.get(k) or 0) for k in SK_STATS}
         for k in USAGE:
             m = minutes(r.get(k))
+            if m is None and p["N"]["m"] > 0:  # change 339: not known for this game: his own recent average
+                m = p["S"]["m"][k] / p["N"]["m"]
             vals[k] = m if m is not None else self.lmean(pos, k)
         for dn, dec in DECAYS:
             S = p["S"][dn]
@@ -952,6 +895,11 @@ def predict_upcoming(root, st, models, reg, val, espn, now, day_fetch, days=7, l
         c = idx.get((E.norm(p.get("n")), grp), [])
         if not c and grp in ("F", "D"):
             c = idx.get((E.norm(p.get("n")), "D" if grp == "F" else "F"), [])
+        if not c and p.get("gp"):  # change 339: he plays, but the NHL spells his first name differently (Zack / Zachary)
+            w = E.norm(p.get("n")).split()
+            c = [x for (n, g), v in idx.items() if g == grp and n[:1] == w[0][:1] and n.split()[-1] == w[-1]
+                 for x in v if x[1] == p.get("t")]
+            c = c if len(c) == 1 else []
         if not c:
             return None
         same = [x for x in c if x[1] == p.get("t")]
@@ -1021,7 +969,8 @@ def daily(root=HERE, now=None, force=False, fetch=None, day_fetch=None, cfg=None
     errs = []
     status = {"run": E.iso(now), "code": VERSION, "trained": False}
     try:
-        status["weekly_files_refreshed"] = update_history(root, today, fetch or fetch_range, log, pause)
+        status["weekly_files_failed"] = []
+        status["weekly_files_refreshed"] = update_history(root, today, fetch or fetch_range, log, pause, status["weekly_files_failed"])
     except Exception as ex:
         errs.append(f"history: {type(ex).__name__}: {ex}")
     rows = load_history(root)

@@ -1,8 +1,19 @@
 {
  "files": {
-  "fantasy-gm.html": true
+  "fantasy-gm.html": true,
+  "ai_engine.py": true,
+  "ai_learn.py": true,
+  "gm_model.py": true,
+  "gm_signals.py": true,
+  "gm_combo.py": true,
+  "nhl_games.py": false
  },
  "changes": [
-  "336-plan-wording.py"
+  "337-phone-page-stays-put.py",
+  "338-roster-box-espn-sides.py",
+  "339-stats-from-open-nhl-site.py",
+  "340-scoreboard-points-fit.py",
+  "341-week-plan.py",
+  "342-pack-old-ai-files.py"
  ]
 }
