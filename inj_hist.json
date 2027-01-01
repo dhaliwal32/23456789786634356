@@ -147,11 +147,9 @@
 "was": "2027-01-02"
 },
 "3735": {
-"d": "2026-12-30",
-"k": "dtd",
-"nd": "2026-12-29",
-"now": "2027-01-01",
-"was": "Out"
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-01"
 },
 "3899938": {
 "d": "2026-12-31",
@@ -234,10 +232,10 @@
 },
 "4065019": {
 "d": "2027-01-01",
-"k": "dtd",
+"k": "later",
 "nd": "2026-12-29",
-"now": "2027-01-02",
-"was": "Out"
+"now": "2027-01-05",
+"was": "2027-01-02"
 },
 "4196914": {
 "d": "2026-12-31",
@@ -785,11 +783,6 @@
 "note": "ir",
 "status": "Injured Reserve"
 },
-"3735": {
-"back": "2027-01-01",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "3899938": {
 "back": "2027-02-23",
 "note": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
@@ -856,7 +849,7 @@
 "status": "Injured Reserve"
 },
 "4065019": {
-"back": "2027-01-02",
+"back": "2027-01-05",
 "note": "day-to-day",
 "status": "Day-To-Day"
 },
