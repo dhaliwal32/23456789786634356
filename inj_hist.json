@@ -190,11 +190,9 @@
 "was": "2026-12-31"
 },
 "3942714": {
-"d": "2026-12-31",
-"k": "later",
-"nd": "2027-01-01",
-"now": "2027-01-02",
-"was": "2026-12-31"
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-02"
 },
 "3942866": {
 "d": "2026-12-31",
@@ -814,11 +812,6 @@
 "3942043": {
 "back": "2027-01-07",
 "note": "Appleton (undisclosed) was placed on injured reserve Friday.",
-"status": "Injured Reserve"
-},
-"3942714": {
-"back": "2027-01-02",
-"note": "Montembeault has returned to the Red Wings following his conditioning loan with AHL Grand Rapids, per Ansar Khan of MLive.com.",
 "status": "Injured Reserve"
 },
 "3942905": {
