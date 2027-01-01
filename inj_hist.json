@@ -159,10 +159,10 @@
 "was": "Out"
 },
 "3899938": {
-"d": "2026-12-26",
+"d": "2026-12-31",
 "k": "later",
 "nd": "2026-12-26",
-"now": "2027-02-08",
+"now": "2027-02-23",
 "was": "2026-12-20"
 },
 "3904186": {
@@ -492,6 +492,11 @@
 "now": "2027-01-16",
 "was": "2026-12-27"
 },
+"5073306": {
+"d": "2026-12-31",
+"k": "new",
+"now": "2027-01-02"
+},
 "5080160": {
 "d": "2026-12-27",
 "k": "later",
@@ -765,7 +770,7 @@
 "status": "Day-To-Day"
 },
 "3899938": {
-"back": "2027-02-08",
+"back": "2027-02-23",
 "note": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
 "status": "Injured Reserve"
 },
@@ -1013,6 +1018,11 @@
 "back": "2027-01-16",
 "note": "ir",
 "status": "Injured Reserve"
+},
+"5073306": {
+"back": "2027-01-02",
+"note": "day-to-day",
+"status": "Day-To-Day"
 },
 "5080155": {
 "back": "2027-03-30",
