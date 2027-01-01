@@ -431,6 +431,18 @@
    "via": "urgent",
    "sent_at": "2027-01-01T17:55:36Z",
    "seen": "2027-01-01T17:55:36Z"
+  },
+  {
+   "k": "2027-01-01|c2844e038495",
+   "at": "2027-01-01T18:46:21Z",
+   "title": "Fantasy GM",
+   "text": "Knight not confirmed",
+   "section": "lineup",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2027-01-01T18:46:21Z",
+   "seen": "2027-01-01T18:46:21Z"
   }
  ],
  "sent": {
