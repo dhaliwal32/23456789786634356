@@ -2907,6 +2907,57 @@
   .gx-sim107 .dc i, .gx-sim107 .dy.best::after { background: var(--ink); color: var(--bg); }
   .gx-sim107 [style*="var(--good)"] { color: var(--ink) !important; }
   .gx-sim107 [style*="var(--bad)"] { color: var(--mute) !important; }
+  /* change 337 (install.py): on the phone only the middle of the app scrolls; the page itself never moves */
+  @media (max-width: 640px) {
+    html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+    body { padding-bottom: 0 !important; }
+    #root { height: 100%; }
+    #root > .gx-ap337 { height: 100%; min-height: 0; display: flex; flex-direction: column; }
+    #root > .gx-ap337 > .sticky { flex: none; }
+    #root > .gx-ap337 > .gx-scr337 { flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior-y: contain; }
+    #root > .gx-ap337 > .gx-scr337.lk337 { overflow-y: hidden; }
+  }
+  /* change 338 (install.py): Roster page box in ESPN's order: away left or on top, home right or below */
+  .gx-bx225 .dy small + i { margin-top: 2px; }
+  .gx-bx225 .dy i + b { margin-top: 0; }
+  /* change 340 (install.py): laptop NHL Scoreboard: points and player counts get a set width that fits, team names the rest; every row keeps one height, also on a power play and between periods */
+  .gx-sd141 .gm { min-height: 79px; }
+  .gx-sd141 .gm .tms { flex: 1 1 0; width: auto; min-width: 0; }
+  .gx-sd141 .gm .st.w181 { line-height: 1.15; }
+  .gx-sd141 .gm .st.w181:has(.gx-ppg182) { gap: 3px; }
+  .gx-sd141 .gm .fp { flex: none; width: 122px; }
+  /* smaller laptops and the portrait monitor: a narrower status column, "2nd INT" and its clock on two lines */
+  @media (min-width: 1000px) and (max-width: 1299.98px) {
+    .gx-sd141 .gm { padding-right: 6px; }
+    .gx-sd141 .gm .tr { font-size: 15px; gap: 7px; }
+    .gx-sd141 .gm .st { width: 82px; }
+    .gx-sd141 .gm .st .gx-ppg182 { font-size: var(--fs-11); }
+    .gx-sd141 .gm .fp { width: 114px; }
+    .gx-sd141 .gm .st .d340 { display: block; height: 0; overflow: hidden; }
+    .gx-mu141 > .sd { scrollbar-width: none; }
+    .gx-mu141 > .sd::-webkit-scrollbar { display: none; }
+  }
+  @media (min-width: 1100px) and (max-width: 1299.98px) {
+    .gx-mu141 { grid-template-columns: minmax(0, 1fr) 392px; }
+  }
+  @media (orientation: portrait) and (min-width: 1000px) and (max-width: 1099.98px) {
+    .gx-mu141 { grid-template-columns: minmax(0, 1fr) 368px; }
+    .gx-sd141 .gm .tr { font-size: var(--fs-14); gap: 6px; }
+  }
+  /* change 341 (install.py): Plan to win: the other moves of the week under the best pickup, opened and closed with a slide */
+  .gx-pl332 li.mv341 { display: grid; grid-template-columns: minmax(0,1fr); grid-template-rows: 1fr; padding: 0; border-top: 0; transition: grid-template-rows .4s cubic-bezier(.2,.8,.2,1), opacity .4s ease; }
+  .gx-pl332 li.mv341.off { grid-template-rows: 0fr; opacity: 0; }
+  .gx-pl332 .mv341 > .in { min-height: 0; overflow: hidden; }
+  .gx-pl332 li .bp257 { min-height: 126px; }
+  .gx-pl332 li.nd .bp257 > .ft { min-height: 32px; }
+  .gx-pl332 .mv341 .rw { display: grid; grid-template-columns: 24px minmax(0,1fr) auto; column-gap: 12px; align-items: start; padding: 12px 0; border-top: 1px solid var(--line); }
+  .gx-pl332 .mv341 .bd { width: 100%; }
+  .gx-pl332 .mv341 .bd > small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gx-pl332 .mv341 button.bd, .gx-pl332 .mv341 em { animation: gx291-in .4s cubic-bezier(.2,.8,.2,1) both; }
+  .gx-pl332 .mv341 em { text-align: right; }
+  .gx-pl332 .mv341 em small { display: block; font-size: var(--fs-12); line-height: 1.45; font-weight: 400; margin-top: 1px; }
+  .gx-pl332 .mv341 .bd i { display: inline-block; height: 10px; border-radius: var(--r-sm); background: var(--card3); animation: gx291-pulse 1.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .gx-pl332 li.mv341, .gx-pl332 .mv341 * { transition: none !important; animation: none !important; } }
 </style>
 <script>(function(){var k="fantasy-islands-gm-theme";function pref(){try{return localStorage.getItem(k)||"auto"}catch(e){return"auto"}}function ap(){var v=pref(),d=v==="auto"?(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):v;document.documentElement.setAttribute("data-theme",d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d==="light"?"#f5f5f4":"#0c0d0f");}window.__themePref=pref;window.__setTheme=function(v){try{localStorage.setItem(k,v)}catch(e){}ap();window.dispatchEvent(new Event("gm-theme"));};ap();try{window.matchMedia("(prefers-color-scheme: light)").addEventListener("change",function(){ap();window.dispatchEvent(new Event("gm-theme"));});}catch(e){}})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2916,7 +2967,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="1yjt4o8.1v44gey" data-file="build/app.js">
+<meta name="gx-build" content="v4q65n.154g434" data-file="build/app.js">
 </head>
 <body>
 <div id="gx-shell334" aria-hidden="true"><div class="tb"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pn"><div class="sc"><i></i><i></i><i></i></div></div><div class="pn"><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div></div></div>
@@ -3201,7 +3252,7 @@ const Tags = ({ p, K }) => (
 const mm = (sec) => (sec >= 0 ? "+" : "−") + (Math.abs(sec) / 60).toFixed(1) + " min";
 // ---------- move engine ----------
 function computeMoves(s, o) {
-  const K = s.blend, gw = s.gw ?? 1.3, protectTop = s.protectTop ?? 8;
+  const K = s.blend, gw = 1 /* 341: goalies at their real points */, protectTop = s.protectTop ?? 8;
   const mins = { F: s.minF ?? 10, D: s.minD ?? 5, G: s.minGo ?? 2 };
   const H = o.H ?? 1, pos = o.pos || "all", q = (o.q || "").toLowerCase();
   const myR = s.players.filter((p) => p.ft === s.me);
@@ -3213,7 +3264,7 @@ function computeMoves(s, o) {
   const lineupAware = W193 ? W193.length <= 4 : H !== 0;
   const total = (roster) => { const r = roster.map(wt); return horizon.reduce((t, h) => t + weekProj(r, h.wk, K, h.from).total, 0); };
   const gamesIn = (p) => { const a = pickStart(p); let g = 0; horizon.forEach((h) => (h.wk.games[p.t] || []).forEach((d) => { const dt = h.wk.dates ? h.wk.dates[d] : null; if (d >= h.from && (!dt || dt >= a) && !p.ir && avail(p, dt)) g++; })); return g; };
-  const rawPts = (p, ref) => { const a = pickStart(ref || p); let t = 0; horizon.forEach((h) => (h.wk.games[p.t] || []).forEach((d) => { const dt = h.wk.dates ? h.wk.dates[d] : null; if (d >= h.from && (!dt || dt >= a) && !p.ir && avail(p, dt)) t += effAvg(wt(p), K, dt) * p.prob; })); return t; };
+  const rawPts = (p, ref) => { const a = pickStart(ref || p); let t = 0; horizon.forEach((h) => (h.wk.games[p.t] || []).forEach((d) => { const dt = h.wk.dates ? h.wk.dates[d] : null; if (d >= h.from && (!dt || dt >= a) && !p.ir && avail(p, dt)) t += effAvg(wt(p), K, dt) * (p.p === "G" && dt ? gStart(p, dt).v : p.prob); /* 341 */ })); return t; };
   const ranked = myR.filter((p) => !p.ir).sort((a, b) => gxPgAvg(wt(b), K) - gxPgAvg(wt(a), K)); /* gx088 */
   const autoProt = new Set(ranked.slice(0, protectTop).map((p) => p.id));
   const protectedIds = new Set([...autoProt, ...myR.filter((p) => p.keep).map((p) => p.id)]);
@@ -3223,7 +3274,7 @@ function computeMoves(s, o) {
   const inTab = (f) => pos === "all" || (pos === "pp1" ? !!sigOf(f).pp1 : pos === "sk" ? f.p !== "G" : f.p === pos);
   const base = lineupAware ? total(myR) : 0;
   const pool = fas
-    .filter((f) => f.prob > 0 && (f.proj !== false || f.gp > 0) && inTab(f) && f.n.toLowerCase().includes(q) && (!!q || !goalieOut(f)))
+    .filter((f) => f.prob > 0 && (f.proj !== false || f.gp > 0) && inTab(f) && f.n.toLowerCase().includes(q) && (!!q || !goalieOut(f)) && myR.some((d) => canDrop(d, f)) /* 341: can be swapped in */)
     .map((f) => ({ f, raw: rawPts(f) })).filter((x) => x.raw > 0)
     .sort((a, b) => b.raw - a.raw).slice(0, lineupAware ? o.pool || 120 : 500);
   const res = [];
@@ -3449,15 +3500,16 @@ function App() {
       setPlayer(pl);
     };
     apply();
-    window.addEventListener("popstate", apply);
-    return () => window.removeEventListener("popstate", apply);
+    const back337 = () => { window.__GXBK337 = true; setTimeout(() => { window.__GXBK337 = false; }, 1500); apply(); }; /* change 337 */
+    window.addEventListener("popstate", back337);
+    return () => window.removeEventListener("popstate", back337);
   }, [loaded]);
   useEffect(() => {
     if (!loaded) return;
     const h = gxHash(tab, subs[tab], tab === "teams" ? teamView : null, player ? player.id : null);
     if (gxWant.current) { if (h === gxWant.current) gxWant.current = null; return; }
     if (window.location.hash === h) return;
-    try { if (!window.location.hash) window.history.replaceState(null, "", h); else window.history.pushState(null, "", h); } catch (e) {}
+    try { if (!window.location.hash) window.history.replaceState(null, "", h); else { window.history.scrollRestoration = "manual"; window.history.pushState(null, "", h); } } catch (e) {} /* change 337 */
   }, [loaded, tab, subs[tab], teamView, player ? player.id : null]);
   window.__PMODE = "combo"; /* gx124 */
   window.__GOALIES = useMemo(() => { const o = {}; Object.entries(s.goalies || {}).forEach(([d, m]) => { o[d] = {}; Object.entries(m || {}).forEach(([n, v]) => { o[d][nrm(n)] = v; }); }); return o; }, [s.goalies]);
@@ -3467,8 +3519,8 @@ function App() {
   const go = (t, sub, extra) => {
     /* change 213: remember this page's place, then switch in the background so the tap shows at once */
     const from213 = tab + "/" + (subs[tab] || ""), to213 = t + "/" + (sub || subs[t] || "");
-    if (from213 === to213) { window.__GX213Y[to213] = 0; setPlayer(null); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { window.scrollTo(0, 0); } return; }
-    window.__GX213Y[from213] = window.scrollY;
+    if (from213 === to213) { window.__GX213Y[to213] = 0; setPlayer(null); gxTo337(0, true); return; }
+    gxBlur337(); window.__GX213Y[from213] = gxY337(); /* change 337 */
     window.__GX213GO = to213;
     React.startTransition(() => {
       setTab(t); setPlayer(null);
@@ -3485,17 +3537,17 @@ function App() {
     const was = prev213.current.k;
     prev213.current = { k: key213, i: idx213 };
     if (was === key213) return;
-    const y = window.__GX213GO === key213 ? window.__GX213Y[key213] || 0 : 0;
-    window.__GX213GO = null;
-    window.scrollTo(0, y);
+    const y = window.__GX213GO === key213 || window.__GXBK337 ? window.__GX213Y[key213] || 0 : 0;
+    window.__GX213GO = null; window.__GXBK337 = false;
+    gxTo337(y); /* change 337 */
   }, [key213]);
   const openTeam = (id) => {
     setPlayer(null);
     if (!id || id === "fa") { go("moves", "adddrop"); return; }
     if (id === s.me) { go("myteam"); return; }
-    setPrevTab(tab === "teams" ? null : tab); setTeamView(id); setTab("teams"); window.scrollTo(0, 0);
+    gxBlur337(); setPrevTab(tab === "teams" ? null : tab); setTeamView(id); setTab("teams"); gxTo337(0);
   };
-  const backFromTeam = () => { setTeamView(null); if (prevTab) setTab(prevTab); window.scrollTo(0, 0); };
+  const backFromTeam = () => { setTeamView(null); if (prevTab) setTab(prevTab); gxTo337(0); };
   window.__NAV = { team: openTeam, player: (p) => { if (p) setPlayer(p); }, lines: (t) => { window.__LINES_TEAM = t; go("lines"); try { window.dispatchEvent(new CustomEvent("gm-lines-team", { detail: t })); } catch (e) {} } }; window.__TAB = tab + (subs[tab] ? "/" + subs[tab] : "");
   if (!loaded) return <div className="p-8 text-slate-500">Loading your league…</div>;
   window.__SC120 = s.sc; const P = { s, setS, wk, setWk, go };
@@ -3515,12 +3567,13 @@ function App() {
   else if (tab === "league") content = sub === "playoffs" ? <PlayoffPlanner {...P} /> : sub === "players" ? <GxRankings {...P} /> : <div className="space-y-4"><LeaguePage {...P} /><GxPlayoff s={s} /><GxDraft197 s={s} /></div>;
   else if (tab === "setup") content = sub === "sched" ? <Schedule {...P} /> : sub === "bulk" ? <div><Bulk s={s} setS={setS} /><AddOne {...P} /></div> : sub === "inj" ? <InjuryPanel {...P} /> : sub === "odds" ? <OddsBoard s={s} /> : sub === "alerts" ? <GxAlertsPage {...P} /> : sub === "autopilot" ? <GxAutoPage {...P} /> : /* gx091 */ sub === "adv" ? <Settings {...P} /> : <SetupPage {...P} sub={sub} />;
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-900">
+    <div className="min-h-screen bg-slate-100 text-slate-900 gx-ap337">
       <div className="sticky top-0 z-30 bg-slate-900 border-b border-slate-800">
         <GxTopM103 s={s} tab={tab} go={go} ageH={ageH} />
         {/* round 32: new top bar (older marker kept: m-hide max-w-6xl mx-auto px-2) */}
         <TopBar s={s} setS={setS} tab={tab} go={go} ageH={ageH} />
       </div>
+      <div className="gx-scr337">{/* change 337 */}
       {ageH !== null && ageH > 12 && (
         <div className="bg-red-600 text-white text-sm px-4 py-2 text-center">No new data for {Math.round(ageH)} hours. The automatic sync may have stopped.</div>
       )}
@@ -3530,6 +3583,7 @@ function App() {
         <div key={tab + "/" + (sub || "")} className={"gx-pg101" + dir213}>{content}</div>
         {false && window.AskPanel ? <window.AskPanel {...P} tab={tab} H={{ effAvg, sigOf, tags, avail, effBack, gStart, teamName, f1, computeMoves, weekProj, oppOf, todayISO }} /> : null}
       </div>
+      </div>{/* change 337: end of the part that scrolls */}
       {player ? <GxPdSafe key={player.id} p={player} s={s} wk={wk} H={LH} onClose={() => setPlayer(null)} /> : null}<GxNhl141 s={s} a={s.me} b={(wk && oppOf(wk, s.me)) || s.opp} only201 />
     </div>
   );
@@ -3690,35 +3744,39 @@ function OddsBoard({ s }) {
 
 // ---------- Weekly acquisition planner ----------
 function buildPlan(s, wk, d0, M) {
-  const K = s.blend, nD = wk.days.length;
-  const mins = { F: s.minF ?? 10, D: s.minD ?? 5, G: s.minGo ?? 2 };
-  const minGain = s.minGain ?? 3;
+  // 341: every free agent is looked at, best first, until nobody further down can beat the best move found (was: only the 45 with the most points, which missed one-game goalies);
+  // the position minimums hold on every day left, not only on the day of the move. from / to = the days a player is on the team; in341 / out341 = a pickup that is already decided
+  const K = s.blend, nD = wk.days.length, mins = { F: s.minF ?? 10, D: s.minD ?? 5, G: s.minGo ?? 2 }, minGain = s.minGain ?? 3;
   const myR = s.players.filter((p) => p.ft === s.me);
   const ranked = myR.filter((p) => !p.ir).sort((a, b) => gxPgAvg(b, K) - gxPgAvg(a, K)); /* gx088-a */
   const prot = new Set([...ranked.slice(0, s.protectTop ?? 8).map((p) => p.id), ...myR.filter((p) => p.keep).map((p) => p.id)]);
-  const val = (p, a) => (wk.games[p.t] || []).filter((d) => d >= a).reduce((t, d) => { const dt = wk.dates[d]; return t + effAvg(p, K, dt) * (p.p === "G" ? gStart(p, dt).v : p.prob) * avail(p, dt); }, 0);
+  // v[d] = points from day d to the end if he is in the lineup every time: the most a pickup on day d can bring
+  const worth = (p) => {
+    const v = Array(nD + 1).fill(0), g = wk.games[p.t] || [];
+    for (let d = nD - 1; d >= 0; d--) { const dt = wk.dates[d]; v[d] = v[d + 1] + (g.includes(d) ? effAvg(p, K, dt) * (p.p === "G" ? gStart(p, dt).v : p.prob) * avail(p, dt) : 0); }
+    return v;
+  };
   const dayTotal = (tl, d) => dayLineup(tl.filter((x) => x.from <= d && x.to >= d).map((x) => x.p), wk, d, K).total;
-  let tl = myR.map((p) => ({ p, from: 0, to: nD - 1, orig: true }));
-  const fas = s.players.filter((p) => p.ft === "fa" && p.prob > 0 && (p.proj !== false || p.gp > 0) && !goalieOut(p))
-    .map((p) => ({ p, v: val(p, d0) })).filter((x) => x.v > 0).sort((a, b) => b.v - a.v).slice(0, 45).map((x) => x.p);
+  let tl = myR.map((p) => ({ p, v: worth(p), from: p.in341 != null ? p.in341 : 0, to: p.out341 != null ? p.out341 : nD - 1, orig: p.in341 == null }));
+  const fas = s.players.filter((p) => p.ft === "fa" && p.prob > 0 && (p.proj !== false || p.gp > 0) && !goalieOut(p)).map((p) => ({ p, v: worth(p), a: pickStart(p) })).filter((x) => x.v[d0] > 0);
+  const byDay = [];
+  for (let d = d0; d < nD; d++) byDay[d] = fas.filter((x) => (wk.games[x.p.t] || []).includes(d) && wk.dates[d] >= x.a).sort((a, b) => b.v[d] - a.v[d]);
   let base0 = 0; for (let d = d0; d < nD; d++) base0 += dayTotal(tl, d);
   const steps = [], usedFA = new Set();
   for (let k = 0; k < M; k++) {
-    const cur = []; for (let d = d0; d < nD; d++) cur[d] = dayTotal(tl, d);
-    const suffix = (a) => { let t = 0; for (let d = a; d < nD; d++) t += cur[d]; return t; };
+    const cur = [], on = [];
+    for (let d = d0; d < nD; d++) { cur[d] = dayTotal(tl, d); on[d] = { F: 0, D: 0, G: 0 }; tl.forEach((x) => { if (!x.p.ir && x.from <= d && x.to >= d) on[d][x.p.p]++; }); }
     let best = null;
     for (let d = d0; d < nD; d++) {
-      const active = tl.filter((x) => x.from <= d && x.to >= d);
-      const cnt = { F: 0, D: 0, G: 0 }; active.forEach((x) => { if (!x.p.ir) cnt[x.p.p]++; });
-      const drops = active.filter((x) => !x.p.ir && x.to === nD - 1 && x.from < d + (x.orig ? 1 : 0) && !(x.orig && prot.has(x.p.id)) && !(!x.orig && x.from >= d))
-        .map((x) => ({ x, v: val(x.p, d) })).sort((a, b) => a.v - b.v);
-      const cand = []; ["F", "D", "G"].forEach((ps) => drops.filter((y) => y.x.p.p === ps).slice(0, 4).forEach((y) => cand.push(y.x)));
-      const before = suffix(d);
-      for (const f of fas) {
-        if (usedFA.has(f.id) || !(wk.games[f.t] || []).includes(d) || wk.dates[d] < pickStart(f)) continue;
-        for (const x of cand) {
-          if (x.p.p !== f.p && cnt[x.p.p] - 1 < mins[x.p.p]) continue;
-          const tl2 = tl.map((y) => (y === x ? { ...y, to: d - 1 } : y)).concat([{ p: { ...f, ft: s.me }, from: d, to: nD - 1, orig: false }]);
+      const drops = tl.filter((x) => !x.p.ir && x.to === nD - 1 && (x.orig ? !prot.has(x.p.id) : x.from < d)).sort((a, b) => a.v[d] - b.v[d]);
+      const cand = []; ["F", "D", "G"].forEach((ps) => { const any = on.slice(d).every((c) => c[ps] - 1 >= mins[ps]); drops.filter((x) => x.p.p === ps).slice(0, 4).forEach((x) => cand.push({ x, any })); });
+      const before = cur.slice(d).reduce((t, v) => t + v, 0);
+      for (const { p: f, v } of byDay[d]) {
+        if (best && v[d] <= best.gain) break;
+        if (usedFA.has(f.id)) continue;
+        for (const { x, any } of cand) {
+          if (x.p.p !== f.p && !any) continue;
+          const tl2 = tl.map((y) => (y === x ? { ...y, to: d - 1 } : y)).concat([{ p: { ...f, ft: s.me }, v, from: d, to: nD - 1, orig: false }]);
           let after = 0; for (let dd = d; dd < nD; dd++) after += dayTotal(tl2, dd);
           const gain = after - before;
           if (!best || gain > best.gain) best = { gain, d, f, x, tl2 };
@@ -5178,7 +5236,7 @@ function TradeBuilder({ s, initPartner, setS }) {
           {res.short.length ? <div className="text-sm" style={{ marginTop: 10, color: "var(--bad)" }}>{gxYou(s, "This leaves you", "This leaves " + teamName(s, s.me).trim())} short at {res.short.map((k) => GN[k]).join(" and ")}.</div> : null}
           <div className="text-xs text-slate-500" data-r59="after" style={{ marginTop: 10 }}>{gxYou(s, "Your roster after: ", teamName(s, s.me) + " after: ") + (act1 - drops.length + picks.filter(Boolean).length) + " of 22 active. Trades take " + GX_TRADE_DAYS + " days, so it goes through " + dayLabel(gxTradeDay()) + "; until then both teams keep their players, and the numbers above count that." + (irIn.length ? " Your IR spot is taken, so " + irIn.map((p) => p.n).join(" and ") + " would use an active spot." : "") + (thOver > 0 ? " " + teamName(s, partner) + " would be over 22 and would have to drop " + thOver + " too." : "")}</div>
           <button type="button" className="gx-mr110" onClick={() => setDet110(!det110)}>{det110 ? "Hide details" : "More details"}</button>{/* gx086-apply */}<div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12, marginTop: 12 }}>
-            <button type="button" className="bg-blue-600 rounded-lg px-4 py-1.5 font-semibold" onClick={() => { gxSimAdd({ a: s.me, b: partner, give: Gv.map((p) => p.id), get: Rv.map((p) => p.id), add: picks.filter(Boolean).map((p) => p.id), drop: drops.map((p) => p.id) }, setS); setGive([]); setGet([]); setPick({}); setEdit(-1); setDropSel([]); window.scrollTo(0, 0); }}>Apply here</button>
+            <button type="button" className="bg-blue-600 rounded-lg px-4 py-1.5 font-semibold" onClick={() => { gxSimAdd({ a: s.me, b: partner, give: Gv.map((p) => p.id), get: Rv.map((p) => p.id), add: picks.filter(Boolean).map((p) => p.id), drop: drops.map((p) => p.id) }, setS); setGive([]); setGet([]); setPick({}); setEdit(-1); setDropSel([]); gxTo337(0); }}>Apply here</button>
             
           </div>
         </div>
@@ -5310,7 +5368,7 @@ const statLine = (x) => {
 };
 
 // ---------- round 24: a player counts on a day only if ESPN has him on that day's roster (news_logos.py) ----------
-const onEspnDay = (AD, p) => !AD || !Object.keys(AD).length || AD[String(p.id).replace(/^e/, "")] != null;
+const onEspnDay = (AD, p) => !AD || !!p.fromD /* 341: a planned pickup counts from its first day */ || !Object.keys(AD).length || AD[String(p.id).replace(/^e/, "")] != null;
 
 // ---------- round 25: pickups start after the daily lock (news_logos.py) ----------
 // ESPN locks the whole day at the first puck drop, so anyone added after that plays from tomorrow.
@@ -5346,7 +5404,8 @@ const planRoster = (s, wk, steps) => {
 const noMovesWk = (s, w) => !!w && movesLeft(s, s.me, w) === 0;
 const outOfMoves = (s) => noMovesWk(s, s.weeks[s.wk]);
 const nextWkS = (s) => (s.wk + 1 < s.weeks.length ? { ...s, wk: s.wk + 1 } : null);
-const planS = (s) => (outOfMoves(s) && nextWkS(s)) || s;
+const wkShut341 = (s) => { const d = (s.weeks[s.wk] || {}).dates || []; return d.length > 0 && pickStart() > d[d.length - 1]; };
+const planS = (s) => ((outOfMoves(s) || wkShut341(s)) && nextWkS(s)) || s;
 const planBase = (s, sP) => (sP !== s && !oppOf(sP.weeks[sP.wk] || {}, sP.me) ? null : winChance(sP));
 
 // ---------- round 28: goalies must be playing, player updates for My Team (news_logos.py) ----------
@@ -5721,7 +5780,7 @@ function Pickups({ s, setS, wk, show289, onShow289 }) {
               <GxSC106 p={r.f} s={s} mode={pos === "G" ? "full" : "mx"} />
             </div>
           );
-        }) : <div className="text-sm text-slate-500" style={{ padding: "10px 0" }}>{q ? "No free agent matches that name." : "No pickup adds " + minGain + " or more points for this window."}</div>}
+        }) : <div className="text-sm text-slate-500" style={{ padding: "10px 0" }}>{q ? "No free agent matches that name." : (minGain > 0 ? "No pickup adds " + minGain + " or more points for this window." : "No free agent plays in this window.")}</div>}
         </div>{all.length > rows.length ? <GxMore122 onMore={() => setLimit((v) => (v < all.length ? v + 40 : v))} /> : null}
         {/* gx105: footnote removed */}
       </div>
@@ -6081,7 +6140,7 @@ function SetupPage({ s, setS, go, sub }) {
   const top = s.protectTop ?? 8, autoIds = new Set(roster.slice(0, top).map((p) => p.id));
   const kept = roster.filter((p) => p.keep && !autoIds.has(p.id)), addable = roster.filter((p) => !p.keep && !autoIds.has(p.id));
   const keep = (id, v) => setS((x) => ({ ...x, players: x.players.map((p) => (p.id === id ? { ...p, keep: v } : p)) }));
-  const src = [["ESPN league", !!E], ["GM model", !!(E && E.model)], ["betting lines", !!(E && E.model && E.model.odds && Object.keys(E.model.odds).length)], ["recent form", !!(Sg && Sg.recent)],
+  const src = [["ESPN league", !!E], ["player stats", !(E && E.model && E.model.stats && E.model.stats.behind > 1)], ["GM model", !!(E && E.model && Object.keys(E.model.base || {}).length > 99)], ["betting lines", !!(E && E.model && E.model.odds && Object.keys(E.model.odds).length)], ["recent form", !!(Sg && Sg.recent)],
     ["power-play units", !!(Sg && Sg.pp1)], ["news", !!(Sg && Sg.news)], ["injuries", !!(Sg && Sg.injuries)], ["starting goalies", !!(E && E.goalies)]];
   const bad = src.filter((x) => !x[1]).map((x) => x[0]);
   const genAt = E && toDate(E.generated), old = genAt ? (Date.now() - genAt.getTime()) / 36e5 > 2 : true;
@@ -6406,7 +6465,7 @@ function GxQA({ s, go }) {
   window.__QA = {
     mine: (p) => p.ft === s.me, fa: (p) => p.ft === "fa", tradeable: (p) => p.ft !== "fa",
     swap: (p) => { if (p.ft === "fa") window.__PICK_Q = p.n; else window.__PICK_POS = p.p; go("moves", "adddrop"); setTimeout(() => window.dispatchEvent(new Event("gm-pick")), 50); },
-    sim: (p) => { if (p.ft !== "fa" && p.ft !== s.me) { window.__QA.trade(p); return; } window.__SIMBACK334 = { h: window.location.hash, y: window.scrollY || 0 }; window.__PICK_SIM = p.ft === "fa" ? { add: p.id } : { drop: p.id }; go("moves", "adddrop"); setTimeout(() => window.dispatchEvent(new Event("gm-pick")), 50); }, /* gx150 */
+    sim: (p) => { if (p.ft !== "fa" && p.ft !== s.me) { window.__QA.trade(p); return; } window.__SIMBACK334 = { h: window.location.hash, y: gxY337() }; window.__PICK_SIM = p.ft === "fa" ? { add: p.id } : { drop: p.id }; go("moves", "adddrop"); setTimeout(() => window.dispatchEvent(new Event("gm-pick")), 50); }, /* gx150 */
     trade: (p) => { window.__TRADE_P = { id: p.id, ft: p.ft }; go("moves", "trades"); setTimeout(() => window.dispatchEvent(new Event("gm-trade")), 50); },
     lines: (p) => { if (window.__NAV && window.__NAV.lines) window.__NAV.lines(p.t); else go("lines"); },
     espn: (p) => {
@@ -8122,7 +8181,7 @@ const GX102 = new WeakMap();
 function gxMoves102(s, sP, o) {
   let m = GX102.get(s);
   if (!m) { m = new Map(); GX102.set(s, m); }
-  const key = [o.H, o.pos, o.q, window.__PMODE, [...gxHideSet()].sort().join(","), (o.wks || []).join(".")].join("|"); /* change 193 */
+  const key = [sP.wk, o.H, o.pos, o.q, window.__PMODE, [...gxHideSet()].sort().join(","), (o.wks || []).join(".")].join("|"); /* change 193 */
   if (!m.has(key)) m.set(key, computeMoves(sP, o));
   return m.get(key);
 }
@@ -8306,7 +8365,7 @@ function GxSim107({ s, setS, wk, M, H, hLabel, init, wBase, onClose, w194, onW19
   const [allD, setAllD] = useState(false);
   const [det, setDet] = useState(false);
   const [out, setOut] = useState(false);
-  const close = () => { if (out) return; setOut(true); setTimeout(() => { onClose(); const b = window.__SIMBACK334; window.__SIMBACK334 = null; if (b && b.h && window.location.hash !== b.h) { window.history.back(); setTimeout(() => window.scrollTo(0, b.y), 450); } }, 170); }; /* 334 */
+  const close = () => { if (out) return; setOut(true); setTimeout(() => { onClose(); const b = window.__SIMBACK334; window.__SIMBACK334 = null; if (b && b.h && window.location.hash !== b.h) { window.history.back(); setTimeout(() => gxTo337(b.y), 450); } }, 170); }; /* 334 */
   useEffect(() => {
     const k = (e) => { if (e.key === "Escape") close(); };
     window.addEventListener("keydown", k); document.body.style.overflow = "hidden";
@@ -8945,7 +9004,7 @@ function GxMore122({ onMore }) {
   useEffect(() => {
     const el = ref.current;
     if (!el || typeof IntersectionObserver === "undefined") { onMore(); return; }
-    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) onMore(); }, { rootMargin: "800px 0px" });
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) onMore(); }, { root: gxScr337(), rootMargin: "800px 0px" }); /* change 337 */
     io.observe(el);
     return () => io.disconnect();
   });
@@ -9420,7 +9479,7 @@ function GxNhl141({ s, a, b, tA, tB, side, only201, day296 }) {
               <React.Fragment key={g.id}>
               <div role="button" tabIndex={0} className="gm c181" onClick={() => openGame(g.id)}>
                 <div className="tms">{rows2(g)}</div>
-                {pre(g) ? (() => { const d = g.startTimeUTC ? new Date(g.startTimeUTC) : null; return <div className="st pg">{d ? (d.getMonth() + 1) + "/" + d.getDate() : ""}<b>{status(g)}</b></div>; })() : <div className={"st" + (live(g) ? " lv w181" : "")}><span>{status(g)}</span><GxPPg182 g={g} />{live(g) ? <a className="wt181" href={gxWatchUrl175(g, g.id)} target="_blank" rel="noopener noreferrer" onClick={gxWatchGo211}>Watch</a> : null}</div>}
+                {pre(g) ? (() => { const d = g.startTimeUTC ? new Date(g.startTimeUTC) : null; return <div className="st pg">{d ? (d.getMonth() + 1) + "/" + d.getDate() : ""}<b>{status(g)}</b></div>; })() : <div className={"st" + (live(g) ? " lv w181" : "")}><span>{gxSt340(status(g))}</span><GxPPg182 g={g} />{live(g) ? <a className="wt181" href={gxWatchUrl175(g, g.id)} target="_blank" rel="noopener noreferrer" onClick={gxWatchGo211}>Watch</a> : null}</div>}
                 {pre(g)
                   ? <div className="fp"><div><b>{abA}:</b> {nOf146(tA, ta, th)} Players</div><div><b>{abB}:</b> {nOf146(tB, ta, th)} Players</div></div>
                   : <div className="fp"><div><b>{abA}:</b> {f1(fpOf(tA, ta) + fpOf(tA, th))} FPTS</div><div><b>{abB}:</b> {f1(fpOf(tB, ta) + fpOf(tB, th))} FPTS</div></div>}
@@ -9583,6 +9642,10 @@ function gxML147(v, t) {
     if (on === locked) return;
     locked = on;
     const b = document.body;
+    const sc337 = on ? gxScr337() : null;
+    if (sc337) { y = sc337.scrollTop; sc337.classList.add("lk337"); return; } /* change 337 */
+    const lk337 = on ? null : document.querySelector(".gx-scr337.lk337");
+    if (lk337) { lk337.classList.remove("lk337"); if (Math.abs(lk337.scrollTop - y) > 1) lk337.scrollTop = y; return; }
     if (on) { y = window.scrollY || 0; b.style.position = "fixed"; b.style.top = -y + "px"; b.style.left = "0"; b.style.right = "0"; b.style.width = "100%"; b.style.overflow = "hidden"; }
     else { b.style.position = ""; b.style.top = ""; b.style.left = ""; b.style.right = ""; b.style.width = ""; b.style.overflow = ""; window.scrollTo(0, y); }
   };
@@ -10847,7 +10910,8 @@ function GxBox230({ s, wk }) {
   });
   const i = gxWkAt61(s, pick), cur = i === s.wk;
   const w = useMemo(() => (cur ? wk : deriveWeek(s.weeks[i], s.autoDone)), [cur, wk, s.weeks, i, s.autoDone]);
-  const me = who && (w.pairs || []).some((p) => p[0] === who || p[1] === who) ? who : s.me;
+  const pr338 = who ? (w.pairs || []).find((p) => p[0] && p[1] && (p[0] === who || p[1] === who)) : null; /* change 338 */
+  const me = pr338 && pr338[0] !== s.me && pr338[1] !== s.me ? pr338[1] : s.me;
   const dates = w.dates || [], n = dates.length;
   const opp = oppOf(w, me) || (cur && me === s.me ? s.opp : null);
   const up = !(n > 0 && dates[0] <= today), fin = !cur && n > 0 && dates[n - 1] < today;
@@ -10914,7 +10978,7 @@ function GxBox230({ s, wk }) {
   const title = cur ? "This week" : up && i === s.wk + 1 ? "Next week" : "Week " + (i + 1);
   const muSel = pairs.length ? (
     <select className="mu" aria-label="Choose a matchup" value={me} onChange={(e) => { setWho(e.target.value); setSel(null); }}>
-      {pairs.map((p) => { const a = p[0] === s.me || p[1] === s.me ? s.me : p[0], b = a === p[0] ? p[1] : p[0]; return <option key={a + b} value={a}>{(a === s.me ? "You" : teamName(s, a)) + " v " + teamName(s, b)}</option>; })}
+      {pairs.map((p) => { const a = p[0] === s.me || p[1] === s.me ? s.me : p[1]; return <option key={p[0] + p[1]} value={a}>{[p[1], p[0]].map((x) => (x === s.me ? "You" : teamName(s, x))).join(" v ")}</option>; })}{/* change 338: away v home */}
     </select>
   ) : null;
   const head = (
@@ -10930,16 +10994,19 @@ function GxBox230({ s, wk }) {
   const act = (id) => +(gxAct120(w)[id]) || 0;
   const sa = up ? 0 : act(me), sb = up || !opp ? 0 : act(opp);
   const nmA = me === s.me ? "You" : teamName(s, me), nmB = opp ? teamName(s, opp) : "";
+  const flip = gxFlip338(w, me, opp); /* change 338: true = you are the home team, so you go on the right */
   if (fin || !R) {
     return (
       <div className={cls}>{head}
         {fin && opp && (sa || sb) ? (
           <div style={{ paddingTop: 10 }}>
-            <div className="sc" ref={gxFit232}><div className="min-w-0"><div className="text-sm font-semibold ft232" data-fx="14">{nmA}</div><div className="bg">{f1(sa)}</div></div><div></div><div className="min-w-0 r"><div className="text-sm text-slate-500 ft232" data-fx="14">{nmB}</div><div className="bg" style={{ color: "var(--ink2)" }}>{f1(sb)}</div></div></div>
+            <div className="sc" ref={gxFit232}>{gxLr338(flip,
+              (c) => <div className={"min-w-0" + c}><div className="text-sm font-semibold ft232" data-fx="14">{nmA}</div><div className="bg">{f1(sa)}</div></div>,
+              (c) => <div className={"min-w-0" + c}><div className="text-sm text-slate-500 ft232" data-fx="14">{nmB}</div><div className="bg" style={{ color: "var(--ink2)" }}>{f1(sb)}</div></div>, <div></div>)}</div>
             <div className="text-sm text-slate-500" style={{ marginTop: 6 }}>{sa > sb ? "Won by " + f1(sa - sb) : sa < sb ? "Lost by " + f1(sb - sa) : "Tied"}</div>
           </div>
         ) : <div className="text-sm text-slate-500" style={{ paddingTop: 10 }}>{fin ? "No result saved for this week." : "The matchup for this week is not set yet."}</div>}
-        {fin && opp ? <div className="fc gf252 fin259"><GxGraphWrap259 s={s} i={i} go={(j) => { setPick(Math.max(0, Math.min(s.weeks.length - 1, j))); setSel(null); }} me={me} cur={null} nmA={nmA} nmB={nmB} plain={me !== s.me} today={today} /></div> : null}{/* change 259 */}
+        {fin && opp ? <div className="fc gf252 fin259"><GxGraphWrap259 s={s} i={i} go={(j) => { setPick(Math.max(0, Math.min(s.weeks.length - 1, j))); setSel(null); }} me={me} flip={flip} cur={null} nmA={nmA} nmB={nmB} plain={me !== s.me} today={today} /></div> : null}{/* change 259 */}
       </div>
     );
   }
@@ -10979,10 +11046,11 @@ function GxBox230({ s, wk }) {
   const grpPts = (G, g) => G[g].reduce((t, o) => t + o.pts, 0);
   const openP = (p) => { if (p && window.__NAV) window.__NAV.player(p); };
   const faceTitle = (a, b) => <div className="ft"><span className="gx-tag">{a}</span><span className="text-xs text-slate-500">{b}</span></div>;
-  const two = (a, b) => <>{a}<i>{" v " + b}</i></>;
+  const two = (a, b) => (flip ? <><i>{b + " v "}</i>{a}</> : <>{a}<i>{" v " + b}</i></>);
+  const dy338 = (d) => (flip ? <><small>{DN(d)}</small><i>{f1(B7[d])}</i><b>{f1(A7[d])}</b></> : <><small>{DN(d)}</small><b>{f1(A7[d])}</b><i>{f1(B7[d])}</i></>); /* change 338 */
   const dayCell = (d) => (
     <button key={d} type="button" className={"dy" + (dates[d] === today ? " td" : "") + (st(d) === "p" ? " pj" : "") + (dI === d ? " on" : "")} onClick={() => showDay(d)}>
-      <small>{DN(d)}</small><b>{f1(A7[d])}</b><i>{f1(B7[d])}</i>
+      {dy338(d)}
     </button>
   );
   const tag = "Week " + (i + 1) + (!n ? "" : up ? " \u00b7 starts " + dayLabel(dates[0]) : over ? " \u00b7 final" : " \u00b7 day " + Math.min(n, done + 1) + " of " + n);
@@ -10991,13 +11059,14 @@ function GxBox230({ s, wk }) {
     <div className={"sbd" + (Object.values((window.__LIVESC || {})[today] || {}).some((g) => g && g.s === "L") ? " lv332" : "")}>
       <div className="tg2">{tag}</div>
       <div className="row2" ref={gxFit232}>
-        <div className="min-w-0"><div className="text-sm font-semibold ft232" data-fx="14">{mineMu ? teamName(s, s.me) : nmA}</div><div className="big"><GxAnimNum131 v={sa} /></div></div>
-        <div style={{ display: "flex", justifyContent: "center" }}><GxRing v={wp} big plain={!mineMu} /></div>
-        <div className="min-w-0 text-right"><div className="text-sm text-slate-500 ft232" data-fx="14">{nmB}</div><div className="big" style={{ color: "var(--ink2)" }}><GxAnimNum131 v={sb} /></div></div>
+        {gxLr338(flip,
+          (c) => <div className={"min-w-0" + c}><div className="text-sm font-semibold ft232" data-fx="14">{mineMu ? teamName(s, s.me) : nmA}</div><div className="big"><GxAnimNum131 key={i + "a" + me} v={sa} /></div></div>,
+          (c) => <div className={"min-w-0" + c}><div className="text-sm text-slate-500 ft232" data-fx="14">{nmB}</div><div className="big" style={{ color: "var(--ink2)" }}><GxAnimNum131 key={i + "b" + opp} v={sb} /></div></div>,
+          <div style={{ display: "flex", justifyContent: "center" }}><GxRing v={wp} big plain={!mineMu} /></div>)}
       </div>
-      <div className="shr"><div style={{ width: (sa + sb > 0 ? Math.max(4, Math.min(96, (sa / (sa + sb)) * 100)) : 50) + "%", background: "var(--accent)" }}></div><div style={{ flex: 1, background: "var(--track)" }}></div></div>
-      <div className="text-xs text-slate-500" style={{ display: "flex" }}><span>{(over ? "Final " : "Projected ") + f1(fa)}</span><span style={{ margin: "0 auto" }}>{(fa >= fb ? "Ahead by " : "Behind by ") + f1(Math.abs(fa - fb))}</span><span>{f1(fb)}</span></div>
-      {mineMu ? (cur && !over ? <GxPlan332 s={s} w={w} X={X} sa={sa} sb={sb} fa={fa} fb={fb} leftA={leftA} leftB={leftB} up={up} openP={openP} dates={dates} today={today} gms={gms} st={st} DN={DN} /> : <GxSay309 sa={sa} sb={sb} la={leftA} lb={leftB} over={over} up={up} ml={movesLeft(s, s.me, w)} />) : null}
+      <div className="shr">{flip ? <div style={{ flex: 1, background: "var(--track)" }}></div> : null}<div style={{ width: (sa + sb > 0 ? Math.max(4, Math.min(96, (sa / (sa + sb)) * 100)) : 50) + "%", background: "var(--accent)" }}></div>{flip ? null : <div style={{ flex: 1, background: "var(--track)" }}></div>}</div>
+      <div className="text-xs text-slate-500" style={{ display: "flex" }}><span>{(over ? "Final " : "Projected ") + f1(flip ? fb : fa)}</span><span style={{ margin: "0 auto" }}>{(fa >= fb ? "Ahead by " : "Behind by ") + f1(Math.abs(fa - fb))}</span><span>{f1(flip ? fa : fb)}</span></div>
+      {mineMu ? (cur && !over ? <GxPlan332 flip={flip} s={s} w={w} X={X} sa={sa} sb={sb} fa={fa} fb={fb} leftA={leftA} leftB={leftB} up={up} openP={openP} dates={dates} today={today} gms={gms} st={st} DN={DN} /> : <GxSay309 sa={sa} sb={sb} la={leftA} lb={leftB} over={over} up={up} ml={movesLeft(s, s.me, w)} />) : null}
       <div className="dys">{dates.map((_, d) => dayCell(d))}</div>
       <div className="fx2">
         <div>Per game<b>{two(gpA ? f1(sa / gpA) : "\u2013", gpB ? f1(sb / gpB) : "\u2013")}</b></div>
@@ -11036,8 +11105,8 @@ function GxBox230({ s, wk }) {
         <span className="dn230"><button type="button" className="ar230" aria-label="Day before" disabled={dI <= 0} onPointerDown={(e) => e.stopPropagation()} onClick={nav(dI - 1)}>{"\u2039"}</button><span className="gx-tag">{dDt === today ? "Today" : dayLabel(dDt)}</span><button type="button" className="ar230" aria-label="Day after" disabled={dI >= n - 1} onPointerDown={(e) => e.stopPropagation()} onClick={nav(dI + 1)}>{"\u203a"}</button></span>
         <span className="text-xs text-slate-500">{dDt === today ? tA.filter((x) => x.g.s === "L").length + tB.filter((x) => x.g.s === "L").length + " playing now" : st(dI) === "f" ? "Final" : "Projected"}</span>
       </div>
-      <div className="text-xs text-slate-500" style={{ marginTop: 4 }}>{"Lineup games " + tA.length + " v " + tB.length + " \u00b7 " + (st(dI) === "p" ? "projected" : "points / with projection")}</div>
-      <div className="tdc" ref={gxFit232}>{tCol(tA, nmA, false)}{tCol(tB, nmB, true)}</div>
+      <div className="text-xs text-slate-500" style={{ marginTop: 4 }}>{"Lineup games " + (flip ? tB : tA).length + " v " + (flip ? tA : tB).length + " \u00b7 " + (st(dI) === "p" ? "projected" : "points / with projection")}</div>
+      <div className="tdc" ref={gxFit232}>{flip ? tCol(tB, nmB, true) : null}{tCol(tA, nmA, false)}{flip ? null : tCol(tB, nmB, true)}</div>
     </div>
   );
   const W0 = 300, H0 = 80, px = (j) => 14 + (W0 - 28) * (wHist.length > 1 ? j / (wHist.length - 1) : 0.5), py = (v) => 8 + (1 - v) * (H0 - 26);
@@ -11056,7 +11125,7 @@ function GxBox230({ s, wk }) {
       ) : <div className="text-xs text-slate-500" style={{ marginTop: 8 }}>Shows once the first day is over.</div>}
       {dates.some((_, d) => st(d) !== "f") ? (
         <div className="dl230">{dates.map((_, d) => d).filter((d) => st(d) !== "f").map((d) => (
-          <button key={d} type="button" className="dy pj230" onClick={() => showDay(d)}><small>{DN(d)}</small><b>{f1(A7[d])}</b><i>{f1(B7[d])}</i></button>
+          <button key={d} type="button" className="dy pj230" onClick={() => showDay(d)}>{dy338(d)}</button>
         ))}</div>
       ) : null}
       <div className="fx2">
@@ -11115,7 +11184,7 @@ function GxBox230({ s, wk }) {
   const fPlayers = (
     <div className="fc">
       {faceTitle("Players", "Points this week")}
-      <div className="kp">{pCol(SA, nmA, false)}{pCol(SB, nmB, true)}</div>
+      <div className="kp">{flip ? pCol(SB, nmB, true) : null}{pCol(SA, nmA, false)}{flip ? null : pCol(SB, nmB, true)}</div>
     </div>
   );
   const dayRows = (L, d) => ((L.days[d] || {}).start || []).map((q) => ({ q, v: q.a != null ? q.a : q.x0 != null ? q.x0 : q.x || 0, real: q.a != null })).sort((u, v) => v.v - u.v);
@@ -11182,7 +11251,7 @@ function GxBox230({ s, wk }) {
         <div className="min-w-0">{board}{me !== s.me || !cur || !over ? null : <GxBp257 s={s} openP={openP} />}</div>
         <GxZm254>
           {/* change 229: flat box again */}<div ref={stg} className="stg" data-gx="229" onPointerDown={pDown} onPointerMove={pMove} onPointerUp={pUp} onPointerCancel={pUp}>
-            <div ref={pr} className="pr">{fToday}{fWin}<div className="fc gf252"><GxGraphWrap259 s={s} i={i} go={(j) => { setPick(Math.max(0, Math.min(s.weeks.length - 1, j))); setSel(null); }} me={me} nmA={nmA} nmB={nmB} plain={!mineMu} today={today} cur={{ dates, today, DN, nmA, nmB, plain: !mineMu, onDay: showDay, A: dates.map((_, d) => (gxOn252(X, Y, d, st) ? (X.days[d] || {}).act || 0 : null)), B: dates.map((_, d) => (gxOn252(X, Y, d, st) ? (Y.days[d] || {}).act || 0 : null)), PA: dates.map((_, d) => exp(X, d)), PB: dates.map((_, d) => exp(Y, d)), NA: dates.map((_, d) => (st(d) === "f" ? 0 : (X.days[d] || {}).total || 0)), NB: dates.map((_, d) => (st(d) === "f" ? 0 : (Y.days[d] || {}).total || 0)) }} /></div>{fPlayers}</div>
+            <div ref={pr} className="pr">{fToday}{fWin}<div className="fc gf252"><GxGraphWrap259 s={s} i={i} go={(j) => { setPick(Math.max(0, Math.min(s.weeks.length - 1, j))); setSel(null); }} me={me} flip={flip} nmA={nmA} nmB={nmB} plain={!mineMu} today={today} cur={{ dates, today, DN, nmA, nmB, plain: !mineMu, onDay: showDay, A: dates.map((_, d) => (gxOn252(X, Y, d, st) ? (X.days[d] || {}).act || 0 : null)), B: dates.map((_, d) => (gxOn252(X, Y, d, st) ? (Y.days[d] || {}).act || 0 : null)), PA: dates.map((_, d) => exp(X, d)), PB: dates.map((_, d) => exp(Y, d)), NA: dates.map((_, d) => (st(d) === "f" ? 0 : (X.days[d] || {}).total || 0)), NB: dates.map((_, d) => (st(d) === "f" ? 0 : (Y.days[d] || {}).total || 0)) }} /></div>{fPlayers}</div>
           </div>
           <div className="tb">{NAMES.map((t, j) => <button key={t} type="button" className={k === j ? "on" : ""} onClick={() => turn(j)}>{t}</button>)}</div>
         </GxZm254>{/* change 254 */}
@@ -11365,7 +11434,7 @@ function gxOn252(X, Y, d, st) {
   const on = (L) => ((L.days[d] || {}).start || []).some((q) => q.st === "L" || q.st === "F");
   return on(X) || on(Y);
 }
-function GxGraph252({ dates, today, DN, A, B, PA, PB, NA, NB, nmA, nmB, plain, onDay, lab, sub, tag, res }) { /* change 259 */ /* change 262: zoom and move */
+function GxGraph252({ dates, today, DN, A, B, PA, PB, NA, NB, nmA, nmB, plain, onDay, lab, sub, tag, res, flip }) { /* change 259 */ /* change 262: zoom and move */
   const [md, setMd] = useState(() => (uiGet().gr252 === "day" ? "day" : "run"));
   const n = dates.length;
   const lastReal = (() => { let j = -1; for (let d = 0; d < n; d++) if (A[d] != null) j = d; return j; })();
@@ -11529,8 +11598,9 @@ function GxGraph252({ dates, today, DN, A, B, PA, PB, NA, NB, nmA, nmB, plain, o
         </span>
       </div>
       <div className="lg252">
+        {flip ? <span><i style={{ background: cB, opacity: 0.45 }}></i><span className="truncate">{nmB}</span></span> : null}
         <span><i style={{ background: cA, opacity: 0.55 }}></i><span className="truncate">{nmA}</span></span>
-        <span><i style={{ background: cB, opacity: 0.45 }}></i><span className="truncate">{nmB}</span></span>
+        {flip ? null : <span><i style={{ background: cB, opacity: 0.45 }}></i><span className="truncate">{nmB}</span></span>}
         <span><em></em>Projected</span>
       </div>
       <div className={"ch252" + (zoomed ? " on262" : "") + (dg ? " dg262" : "")} data-gx="252" ref={box}>
@@ -11562,8 +11632,9 @@ function GxGraph252({ dates, today, DN, A, B, PA, PB, NA, NB, nmA, nmB, plain, o
       </div>
       <div className="rd252">
         <div className="dn">{dates[sel] === today ? "Today" : DN(sel)}<small style={{ display: "block" }}>{res ? res(sel) : run ? (sub || [])[0] || "so far" : (sub || [])[1] || "that day"}</small></div>
+        {flip ? cell(nmB, bR, bP, bN, "op") : null}
         {cell(nmA, aR, aP, aN, "")}
-        {cell(nmB, bR, bP, bN, "op")}
+        {flip ? null : cell(nmB, bR, bP, bN, "op")}
       </div>
     </>
   );
@@ -11790,7 +11861,8 @@ function GxZm254({ children }) {
 })();
 // ---------- change 257: Best pickup now with 10 options and a choice of drop (install.py) ----------
 // options = the 20 best adds this week by points (each with its best drop), ranked by win chance this week after the move, top 10
-function GxBp257({ s, openP }) {
+function GxBp257({ s, openP, onPick }) {
+  const q = planS(s), nx = q !== s, at341 = React.useRef(null); /* 341: q = this week, or the next one when no pickup can help this week; at341 = the option on show when it is not the first */
   const gen = (window.ESPN_DATA || {}).generated;
   const [L, setL] = useState(null);
   const [ix, setIx] = useState(0);
@@ -11799,35 +11871,36 @@ function GxBp257({ s, openP }) {
   const sw = React.useRef(null), M = React.useRef(null);
   useEffect(() => {
     let dead = false;
-    setL(null); setDd({}); setDl(null);
-    const id = setTimeout(() => {
+    const id = setTimeout( /* 341: no blank card on every sync */() => {
       try {
-        const m = computeMoves(s, { H: 1, pool: 40 });
+        const m = computeMoves(q, { H: 1, pool: 40 });
         M.current = m;
-        const b = winChance(s);
+        const b = planBase(s, q), stuck = !m.myR.some((d) => !d.ir && !m.protectedIds.has(d.id));
         const opts = m.res.filter((x) => x.gain >= (s.minGain ?? 3)).slice(0, 20)
-          .map((r) => ({ ...r, a: winChance(s, afterMove(s, r.f, r.d)) }))
+          .map((r) => ({ ...r, a: b == null ? null : winChance(q, afterMove(q, r.f, r.d)) }))
           .sort((x, y) => Math.round((y.a || 0) * 100) - Math.round((x.a || 0) * 100) || y.gain - x.gain).slice(0, 10);
-        if (!dead) { setL({ b, opts }); setIx(0); window.__BP309 = { b, top: opts[0] || null }; window.dispatchEvent(new Event("gx-bp309")); }
+        if (!dead) {
+          setL({ b, opts, nx, stuck }); setIx(at341.current ? Math.max(0, opts.findIndex((x) => x.f.id === at341.current)) : 0);
+          const has = (id) => opts.find((x) => x.f.id === id);
+          setDd((x) => Object.fromEntries(Object.entries(x).map(([id, v]) => { const f = has(id), d = m.myR.find((z) => z.id === v.d.id); return f && d ? [id, gxDrops341(m, q, b, f.f).find((z) => z.d.id === d.id)] : [id, null]; }).filter((z) => z[1])));
+          setDl((x) => (x && has(x.f) ? { f: x.f, rows: gxDrops341(m, q, b, has(x.f).f) } : null));
+          window.__BP309 = nx ? null : { b, top: opts[0] || null }; window.dispatchEvent(new Event("gx-bp309"));
+        }
       } catch (e) { if (!dead) setL({ err: true }); }
     }, 900);
     return () => { dead = true; clearTimeout(id); };
-  }, [gen, s.players, s.wk]);
+  }, [gen, s.players, s.wk, nx]);
   const sl = useSlide105(ix);
   const n = L && L.opts ? L.opts.length : 0;
-  const go = (j) => { if (j < 0 || j >= n) return; setIx(j); setDl(null); };
+  const go = (j) => { if (j < 0 || j >= n) return; at341.current = j ? L.opts[j].f.id : null; setIx(j); setDl(null); };
   const o0 = n ? L.opts[Math.min(ix, n - 1)] : null;
   const o = o0 && dd[o0.f.id] ? { ...o0, ...dd[o0.f.id] } : o0;
+  useEffect(() => { if (onPick) onPick(!L ? null : o && !L.nx ? { f: o.f, d: o.d } : false); }, [L, ix, dd]);
   const openDrops = () => {
     if (dl) { setDl(null); return; }
     const m = M.current; if (!m || !o) return;
     try {
-      const base = m.total(m.myR);
-      const rows = m.myR.filter((d) => !d.ir && !m.protectedIds.has(d.id) && m.keepsMins(d, o.f))
-        .map((d) => ({ d, gain: m.total(timedMove(m.myR, s.me, [{ add: o.f, drop: d }])) - base }))
-        .sort((x, y) => y.gain - x.gain).slice(0, 8)
-        .map((r) => ({ ...r, a: winChance(s, afterMove(s, o.f, r.d)) }));
-      setDl({ f: o.f.id, rows });
+      setDl({ f: o.f.id, rows: gxDrops341(m, q, L.b, o.f) });
     } catch (e) { setDl(null); }
   };
   const pickDrop = (r) => { setDd((x) => ({ ...x, [o.f.id]: { d: r.d, gain: r.gain, a: r.a } })); setDl(null); };
@@ -11836,7 +11909,7 @@ function GxBp257({ s, openP }) {
   return (
     <div className="bp230 bp257" data-gx="257">
       <div className="ft">
-        <span className="gx-tag">Best pickup now</span>
+        <span className="gx-tag">{(L ? L.nx : nx) ? "Best pickup for next week" : "Best pickup now"}</span>
         {n > 1 ? (
           <span className="nv257">
             <button type="button" aria-label="Better option" disabled={ix <= 0} onClick={() => go(ix - 1)}>{"\u2039"}</button>
@@ -11845,7 +11918,7 @@ function GxBp257({ s, openP }) {
           </span>
         ) : null}
       </div>
-      {!L ? <div className="sk291" aria-label="Working it out"><i></i><span><b></b><em></em></span><u></u></div> : L.err ? <div className="text-xs text-slate-500" style={{ marginTop: 8 }}>Could not work this out right now.</div> : !n ? <div className="text-sm text-slate-500" style={{ marginTop: 8 }}>No pickup is worth a move right now.</div> : (
+      {!L ? <div className="sk291" aria-label="Working it out"><i></i><span><b></b><em></em></span><u></u></div> : L.err ? <div className="text-xs text-slate-500" style={{ marginTop: 8 }}>Could not work this out right now.</div> : !n ? <div className="text-sm text-slate-500" style={{ marginTop: 8 }}>{L.stuck ? "Nobody to drop: all your players are marked keep." : L.nx ? "No pickup helps next week." : "No pickup is worth a move right now."}</div> : (
         <>
           <div key={"o" + ix} className={"row230 gx-sl105 " + sl} onPointerDown={tDown} onPointerUp={tUp} onPointerCancel={() => (sw.current = null)}>
             <span className="pp230">
@@ -11855,10 +11928,10 @@ function GxBp257({ s, openP }) {
                 <small>{o.f.t + " \u00b7 " + o.f.p + " \u00b7 for " + lastN(o.d.n)}</small>
               </span>
             </span>
-            <span className="wc230">{wpTxt(L.b) + " \u2192 "}<b>{wpTxt(o.a)}</b></span>
+            <span className="wc230">{L.b == null || o.a == null ? null : <>{wpTxt(L.b) + " \u2192 "}<b>{wpTxt(o.a)}</b></>}</span>
             <button type="button" className="sm230" onClick={() => { if (!window.__QA) return; window.__QA.sim(o.f); window.__PICK_SIM = { add: o.f.id, drop: o.d.id }; }}>Simulate</button>
           </div>
-          <div className="gn257"><button type="button" className="dr257" onClick={openDrops}>{(dl && dl.f === o.f.id ? "Close" : "Drop someone else") + " \u25be"}</button><span>{(o.gain >= 0 ? "+" : "\u2212") + f1(Math.abs(o.gain)) + " points this week"}</span></div>
+          <div className="gn257"><button type="button" className="dr257" onClick={openDrops}>{(dl && dl.f === o.f.id ? "Close" : "Drop someone else") + " \u25be"}</button><span>{gxSg341(o.gain) + (L.nx ? " points next week" : " points this week")}</span></div>
           {dl && dl.f === o.f.id ? (
             <div className="dl257">
               <div className="hd257">{"Drop for " + o.f.n}</div>
@@ -11867,7 +11940,7 @@ function GxBp257({ s, openP }) {
                   <GxFace p={r.d} size={24} />
                   <span className="nn"><b>{r.d.n}</b><small>{r.d.t + " \u00b7 " + r.d.p + " \u00b7 " + f1(gxPgAvg(r.d, s.blend)) + " pts/g"}</small></span>
                   <span className="n">{(r.gain >= 0 ? "+" : "\u2212") + f1(Math.abs(r.gain))}<small>pts wk</small></span>
-                  <span className="n">{wpTxt(r.a)}<small>win</small></span>
+                  <span className="n">{r.a == null ? "\u2013" : wpTxt(r.a)}<small>win</small></span>
                 </button>
               ))}
             </div>
@@ -11933,7 +12006,7 @@ function gxWkDh259(s, j, me) {
   const have = dates.filter((d) => H[d]).length;
   return { dates, opp, A, B, PA, PB, have, n: dates.length };
 }
-function GxGraphWrap259({ s, i, go, me, cur, nmA, nmB, plain, today }) {
+function GxGraphWrap259({ s, i, go, me, flip, cur, nmA, nmB, plain, today }) {
   const [sea, setSea] = useState(() => uiGet().gr259 === "s");
   const setS = (v) => { setSea(v); uiSet("gr259", v ? "s" : ""); };
   const gen = (window.ESPN_DATA || {}).generated;
@@ -11971,7 +12044,7 @@ function GxGraphWrap259({ s, i, go, me, cur, nmA, nmB, plain, today }) {
     const res = (k) => { const x = season[k]; if (!x) return ""; return x.a > x.b ? "Won" : x.a < x.b ? "Lost" : "Tied"; };
     return (
       <>{head}
-        <GxGraph252 key="sea" dates={L} today={null} DN={(d) => L[d]} nmA={nmA} nmB={nmB} plain={plain} onDay={(d) => { setS(false); go(season[d].j); }}
+        <GxGraph252 key="sea" flip={flip} dates={L} today={null} DN={(d) => L[d]} nmA={nmA} nmB="Opponents" plain={plain} onDay={(d) => { setS(false); go(season[d].j); }}
           lab={["Season total", "By week"]} sub={["season so far", "that week"]} res={res}
           A={season.map((x) => x.a)} B={season.map((x) => x.b)} PA={season.map((x) => x.pa)} PB={season.map((x) => x.pb)}
           NA={season.map(() => 0)} NB={season.map(() => 0)} />
@@ -11979,7 +12052,7 @@ function GxGraphWrap259({ s, i, go, me, cur, nmA, nmB, plain, today }) {
       </>
     );
   }
-  if (cur) return <>{head}<GxGraph252 key={"c" + i} {...cur} /></>;
+  if (cur) return <>{head}<GxGraph252 key={"c" + i} flip={flip} {...cur} /></>;
   const g = gxWkDh259(s, i, me);
   const ds = g.dates;
   if (!ds.length || ds[0] > today) return <>{head}<div className="nt259">This week hasn't started yet.</div></>;
@@ -11988,7 +12061,7 @@ function GxGraphWrap259({ s, i, go, me, cur, nmA, nmB, plain, today }) {
   const DN = (d) => dayLabel(ds[d]).split(",")[0].slice(0, 3);
   return (
     <>{head}
-      <GxGraph252 key={"p" + i} dates={ds} today={today} DN={DN} nmA={nmA} nmB={g.opp ? teamName(s, g.opp) : nmB} plain={plain} onDay={null}
+      <GxGraph252 key={"p" + i} flip={flip} dates={ds} today={today} DN={DN} nmA={nmA} nmB={g.opp ? teamName(s, g.opp) : nmB} plain={plain} onDay={null}
         A={g.A} B={g.B} PA={g.PA.map((v, d) => (v == null && g.A[d] != null ? null : v))} PB={g.PB} NA={ds.map(() => 0)} NB={ds.map(() => 0)} />
       {g.have < g.n ? <div className="nt259">Some days of this week are still loading from ESPN.</div> : null}
     </>
@@ -13528,10 +13601,11 @@ function GxPushFix329() {
 }
 // ---------- change 332: Plan to win in the Roster box (install.py) ----------
 // numbered steps, most useful first: the free lineup fix, the best pickup, the pace needed, the games gap
-function GxPlan332({ s, w, X, sa, sb, fa, fb, leftA, leftB, up, openP, dates, today, gms, st, DN }) {
+function GxPlan332({ flip, s, w, X, sa, sb, fa, fb, leftA, leftB, up, openP, dates, today, gms, st, DN }) {
   const gen = (window.ESPN_DATA || {}).generated, ap = gxUseAp(), apOn = gxApMode(ap) === "on";
   const P = useMemo(() => { try { return gxPlan276(s, w, today); } catch (e) { return null; } }, [s.players, w, today, gen, s.blend, window.__LIVEV120]);
   const fix = P ? P.rows.filter((r) => r.fix) : [];
+  const [pk341, setPk341] = useState(null), mv341 = gxUseMv341(s, pk341), nx341 = planS(s) !== s;
   const m = fa - fb, lead = sa - sb;
   const say = (up ? "Your week hasn't started yet." : Math.abs(lead) < 0.05 ? "You're tied right now." : (lead > 0 ? "You lead by " : "You trail by ") + f1(Math.abs(lead)) + " right now.") + (!up && Math.abs(m) >= 0.05 && (lead > 0.05) !== (m > 0) ? (m > 0 ? " Projected to win by " : " Projected to lose by ") + f1(Math.abs(m)) + "." : ""); /* 336 */
   const steps = [];
@@ -13541,7 +13615,8 @@ function GxPlan332({ s, w, X, sa, sb, fa, fb, leftA, leftB, up, openP, dates, to
       sub: (apOn ? "Autopilot will change it " : "Change it on ESPN ") + dn + (more ? " \u00b7 " + more + " more lineup change" + (more === 1 ? "" : "s") : ""),
       v: "+" + f1(r.b ? r.a.x - r.b.x : r.a.x), p: r.b || r.a });
   }
-  steps.push({ k: "bp", node: <GxBp257 s={s} openP={openP} /> });
+  const bp341 = { k: "bp", node: <GxBp257 s={s} openP={openP} onPick={setPk341} /> };
+  if (!nx341) { steps.push(bp341); mv341.forEach((v, j) => steps.push({ k: "mv" + j, mv: v })); }
   if (!up && leftA > 0) {
     if (m < 0) {
       const need = Math.max(0, fb - sa) / leftA;
@@ -13553,21 +13628,130 @@ function GxPlan332({ s, w, X, sa, sb, fa, fb, leftA, leftB, up, openP, dates, to
   }
   if (!up && leftB > leftA) {
     const gap = leftB - leftA, low = dates.map((_, d) => d).filter((d) => st(d) === "p").sort((a, b) => gms(X, a) - gms(X, b) || a - b).slice(0, 2).sort((a, b) => a - b);
-    steps.push({ k: "gm", t: "Close the games gap", sub: "They have " + gap + " more game" + (gap === 1 ? "" : "s") + " left." + (low.length ? " Your lightest days: " + low.map(DN).join(", ") + "." : ""), v: leftA + " v " + leftB });
+    steps.push({ k: "gm", t: "Close the games gap", sub: "They have " + gap + " more game" + (gap === 1 ? "" : "s") + " left." + (low.length ? " Your lightest days: " + low.map(DN).join(", ") + "." : ""), v: flip ? leftB + " v " + leftA : leftA + " v " + leftB });
   }
+  if (nx341) steps.push(bp341); /* a pickup for next week comes last */
+  let no341 = 0;
+  steps.forEach((x) => { x.no = x.mv && !x.mv.on ? 0 : ++no341; });
   return (
     <div className="gx-pl332" data-gx="332">
       <div className="ph"><span className="gx-tag">Plan to win</span><span className="sy">{say}</span></div>
       <ol>
-        {steps.map((x, j) => (
+        {steps.map((x) => (x.mv ? <GxMv341 key={x.k} m={x.mv} no={x.no} openP={openP} /> : (
           <li key={x.k} className={x.node ? "nd" : ""}>
-            <span className="n">{j + 1}</span>
+            <span className="n">{x.no}</span>
             {x.node ? <div className="bd">{x.node}</div> : <button type="button" className="bd" onClick={() => x.p && openP(x.p)}><b>{x.t}</b><small>{x.sub}</small></button>}
             {x.node ? null : <em>{x.v}</em>}
           </li>
-        ))}
+        )))}
       </ol>
     </div>
+  );
+}
+// ---------- change 337: the phone page scrolls inside the app (install.py) ----------
+// phone: the part that scrolls is .gx-scr337. laptop: the page itself scrolls, as before (gxScr337 gives null there)
+function gxPhone337() { try { return window.matchMedia("(max-width: 640px)").matches; } catch (e) { return false; } }
+function gxScr337() { return gxPhone337() ? document.querySelector(".gx-scr337") : null; }
+function gxY337() { const el = gxScr337(); return el ? el.scrollTop : window.scrollY || 0; }
+function gxTo337(y, smooth) {
+  const el = gxScr337() || window;
+  if (smooth) { try { el.scrollTo({ top: y, behavior: "smooth" }); return; } catch (e) {} }
+  el.scrollTo(0, y);
+}
+// is a text box in use (so the keyboard is open)?
+function gxTyping337() {
+  const a = document.activeElement;
+  if (!a) return false;
+  if (a.tagName === "INPUT") return !/^(checkbox|radio|button|submit|reset|range|color|file|image)$/i.test(a.type || "");
+  return a.tagName === "TEXTAREA" || !!a.isContentEditable;
+}
+// put the keyboard away before a page change: the iPhone can leave the screen pushed up when the box disappears under it
+function gxBlur337() { try { if (gxPhone337() && gxTyping337()) document.activeElement.blur(); } catch (e) {} }
+(function () {
+  if (window.__GX337) return;
+  window.__GX337 = 1;
+  // the iPhone pushes the whole screen up for the keyboard and sometimes leaves it there; put it back once nothing is being typed
+  const home = (always) => {
+    if (!gxPhone337() || gxTyping337()) return;
+    const v = window.visualViewport;
+    if (v && v.scale > 1.01) return; // zoomed in on purpose
+    if (always || window.scrollY || document.body.scrollTop || (v && (v.offsetTop > 1 || v.pageTop > 1))) { window.scrollTo(0, 0); if (document.body.scrollTop) document.body.scrollTop = 0; }
+  };
+  const soon = () => [30, 150, 400, 800].forEach((ms) => setTimeout(() => home(true), ms));
+  document.addEventListener("focusout", soon);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) soon(); });
+  window.addEventListener("pageshow", soon);
+  window.addEventListener("orientationchange", soon);
+  window.addEventListener("pagehide", () => { try { window.history.scrollRestoration = "auto"; } catch (e) {} }); // a refresh still keeps your place
+  document.addEventListener("touchend", () => setTimeout(() => home(false), 60), { passive: true });
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", () => setTimeout(() => home(false), 60));
+  soon();
+})();
+// ---------- change 338: ESPN's sides in the Roster page box (install.py) ----------
+// true when the team the box is about (you) is at home this week: ESPN and Matchup put the home team on the right
+function gxFlip338(wk, me, opp) { return !!opp && gxSides316(wk || {}, me, opp)[0][0] !== me; }
+// both teams on their sides with the middle part between them; each is told the extra class for the right-hand place
+function gxLr338(flip, mine, theirs, mid) { return <>{(flip ? theirs : mine)("")}{mid}{(flip ? mine : theirs)(" text-right")}</>; }
+// change 340: "2nd INT - 14:23" can go on two lines where the NHL Scoreboard is narrow (install.py)
+const gxSt340 = (x) => { const k = typeof x === "string" ? x.indexOf(" INT - ") : -1; return k < 0 ? x : <>{x.slice(0, k + 4)}<span className="d340"> - </span>{x.slice(k + 7)}</>; };
+// ---------- change 341: every move left this week, on its best day (install.py) ----------
+const gxSg341 = (v) => (v >= 0 ? "+" : "\u2212") + f1(Math.abs(v));
+const gxDn341 = (dt) => (dt === todayISO() ? "Today" : dayLabel(dt).split(",")[0]);
+// who could go for this pickup, best first, with the points and the win chance each way. m = computeMoves of that week
+function gxDrops341(m, q, b, f) {
+  const base = m.total(m.myR);
+  return m.myR.filter((d) => !d.ir && !m.protectedIds.has(d.id) && m.keepsMins(d, f))
+    .map((d) => { const R = afterMove(q, f, d); return { d, R, gain: m.total(R) - base }; })
+    .sort((x, y) => y.gain - x.gain).slice(0, 8)
+    .map(({ d, R, gain }) => ({ d, gain, a: b == null ? null : winChance(q, R) }));
+}
+// the moves left once the pickup in the card is made (f in, d out), each on its best day and worth at least one point
+function gxThen341(s, f, d) {
+  const w = deriveWeek(s.weeks[s.wk], s.autoDone), ds = w.dates || [], ml = movesLeft(s, s.me, w), n = Math.min(2, (ml == null ? 3 : ml) - 1);
+  const d0 = ds.indexOf(pickStart()), i = ds.indexOf(pickStart(f));
+  if (n < 1 || d0 < 0 || i < 0) return [];
+  const put = { ...s, minGain: 1, players: s.players.map((p) => (p.id === f.id ? { ...p, ft: s.me, keep: false, in341: i } : p.id === d.id ? { ...p, out341: i - 1 } : p)) };
+  const L = buildPlan(put, w, d0, n).steps;
+  let r = afterMove(s, f, d);
+  return L.map((x) => {
+    const dt = ds[x.day], e = L.find((y) => y.drop.id === x.add.id), end = e ? e.day : ds.length;
+    r = r.map((p) => (p.id === x.drop.id ? { ...p, untilD: dt } : p)).concat([{ ...x.add, ft: s.me, fromD: dt }]);
+    const G = (w.games[x.add.t] || []).filter((q) => q >= x.day && q < end), sure = x.add.p === "G" ? G.filter((q) => gStart(x.add, ds[q]).v >= 0.5) : G;
+    return { add: x.add, drop: x.drop, gain: x.gain, day: gxDn341(dt), when: (x.add.p !== "G" ? "plays " : sure.length ? "likely starts " : "may start ") + (sure.length ? sure : G).map((q) => gxDn341(ds[q])).join(", ").replace("Today", "today"), win: winChance(s, r) };
+  });
+}
+// the two rows under the card. pk = the pickup on show in the card: null while it is being worked out, false when there is none
+// old rows stay until the new ones are ready; the number of rows is remembered, so the page keeps its height while loading
+function gxUseMv341(s, pk) {
+  const gen = (window.ESPN_DATA || {}).generated;
+  const [L, setL] = useState(() => { const n = Math.min(2, +uiGet().mv341 || 0); return [0, 1].map((j) => ({ on: j < n, v: null })); });
+  useEffect(() => {
+    if (pk === null) return undefined;
+    const id = setTimeout(() => {
+      let r = [];
+      try { if (pk) r = gxThen341(s, pk.f, pk.d); } catch (e) {}
+      if ((+uiGet().mv341 || 0) !== r.length) uiSet("mv341", r.length);
+      setL((o) => [0, 1].map((j) => (r[j] ? { on: true, v: r[j] } : { on: false, v: o[j].v })));
+    }, 430); // after the slide of the card
+    return () => clearTimeout(id);
+  }, [pk, s.players, s.wk, gen]);
+  return L;
+}
+function GxMv341({ m, no, openP }) {
+  const v = m.v, k = v ? v.add.id + v.drop.id + v.day : "";
+  return (
+    <li className={"mv341" + (m.on ? "" : " off")} aria-hidden={m.on ? undefined : true} data-gx="341">
+      <div className="in"><div className="rw">
+        <span className="n">{no || ""}</span>
+        {v ? (
+          <button key={k} type="button" className="bd" tabIndex={m.on ? 0 : -1} onClick={() => openP(v.add)}>
+            <b>{v.day + ": add " + lastN(v.add.n) + ", drop " + lastN(v.drop.n)}</b>
+            <small>{v.add.t + " \u00b7 " + v.add.p + " \u00b7 " + v.when}</small>
+          </button>
+        ) : <span className="bd"><b><i style={{ width: "62%" }}></i></b><small><i style={{ width: "44%" }}></i></small></span>}
+        <em key={"e" + k}>{v ? <>{gxSg341(v.gain)}<small>{v.win == null ? "" : wpTxt(v.win) + " win"}</small></> : ""}</em>
+      </div></div>
+    </li>
   );
 }
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);

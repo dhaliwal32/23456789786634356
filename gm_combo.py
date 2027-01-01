@@ -19,6 +19,7 @@ Run: python gm_combo.py          (needs numpy)
 """
 import glob
 import json
+import lzma
 import math
 import os
 import sys
@@ -192,9 +193,9 @@ def learn_gs_df(root, recs):
             Y[(r.get("gid"), r.get("pid"))] = 1.0 if (r.get("gs") or 0) >= 1 else 0.0
     lg = lambda p: math.log(min(1 - 1e-4, max(1e-4, p)) / (1 - min(1 - 1e-4, max(1e-4, p))))
     rows = []
-    for f in sorted(glob.glob(os.path.join(root, "ai", "predictions", "*.jsonl"))):
+    for f in sorted(glob.glob(os.path.join(root, "ai", "predictions", "*.jsonl")) + glob.glob(os.path.join(root, "ai", "predictions", "*.jsonl.xz"))):  # change 342: finished days are packed
         try:
-            with open(f, encoding="utf-8") as fh:
+            with (lzma.open(f, "rt", encoding="utf-8") if f.endswith(".xz") else open(f, encoding="utf-8")) as fh:
                 for ln in fh:
                     if '"pos":"G"' not in ln and '"pos": "G"' not in ln:
                         continue

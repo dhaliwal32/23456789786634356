@@ -16,7 +16,6 @@ HDR = {"User-Agent": "Mozilla/5.0"}
 BROWSER = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
            "Accept": "application/json, text/html, */*", "Accept-Language": "en-US,en;q=0.9",
            "Referer": "https://www.espn.com/", "Origin": "https://www.espn.com"}
-STATS = "https://api.nhle.com/stats/rest/en"
 PREV2 = "20242025"
 DAYS = 14
 PP_PRIOR = 5
@@ -107,10 +106,8 @@ def find_group(obj, rx, out):
 
 # ---------- recent form ----------
 def get_stats(kind, start, end):
-    exp = f'seasonId={THIS} and gameTypeId=2 and gameDate<="{end} 23:59:59" and gameDate>="{start}"'
-    r = requests.get(f"{STATS}/{kind}", params={"limit": -1, "cayenneExp": exp}, headers=HDR, timeout=60)
-    r.raise_for_status()
-    return r.json().get("data", [])
+    import nhl_games  # change 339: built from the saved games
+    return nhl_games.stats(kind, THIS, start, end)
 
 
 def recent(players):
@@ -240,8 +237,8 @@ def team_pp():
             c = team_code(r.get("teamFullName"))
             if c:
                 gp[c] = r.get("gamesPlayed") or 0
-                v = r.get("powerPlayPct") or 0
-                pct[c] = v * 100 if v <= 1 else v
+        import nhl_games  # change 339: the percentage comes from ESPN's public team page
+        pct = nhl_games.power_play(sid)
         return pts, gp, pct
     lpts, lgp, lpct = season(LAST)
     tpts, tgp, tpct = season(THIS)
@@ -413,11 +410,10 @@ def inj_moves(cur):
 
 
 # ---------- ice time trends ----------
-def toi_rows(exp):
-    r = requests.get(f"{STATS}/skater/timeonice", params={"limit": -1, "cayenneExp": exp}, headers=HDR, timeout=60)
-    r.raise_for_status()
+def toi_rows(season, start=None, end=None):
+    import nhl_games  # change 339
     out = {}
-    for x in r.json().get("data", []):
+    for x in nhl_games.stats("skater/timeonice", season, start, end):
         grp = "D" if x.get("positionCode") == "D" else "F"
         out[(norm(x.get("skaterFullName")), grp)] = {"gp": x.get("gamesPlayed") or 0,
                                                      "toi": x.get("timeOnIcePerGame") or 0,
@@ -428,9 +424,7 @@ def toi_rows(exp):
 def toi(players):
     end = datetime.now().date()
     start = end - timedelta(days=TOI_DAYS)
-    rec = toi_rows(f'seasonId={THIS} and gameTypeId=2 and gameDate<="{end} 23:59:59" and gameDate>="{start}"')
-    cur = toi_rows(f"seasonId={THIS} and gameTypeId=2")
-    last = toi_rows(f"seasonId={LAST} and gameTypeId=2")
+    rec, cur, last = toi_rows(THIS, start, end), toi_rows(THIS), toi_rows(LAST)
     out, ups, downs = {}, 0, 0
     for p in players:
         if p["p"] == "G":
@@ -508,11 +502,8 @@ GS_PRIOR = 6      # last season's share counts like 6 games
 def gstart(players):
     end = datetime.now().date()
     start = end - timedelta(days=GS_DAYS)
-    exp = f'seasonId={THIS} and gameTypeId=2 and gameDate<="{end} 23:59:59" and gameDate>="{start}"'
-    r = requests.get(f"{STATS}/team/summary", params={"limit": -1, "cayenneExp": exp}, headers=HDR, timeout=60)
-    r.raise_for_status()
     team_g = {}
-    for x in r.json().get("data", []):
+    for x in get_stats("team/summary", start, end):
         c = team_code(x.get("teamFullName"))
         if c:
             team_g[c] = x.get("gamesPlayed") or 0

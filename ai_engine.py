@@ -21,17 +21,20 @@ Commands:
 """
 import hashlib
 import json
+import lzma
 import math
 import os
 import shutil
 import sys
 import tempfile
+import time
 import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 VERSION = "ai-stage2b-v1"
 HERE = os.path.dirname(os.path.abspath(__file__))
+STARTED = time.time()
 UTC = timezone.utc
 ET = ZoneInfo("America/New_York")
 PT = ZoneInfo("America/Vancouver")
@@ -50,6 +53,7 @@ MIN_LEAD_MIN = 2           # never record a prediction within 2 min of puck drop
 CORRECTION_HOURS = 72      # keep re-checking final stats this long (NHL corrections)
 RELABEL_EVERY_H = 3        # how often to re-check days that are already final
 FINAL_STATES = ("OFF",)    # NHL "official final"
+REDO = ("2026-11-17", "2026-12-16")  # change 339: the old stats address cut these days off at 100 players, read them again
 DEAD_SCHED = ("PPD", "CNCL", "SUSP")
 DF_START = [("unconfirmed", 0.60), ("confirmed", 1.00), ("likely", 0.85)]  # order matters
 ALIAS = {"LAK": "LA", "NJD": "NJ", "SJS": "SJ", "TBL": "TB", "ARI": "UTA", "UTAH": "UTA", "WAS": "WSH"}
@@ -114,18 +118,57 @@ def append_rows(path, rows):
 
 def read_rows(path):
     out = []
-    try:
-        with open(path, encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if line:
-                    try:
-                        out.append(json.loads(line))
-                    except ValueError:
-                        pass
-    except OSError:
-        pass
+    for p in (path + ".xz", path):  # change 342: the packed part of a day first, then what is not packed
+        try:
+            with (lzma.open(p, "rt", encoding="utf-8") if p.endswith(".xz") else open(p, encoding="utf-8")) as f:
+                for line in f:
+                    line = line.strip()
+                    if line:
+                        try:
+                            out.append(json.loads(line))
+                        except ValueError:
+                            pass
+        except (OSError, EOFError, lzma.LZMAError):
+            pass
     return out
+
+
+# change 342: ai/predictions was 1.5 GB of plain text, and every job on GitHub had to load it first
+def pred_days(root):
+    """the days with saved predictions, packed (.jsonl.xz) or not (.jsonl)"""
+    d = P(root, "predictions")
+    return sorted({f.split(".")[0] for f in os.listdir(d) if f.endswith((".jsonl", ".jsonl.xz"))}) if os.path.isdir(d) else []
+
+
+def pack_days(root, now, budget=90):
+    """packs the days that are over. A packed file is read back and compared before the plain one goes"""
+    today, t0, n = now.astimezone(ET).date().isoformat(), time.time(), 0
+    for day in pred_days(root):
+        src = P(root, "predictions", day + ".jsonl")
+        if day >= today or not os.path.exists(src):
+            continue
+        if time.time() - t0 > budget:
+            break  # the rest in the next round
+        dst, tmp = src + ".xz", src + ".xz.tmp"
+        with open(src, "rb") as f:
+            raw = f.read()
+        if os.path.exists(dst):  # added to after it was packed, or stopped half way
+            with lzma.open(dst, "rb") as f:
+                old = f.read()
+            raw = old if old.endswith(raw) else old + raw
+        with lzma.open(tmp, "wb", preset=3) as f:
+            f.write(raw)
+        with lzma.open(tmp, "rb") as f:
+            same = f.read() == raw
+        if not same:
+            os.remove(tmp)
+            raise ValueError(f"{day} did not read back the same, left as it was")
+        os.replace(tmp, dst)
+        os.remove(src)
+        n += 1
+    if n:
+        print(f"(ai) packed {n} finished days of predictions")
+    return n
 
 
 def memo(fn):
@@ -195,39 +238,10 @@ def fetch_day(day):
     return out
 
 
-def stats_rows(kind, day):
-    exp = f'gameDate<="{day} 23:59:59" and gameDate>="{day}" and gameTypeId=2'
-    js = http_json(f"{STATS}/{kind}", {"isAggregate": "false", "isGame": "true",
-                                       "limit": -1, "cayenneExp": exp})
-    return js.get("data") or []
-
-
 def fetch_stats(day):
-    """Per-game NHL stats for every player on one date, in the engine's label format."""
-    sk = {}
-    for r in stats_rows("skater/summary", day):
-        k = (r.get("gameId"), r.get("playerId"))
-        sk[k] = {"gid": r.get("gameId"), "nhl_id": r.get("playerId"), "name": r.get("skaterFullName"),
-                 "team": ab(r.get("teamAbbrev")), "pos": "D" if r.get("positionCode") == "D" else "F",
-                 "G": r.get("goals") or 0, "A": r.get("assists") or 0, "PM": r.get("plusMinus") or 0,
-                 "PPP": r.get("ppPoints") or 0, "SHP": r.get("shPoints") or 0, "SOG": r.get("shots") or 0,
-                 "HIT": 0, "BLK": 0, "toi": r.get("timeOnIcePerGame")}
-    matched = 0
-    for r in stats_rows("skater/realtime", day):
-        k = (r.get("gameId"), r.get("playerId"))
-        if k in sk:
-            sk[k]["HIT"] = r.get("hits") or 0
-            sk[k]["BLK"] = r.get("blockedShots") or 0
-            matched += 1
-    if sk and not matched:
-        raise RuntimeError(f"hits/blocks for {day} not available yet - will retry")
-    go = []
-    for r in stats_rows("goalie/summary", day):
-        go.append({"gid": r.get("gameId"), "nhl_id": r.get("playerId"), "name": r.get("goalieFullName"),
-                   "team": ab(r.get("teamAbbrev")), "pos": "G", "GS": r.get("gamesStarted") or 0,
-                   "W": r.get("wins") or 0, "OTL": r.get("otLosses") or 0, "GA": r.get("goalsAgainst") or 0,
-                   "SV": r.get("saves") or 0, "SO": r.get("shutouts") or 0, "toi": r.get("timeOnIce")})
-    return list(sk.values()) + go
+    """Per-game NHL stats for every player on one date, in the engine's label format (change 339: the open NHL site)."""
+    import nhl_games
+    return nhl_games.day_reader(HERE, datetime.now(UTC), fetch_day)(day)
 
 
 def fantasy_points(s):
@@ -422,42 +436,65 @@ def label(root, state, now, day_fetch, stats_fetch):
     if not os.path.isdir(pred_dir):
         return []
     today = now.astimezone(ET).date().isoformat()
-    done = []
-    for fn in sorted(os.listdir(pred_dir)):
-        if not fn.endswith(".jsonl"):
-            continue
-        day = fn[:-6]
+    done, bad = [], []
+    for day in reversed(pred_days(root)):  # change 339: newest first, so old days never hold up last night
         ls = lstate.get(day, {})
-        if day > today or ls.get("frozen"):
+        redo = REDO[0] <= day <= REDO[1] and ls.get("src") != "web"
+        if day > today or (ls.get("frozen") and not redo):
             continue
-        if ls.get("all_final") and ls.get("last") and now - parse_utc(ls["last"]) < timedelta(hours=RELABEL_EVERY_H):
+        if not redo and ls.get("all_final") and ls.get("last") and now - parse_utc(ls["last"]) < timedelta(hours=RELABEL_EVERY_H):
             continue
-        games = day_fetch(day)
+        try:
+            games = day_fetch(day)
+        except Exception as ex:  # change 339: one bad day must not hold up the others (Dec 17 on waited behind Dec 14)
+            bad.append(f"{day}: {type(ex).__name__}: {ex}")
+            continue
         if games and all(g.get("sched") in DEAD_SCHED for g in games):
             lstate[day] = {"last": iso(now), "all_final": True, "frozen": True, "games": len(games), "complete": 0}
             continue
         final_ids = {g["gid"] for g in games if g.get("state") in FINAL_STATES and g.get("sched") not in DEAD_SCHED}
         if not final_ids:
             continue
-        rows = [r for r in stats_fetch(day) if r.get("gid") in final_ids]
+        try:
+            got = stats_fetch(day)
+        except Exception as ex:
+            bad.append(f"{day}: {type(ex).__name__}: {ex}")
+            continue
+        if got is None:  # enough for one round, the next one goes on from here
+            break
+        rows = [r for r in got if r.get("gid") in final_ids]
         sk_games = {r["gid"] for r in rows if r["pos"] != "G"}
         g_games = {r["gid"] for r in rows if r["pos"] == "G"}
         complete = {gid for gid in final_ids if gid in sk_games and gid in g_games}
+        ats = {}
         for r in rows:
             r["fp"] = fantasy_points(r)
+            if "at" in r:
+                ats[r["gid"]] = r.pop("at")
         gmap = {str(g["gid"]): {"state": g.get("state"), "sched": g.get("sched"), "home": g.get("home"),
                                 "away": g.get("away"), "complete": g["gid"] in complete} for g in games}
+        for gid, at in ats.items():
+            if at:
+                gmap[str(gid)]["at"] = at
         write_json(P(root, "labels", f"{day}.json"),
                    {"date": day, "fetched": iso(now), "games": gmap,
                     "rows": [r for r in rows if r["gid"] in complete]})
         settled = bool(games) and all(g["gid"] in complete or g.get("sched") in DEAD_SCHED for g in games)
-        first = ls.get("first_final") or (iso(now) if settled else None)
+        morning = (date.fromisoformat(day) + timedelta(days=1)).isoformat() + "T08:00:00Z"
+        first = ls.get("first_final") or (min(iso(now), morning) if settled else None)  # change 339: an old day does not start its 72 hours today
         frozen = bool(settled and first and now - parse_utc(first) >= timedelta(hours=CORRECTION_HOURS))
         lstate[day] = {"last": iso(now), "all_final": settled, "first_final": first, "frozen": frozen,
                        "games": len(games), "complete": len(complete)}
+        if ats and all(ats.get(gid) for gid in complete):
+            lstate[day]["src"] = "web"
+        try:
+            os.remove(P(root, "joined", f"{day}.json"))  # change 339: compared again with the new results
+        except OSError:
+            pass
         done.append(day)
         print(f"(ai) results {day}: {len(complete)}/{len(games)} games final & graded"
               + (" (locked)" if frozen else ""))
+    state["label_errors"] = bad[:3]
     return done
 
 
@@ -607,7 +644,7 @@ SEGMENTS = {
 def report(root, state, now):
     lstate = state.get("labels", {})
     pred_dir = P(root, "predictions")
-    days = sorted(fn[:-6] for fn in os.listdir(pred_dir) if fn.endswith(".jsonl")) if os.path.isdir(pred_dir) else []
+    days = pred_days(root)
     recs = []
     counts = {"prediction_rows_graded": 0, "official": 0, "leak_blocked": 0, "void": 0,
               "graded_days": 0, "days_waiting": 0}
@@ -718,8 +755,12 @@ def run(root=HERE, now=None, day_fetch=None, stats_fetch=None):
     except Exception as ex:
         errs.append(f"snapshot: {type(ex).__name__}: {ex}")
     try:
-        if label(root, state, now, dfetch, stats_fetch or fetch_stats):
+        if stats_fetch is None:
+            import nhl_games  # change 339
+            stats_fetch = nhl_games.day_reader(root, now, dfetch)
+        if label(root, state, now, dfetch, stats_fetch):
             health["last_results_graded"] = iso(now)
+        errs += [f"results {e}" for e in state.pop("label_errors", [])]
     except Exception as ex:
         errs.append(f"results: {type(ex).__name__}: {ex}")
     health["last_run"] = iso(now)
@@ -729,6 +770,11 @@ def run(root=HERE, now=None, day_fetch=None, stats_fetch=None):
     except Exception as ex:
         errs.append(f"report: {type(ex).__name__}: {ex}")
     write_json(P(root, "state.json"), state)
+    try:  # change 342: last, when everything else is saved, and only with time left (the sync stops this script after 300 seconds)
+        if time.time() - STARTED < 180:
+            pack_days(root, now)
+    except Exception as ex:
+        errs.append(f"packing: {type(ex).__name__}: {ex}")
     for e in errs:
         print(f"(ai) WARNING {e}")
     return errs
@@ -879,7 +925,18 @@ def selftest():
         check("day not locked before correction window ends", not state["labels"][D]["frozen"])
         label(tmp, state, later + timedelta(hours=75), fetch, lambda d: [dict(r) for r in stats])
         check("day locked after 72-hour correction window", state["labels"][D]["frozen"])
+        plain, before = P(tmp, "predictions", D + ".jsonl"), read_rows(P(tmp, "predictions", D + ".jsonl"))
+        check("a day that is not over stays as it is", pack_days(tmp, now) == 0 and os.path.exists(plain))
         errs = run(tmp, later + timedelta(hours=76), fetch, lambda d: [dict(r) for r in stats])
+        check("a finished day is packed and nothing is lost", not os.path.exists(plain) and os.path.exists(plain + ".xz")
+              and len(before) > 0 and read_rows(plain) == before and pred_days(tmp) == [D])
+        append_rows(plain, before[:1])
+        check("rows added to a packed day are read and packed too", read_rows(plain) == before + before[:1]
+              and pack_days(tmp, later + timedelta(hours=76)) == 1 and read_rows(plain) == before + before[:1])
+        with open(plain, "w", encoding="utf-8") as f:
+            f.write(json.dumps(before[0], separators=(",", ":")) + "\n")
+        check("stopped half way: no row is counted twice", pack_days(tmp, later + timedelta(hours=76)) == 1
+              and read_rows(plain) == before + before[:1])
         check("full run completes without errors", errs == [] and os.path.exists(P(tmp, "report.js")))
 
         real = os.path.join(HERE, "espn-data.js")
