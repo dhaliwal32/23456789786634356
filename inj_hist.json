@@ -17,6 +17,11 @@
 "now": "2027-01-30",
 "was": "2027-01-09"
 },
+"2563069": {
+"d": "2027-01-01",
+"k": "new",
+"now": "2027-01-02"
+},
 "2590829": {
 "d": "2026-12-29",
 "k": "back",
@@ -47,6 +52,11 @@
 "k": "back",
 "was": ""
 },
+"2952729": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-07-01"
+},
 "2968818": {
 "d": "2026-12-31",
 "k": "later",
@@ -75,6 +85,11 @@
 "k": "back",
 "was": ""
 },
+"3042014": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-09-15"
+},
 "3042019": {
 "d": "2026-12-30",
 "k": "later",
@@ -93,18 +108,43 @@
 "now": "2027-01-09",
 "was": "2026-12-30"
 },
+"3042095": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-30"
+},
+"3042110": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-30"
+},
 "3042111": {
 "d": "2027-01-01",
 "k": "later",
 "nd": "2027-01-01",
-"now": "2027-01-07",
+"now": "2027-01-14",
 "was": "2027-01-02"
+},
+"3042122": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-31"
+},
+"3069448": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-16"
 },
 "3094261": {
 "d": "2026-12-28",
 "k": "later",
 "now": "2027-01-09",
 "was": "2026-12-28"
+},
+"3096217": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-09"
 },
 "3114743": {
 "d": "2026-12-26",
@@ -135,6 +175,11 @@
 "nd": "2026-12-29",
 "now": "2027-02-09",
 "was": "2026-12-29"
+},
+"3151297": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-09-15"
 },
 "3151981": {
 "d": "2026-12-29",
@@ -287,6 +332,11 @@
 "k": "back",
 "was": "2026-12-30"
 },
+"4233890": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-24"
+},
 "4316983": {
 "d": "2027-01-01",
 "k": "later",
@@ -339,6 +389,11 @@
 "d": "2026-12-26",
 "k": "back",
 "was": ""
+},
+"4587854": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-04-08"
 },
 "4587933": {
 "d": "2026-12-29",
@@ -432,10 +487,9 @@
 "was": ""
 },
 "4874719": {
-"d": "2026-12-30",
-"k": "dtd",
-"now": "2027-01-01",
-"was": "Out"
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-01-01"
 },
 "4874721": {
 "d": "2026-12-26",
@@ -554,6 +608,11 @@
 "k": "back",
 "was": "2026-12-28"
 },
+"5188490": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-02-13"
+},
 "5208": {
 "d": "2027-01-01",
 "k": "back",
@@ -636,6 +695,11 @@
 "d": "2026-12-26",
 "k": "back",
 "was": "2026-12-26"
+},
+"5828": {
+"d": "2027-01-01",
+"k": "back",
+"was": "2027-03-11"
 }
 },
 "last": {
@@ -659,10 +723,10 @@
 "note": "suspension",
 "status": "Suspension"
 },
-"2952729": {
-"back": "2027-07-01",
-"note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-"status": "Injured Reserve"
+"2563069": {
+"back": "2027-01-02",
+"note": "Mayfield (undisclosed) is day-to-day, Andrew Gross of Newsday reports Friday.",
+"status": "Day-To-Day"
 },
 "2968818": {
 "back": "2027-01-05",
@@ -689,11 +753,6 @@
 "note": "Horvat (lower body) was placed on injured reserve Monday.",
 "status": "Injured Reserve"
 },
-"3042014": {
-"back": "2027-09-15",
-"note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-"status": "Injured Reserve"
-},
 "3042019": {
 "back": "2027-01-13",
 "note": "ir",
@@ -709,39 +768,14 @@
 "note": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.",
 "status": "Injured Reserve"
 },
-"3042095": {
-"back": "2027-01-30",
-"note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-"status": "Injured Reserve"
-},
-"3042110": {
-"back": "2027-01-30",
-"note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-"status": "Injured Reserve"
-},
 "3042111": {
-"back": "2027-01-07",
-"note": "Paul (lower body) was put on injured reserve Friday.",
-"status": "Injured Reserve"
-},
-"3042122": {
-"back": "2027-01-31",
-"note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-"status": "Injured Reserve"
-},
-"3069448": {
-"back": "2027-01-16",
-"note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+"back": "2027-01-14",
+"note": "Paul (lower body) is considered week-by-week, David Alter of The Hockey News reports Friday.",
 "status": "Injured Reserve"
 },
 "3094261": {
 "back": "2027-01-09",
 "note": "ir",
-"status": "Injured Reserve"
-},
-"3096217": {
-"back": "2027-01-09",
-"note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
 "status": "Injured Reserve"
 },
 "3114755": {
@@ -773,11 +807,6 @@
 "back": "2027-02-09",
 "note": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday.",
 "status": "Out"
-},
-"3151297": {
-"back": "2027-09-15",
-"note": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-"status": "Injured Reserve"
 },
 "3571762": {
 "back": "2027-01-07",
@@ -889,11 +918,6 @@
 "note": "Robertson (lower body) is slated to return within the next four weeks, Stars radio analyst Bruce LeVine reports Thursday.",
 "status": "Injured Reserve"
 },
-"4233890": {
-"back": "2027-01-24",
-"note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-"status": "Injured Reserve"
-},
 "4316983": {
 "back": "2027-01-09",
 "note": "ir",
@@ -932,11 +956,6 @@
 "4565225": {
 "back": "2027-01-02",
 "note": "Byram (upper body) still has no timeline for his return, Ben Pope of the Chicago Sun-Times reports Saturday.",
-"status": "Injured Reserve"
-},
-"4587854": {
-"back": "2027-04-08",
-"note": "ir",
 "status": "Injured Reserve"
 },
 "4588178": {
@@ -978,11 +997,6 @@
 "back": "2027-01-03",
 "note": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
 "status": "Injured Reserve"
-},
-"4874719": {
-"back": "2027-01-01",
-"note": "day-to-day",
-"status": "Day-To-Day"
 },
 "4874721": {
 "back": "2027-01-12",
@@ -1069,11 +1083,6 @@
 "note": "Duchene (abdomen) could return in as little as two more weeks and likely no longer than four weeks, Stars radio analyst Bruce LeVine reports Thursday.",
 "status": "Injured Reserve"
 },
-"5188490": {
-"back": "2027-02-13",
-"note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-"status": "Injured Reserve"
-},
 "5206642": {
 "back": "2027-01-02",
 "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's",
@@ -1132,11 +1141,6 @@
 "5517": {
 "back": "2027-09-15",
 "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday.",
-"status": "Injured Reserve"
-},
-"5828": {
-"back": "2027-03-11",
-"note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Con",
 "status": "Injured Reserve"
 }
 }
