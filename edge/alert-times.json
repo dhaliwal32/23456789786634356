@@ -1926,5 +1926,13 @@
 "goal": null,
 "period": 1,
 "clock": "01:06"
+},
+{
+"sent": "2027-01-01T00:33:20Z",
+"msg": "Assist by Martin Necas (24)",
+"from": "NHL",
+"goal": null,
+"period": 2,
+"clock": "04:07"
 }
 ]
