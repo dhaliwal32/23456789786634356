@@ -351,7 +351,7 @@ def goalie_start(p, day_map, sig):
     return None, "unknown"
 
 
-def snapshot(root, state, data, now, day_fetch, ai=None):
+def snapshot(root, state, data, now, day_fetch, ai=None, mixed=None):
     ai = ai or {}
     dts = data_time(data)
     age = (now - dts).total_seconds() / 60 if dts else None
@@ -393,6 +393,7 @@ def snapshot(root, state, data, now, day_fetch, ai=None):
                 continue  # nothing real to record - never invent a number
             prev_day = (date.fromisoformat(day) - timedelta(days=1)).isoformat()
             sig = signals_for(sig_all, p)
+            mx = ((((mixed or {}).get(day) or {}).get("p") or {}).get(pid) or [None])[0] if p.get("p") != "G" else None  # change 346
             row = {"v": VERSION, "ts": iso(now), "data_ts": iso(dts), "gid": g["gid"], "date": day,
                    "start": g["start"], "lead_min": round(lead), "pid": pid, "name": p.get("n"),
                    "team": p.get("t"), "pos": p.get("p"), "opp": opp, "home": home,
@@ -400,7 +401,7 @@ def snapshot(root, state, data, now, day_fetch, ai=None):
                    "status": p.get("status"), "ir": bool(p.get("ir")),
                    "espn_raw": {k: p.get(k) for k in ("pavg", "avg", "tot", "gp", "own", "chg")},
                    "pred": {"espn": espn, "gm": gm, "blend": blend_of(espn, gm, base.get(pid)), "ai": aiv,
-                            "combo": combo_of(espn, gm if gm is not None else base.get(pid), aiv, p.get("p"), combo_w)},
+                            "combo": mx if mx is not None else combo_of(espn, gm if gm is not None else base.get(pid), aiv, p.get("p"), combo_w)},
                    "gm_base": base.get(pid), "odds": (odds.get(day) or {}).get(p.get("t")), "sig": sig}
             if aiv is not None:
                 n_ai += 1
@@ -748,7 +749,15 @@ def run(root=HERE, now=None, day_fetch=None, stats_fetch=None):
     errs = []
     dfetch = memo(day_fetch or fetch_day)
     try:
-        n = snapshot(root, state, load_espn_data(root), now, dfetch, load_ai(root, now))
+        data, ai = load_espn_data(root), load_ai(root, now)
+        mixed = {}
+        if day_fetch is None:  # change 346: today's market lines mixed with the AI's numbers, before the predictions are saved
+            try:
+                import gm_market
+                mixed = gm_market.run(root, data.get("players"), ai, now)
+            except Exception as ex:
+                errs.append(f"market mix: {type(ex).__name__}: {ex}")
+        n = snapshot(root, state, data, now, dfetch, ai, mixed)
         health["last_snapshot_check"] = iso(now)
         if n:
             health["last_snapshot_written"] = iso(now)
@@ -874,6 +883,12 @@ def selftest():
         check("AI goalie start chance recorded separately", lank["goalie"]["ai_start_p"] == 0.7)
         check("betting odds attached", (hughes.get("odds") or {}).get("win") == 0.55)
         check("timestamp is before puck drop", all(r["ts"] < r["start"] for r in rows))
+        check("no market mix: Combined as before", mac["pred"]["combo"] == combo_of(5.0, 4.5, 6.1, "F", {}))
+        mixdir = os.path.join(tmp, "mixed")  # change 346: its own folder, so the checks below see the same rows as before
+        snapshot(mixdir, {}, load_espn_data(tmp), now, fetch, ai, {D: {"p": {"1": [7.77, 0.5], "3": [1.0]}}})
+        mxr = {r["pid"]: r["pred"] for r in read_rows(P(mixdir, "predictions", D + ".jsonl"))}
+        check("market mix: Combined is the mix for skaters only", mxr["1"]["combo"] == 7.77 and mxr["1"]["ai"] == 6.1
+              and mxr["3"]["combo"] == lank["pred"]["combo"] and mxr["2"]["combo"] == hughes["pred"]["combo"])
         check("no duplicate rows when nothing changed",
               snapshot(tmp, state, load_espn_data(tmp), now + timedelta(minutes=10), fetch, ai) == 0)
         data["model"]["proj"]["1"][D] = 5.2

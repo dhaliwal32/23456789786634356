@@ -3164,6 +3164,25 @@
   .gx-tm345 .gx-sc99 .gx-ro a { font-size: var(--fs-15, 15px); font-weight: 500; line-height: 20px; }
   .gx-tm345 .gx-sc99 .gx-ro .text-slate-500.truncate { line-height: 17px; }
   @media (prefers-reduced-motion: reduce) { .gx-hm345 .stg { transition: none; } .gx-hm345 .bp257 * { animation: none !important; } }
+  /* change 346: expected today on the player screen (install.py) */
+  .gx-pd-pn.gx-ex346 { padding: 14px; }
+  .gx-ex346 .hd { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .gx-ex346 .hd b { display: block; font-size: var(--fs-16); line-height: 22px; font-weight: 600; }
+  .gx-ex346 .hd small { display: block; font-size: var(--fs-12); line-height: 18px; color: var(--mute); white-space: nowrap; }
+  .gx-ex346 .hd .rt { flex: none; text-align: right; }
+  .gx-ex346 .hd .n { font-size: 28px; line-height: 30px; font-weight: 600; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+  .gx-ex346 .rw { display: grid; grid-template-columns: 126px minmax(0, 1fr) 50px 42px; column-gap: 8px; align-items: center; height: 32px; border-top: 1px solid var(--line); font-size: var(--fs-13); font-variant-numeric: tabular-nums; }
+  .gx-ex346 .rw span { color: var(--ink2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gx-ex346 .rw i { position: relative; height: 4px; border-radius: var(--r-pill); background: var(--card3); overflow: hidden; }
+  .gx-ex346 .rw i u { position: absolute; left: 0; top: 0; bottom: 0; border-radius: var(--r-pill); background: var(--ink2); transition: width .5s cubic-bezier(.2,.8,.2,1); }
+  .gx-ex346 .rw em { font-style: normal; text-align: right; color: var(--mute); }
+  .gx-ex346 .rw strong { text-align: right; font-weight: 600; }
+  .gx-ex346 .rw.tp { height: 26px; margin-top: 6px; border-top: 0; font-size: var(--fs-11); }
+  .gx-ex346 .rw.tp i { background: none; }
+  .gx-ex346 .rw.tp strong { font-weight: 400; color: var(--mute); }
+  .gx-ex346 .ft { border-top: 1px solid var(--line); padding-top: 10px; font-size: var(--fs-12); line-height: 17px; color: var(--mute); }
+  @media (min-width: 641px) { .gx-ex346 .rw { grid-template-columns: 150px minmax(0, 1fr) 60px 52px; } }
+  @media (prefers-reduced-motion: reduce) { .gx-ex346 .rw i u { transition: none; } }
 </style>
 <script>(function(){var k="fantasy-islands-gm-theme";function pref(){try{return localStorage.getItem(k)||"auto"}catch(e){return"auto"}}function ap(){var v=pref(),d=v==="auto"?(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):v;document.documentElement.setAttribute("data-theme",d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",d==="light"?"#f5f5f4":"#0c0d0f");}window.__themePref=pref;window.__setTheme=function(v){try{localStorage.setItem(k,v)}catch(e){}ap();window.dispatchEvent(new Event("gm-theme"));};ap();try{window.matchMedia("(prefers-color-scheme: light)").addEventListener("change",function(){ap();window.dispatchEvent(new Event("gm-theme"));});}catch(e){}})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -3173,7 +3192,7 @@
 <meta name="theme-color" content="#0c0d0f">
 <!-- round 50 home-screen app -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="gx-build" content="thfv2i.8tj7xi" data-file="build/app.js">
+<meta name="gx-build" content="smnydc.1hp6m0z" data-file="build/app.js">
 </head>
 <body>
 <div id="gx-shell334" aria-hidden="true"><div class="tb"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pn"><div class="sc"><i></i><i></i><i></i></div></div><div class="pn"><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div><div class="rw"><i></i><i></i><i></i></div></div></div>
@@ -3687,7 +3706,13 @@ function App() {
   window.__MODEL = (E && E.model) || null;
   window.__SIG = (E && E.signals) || null; livePP1(E); window.__PLAYERS = s.players;
   useEffect(() => { fetch("ai/combo.json?t=" + Date.now()).then((r) => (r.ok ? r.json() : null)).then((C) => { if (C && C.groups) { window.__COMBO = C; setS((st) => ({ ...st, players: [...st.players] })); } }).catch(() => {}); }, []); /* gx124 */
-  useEffect(() => { fetch("ai/models/ai_proj.json?t=" + Date.now()).then((r) => (r.ok ? r.json() : null)).then((A) => { if (!A || !A.proj || !((Date.now() - Date.parse(A.asof)) / 36e5 < 36)) return; const avg = {}; Object.entries(A.proj).forEach(([id, m]) => { const v = Object.values(m).filter((x) => x != null); if (v.length) avg[id] = v.reduce((a, b) => a + b, 0) / v.length; }); window.__AI = A; window.__AIAVG = avg; setS((st) => ({ ...st, players: [...st.players] })); }).catch(() => {}); }, []);
+  useEffect(() => { fetch("ai/models/ai_proj.json?t=" + Date.now()).then((r) => (r.ok ? r.json() : null)).then(gxWait346).then((A) => { if (!A || !A.proj || !((Date.now() - Date.parse(A.asof)) / 36e5 < 36)) return; const avg = {}; Object.entries(A.proj).forEach(([id, m]) => { const v = Object.values(m).filter((x) => x != null); if (v.length) avg[id] = v.reduce((a, b) => a + b, 0) / v.length; }); window.__AI = A; window.__AIAVG = avg; GX346.done = GX346.sig; setS((st) => ({ ...st, players: [...st.players] })); }).catch(() => {}); }, []);
+  useEffect(() => { /* gx346: the mix comes with every sync; the page is only worked out again when a number changed */
+    let dead = false; const first = !GX346.on; GX346.on = true;
+    const up = () => { if (dead || GX346.done === GX346.sig) return; GX346.done = GX346.sig; setS((st) => ({ ...st, players: [...st.players] })); };
+    (first ? GX346.p : gxLoad346()).then(() => { if (first && !window.__AI) setTimeout(up, 1800); else up(); });
+    return () => { dead = true; };
+  }, [E && E.generated]);
   // change 072 (gx072-app): keep the address bar in step with the page, and follow Back and Forward
   window.__ROUTE = { tab, sub: subs[tab], team: tab === "teams" ? teamView : null };
   const gxWant = React.useRef(null);
@@ -8180,6 +8205,7 @@ function GxPlayerDetail({ p: p0, s, wk, onClose }) {
 
           {tab === "ov" ? (<>
             <GxTg201 t={p.t} />
+            <GxX346 p={p} K={K} />
             <div className="gx-pd-pn">
               <div className="gx-pd-h">Stats<span className="r">fantasy points (FPTS) by your league's scoring</span></div>
               {log === null ? <div className="text-sm text-slate-500">Loading games...</div> : (
@@ -9263,7 +9289,8 @@ function gxDecP123(p, dt, x) {
 }
 // ---------- change 124: the Combined projection (install.py) ----------
 // weights come from ai/combo.json (re-learned every night by gm_combo.py); missing numbers fall back AI -> GM -> ESPN
-function gxCombo124(p, K, dt) {
+function gxCombo124(p, K, dt, own346) {
+  const mx346 = own346 ? null : gxMix346(p, dt); if (mx346) return mx346[0]; /* gx346 */
   const e = effAvg0(p, K), id = typeof p.id === "string" && p.id[0] === "e" ? p.id.slice(1) : null;
   let g = null, a = null;
   if (id) {
@@ -14261,6 +14288,52 @@ function GxRng345() {
         {GX_RNG100.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
       </select>
     </label>
+  );
+}
+// ---------- change 346: today's expected points, market lines mixed with the app's own numbers (install.py) ----------
+// expected-today.json comes from gm_market.py on every sync: {days: {date: {games: {id: [start, read, players]},
+// p: {id: [points, G, A, SOG, PPP, BLK, PM, HIT, SHP, which of the first five have a line (bits), game]}}}}
+const GX346 = { sig: "", done: "", on: false, p: null };
+function gxMix346(p, dt) {
+  const D = dt ? ((window.__MIX346 || {}).days || {})[dt] : null;
+  if (!D || !p || p.p === "G" || typeof p.id !== "string" || p.id[0] !== "e") return null;
+  const r = (D.p || {})[p.id.slice(1)];
+  return r && r[0] > 0 ? r : null;
+}
+function gxLoad346() {
+  return fetch("expected-today.json?t=" + Date.now()).then((r) => (r.ok ? r.json() : null)).then((j) => {
+    if (!j || !j.days) return;
+    window.__MIX346 = j; GX346.sig = JSON.stringify(Object.entries(j.days).map((d) => [d[0], d[1].p]));
+  }).catch(() => {});
+}
+GX346.p = gxLoad346();
+// the app's own numbers wait a moment for the mix, so the page only works everything out once
+const gxWait346 = (x) => Promise.race([GX346.p, new Promise((r) => setTimeout(r, 1500))]).then(() => x);
+function GxX346({ p, K }) {
+  const dt = todayISO(), g = gameOf(p.t, dt), r = (window.__PMODE || "combo") === "combo" && avail(p, dt) > 0 ? gxMix346(p, dt) : null;
+  if (!r) return null;
+  const all = [["G", "Goals"], ["A", "Assists"], ["SOG", "Shots"], ["PPP", "Power play points"], ["BLK", "Blocks"], ["PM", "Plus/minus"], ["HIT", "Hits"], ["SHP", "Shorthanded points"]]
+    .map(([k, l], i) => ({ k, l, n: +r[i + 1] || 0, v: (+r[i + 1] || 0) * SC0[k], on: i < 5 && !!(r[9] & (1 << i)) }));
+  const rows = all.filter((x) => x.k !== "SHP" || x.v >= 0.05), top = Math.max(0.1, ...rows.map((x) => x.v));
+  // tenths of a point: shots and blocks (1 point each) read the same in both columns, the others round so that all rows add up to the number on top
+  rows.forEach((x) => { const one = SC0[x.k] === 1; x.t = one ? Math.round(+f1(x.n) * 10) : Math.floor(x.v * 10 + 1e-6); x.r = one ? null : x.v * 10 - x.t; });
+  let left = Math.round(+f1(r[0]) * 10) - rows.reduce((a, x) => a + x.t, 0);
+  const turn = rows.filter((x) => x.r != null).sort((a, b) => b.r - a.r);
+  while (left > 0) turn.forEach((x) => { if (left > 0) { x.t++; left--; } });
+  while (left < 0) [...turn].reverse().forEach((x) => { if (left < 0) { x.t--; left++; } });
+  const neg = (t) => t.replace("-", "\u2212"), plus = (t) => (t[0] !== "\u2212" && +t > 0 ? "+" + t : t);
+  const w = all.filter((x) => x.on).map((x) => x.l.toLowerCase()), on = gState(p.t, dt).s !== "P";
+  const st = ((((window.__MIX346.days[dt] || {}).games || {})[r[10]]) || [])[0];
+  return (
+    <div className="gx-pd-pn gx-ex346">
+      <div className="hd">
+        <div><b>Expected today</b><small>{[g ? (g.h ? "vs " : "@ ") + g.o : "", !on && st ? gameTime({ st }).replace(":00", "") : ""].filter(Boolean).join(", ")}</small></div>
+        <div className="rt"><div className="n">{f1(r[0])}</div><small>app alone {f1(gxCombo124(p, K, dt, true))}</small></div>
+      </div>
+      <div className="rw tp"><span></span><i></i><em>Expected</em><strong>Points</strong></div>
+      {rows.map((x) => <div key={x.k} className="rw"><span>{x.l}</span><i><u style={{ width: Math.max(0, Math.min(100, 100 * x.v / top)).toFixed(0) + "%" }}></u></i><em>{x.k === "PM" ? plus(neg(f1(x.n))) : f1(x.n)}</em><strong>{neg((x.t / 10).toFixed(1))}</strong></div>)}
+      <div className="ft">Market lines used for {w.length > 1 ? w.slice(0, -1).join(", ") + " and " + w[w.length - 1] : w[0]}. {on ? "Set before the puck dropped." : "Updates until the puck drops."}</div>
+    </div>
   );
 }
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);

@@ -1,8 +1,11 @@
 {
  "files": {
-  "fantasy-gm.html": true
+  "fantasy-gm.html": true,
+  "ai_engine.py": true,
+  "gm_market.py": false,
+  "expected-today.json": false
  },
  "changes": [
-  "345-home-page-tidy.py"
+  "346-market-mix.py"
  ]
 }
