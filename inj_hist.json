@@ -445,10 +445,9 @@
 "was": "2027-01-04"
 },
 "4588205": {
-"d": "2026-12-26",
-"k": "later",
-"now": "2027-01-02",
-"was": "2026-12-26"
+"d": "2027-01-02",
+"k": "back",
+"was": "2027-01-02"
 },
 "4588331": {
 "d": "2026-12-28",
@@ -1024,11 +1023,6 @@
 "4588178": {
 "back": "2027-01-09",
 "note": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday.",
-"status": "Injured Reserve"
-},
-"4588205": {
-"back": "2027-01-02",
-"note": "ir",
 "status": "Injured Reserve"
 },
 "4588331": {
