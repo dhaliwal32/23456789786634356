@@ -261,10 +261,10 @@
 "now": "2027-01-04"
 },
 "4065019": {
-"d": "2027-01-01",
+"d": "2027-01-02",
 "k": "later",
 "nd": "2027-01-01",
-"now": "2027-01-05",
+"now": "2027-01-30",
 "was": "2027-01-02"
 },
 "4196914": {
@@ -915,7 +915,7 @@
 "status": "Out"
 },
 "4065019": {
-"back": "2027-01-05",
+"back": "2027-01-30",
 "note": "Hagel (lower body) will miss Saturday's tilt against Buffalo, per Erik Erlendsson of LightningInsider.com.",
 "status": "Out"
 },
