@@ -90,6 +90,11 @@
 "k": "back",
 "was": ""
 },
+"3036851": {
+"d": "2027-01-02",
+"k": "new",
+"now": "2027-01-04"
+},
 "3042014": {
 "d": "2027-01-02",
 "k": "back",
@@ -181,6 +186,11 @@
 "nd": "2027-01-01",
 "now": "2027-01-03",
 "was": "Out"
+},
+"3151096": {
+"d": "2027-01-02",
+"k": "back",
+"was": "2027-01-02"
 },
 "3151137": {
 "d": "2026-12-29",
@@ -786,6 +796,11 @@
 "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
 "status": "Injured Reserve"
 },
+"3036851": {
+"back": "2027-01-04",
+"note": "out",
+"status": "Out"
+},
 "3041994": {
 "back": "2027-04-01",
 "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
@@ -851,11 +866,6 @@
 "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet.",
 "status": "Injured Reserve"
 },
-"3151096": {
-"back": "2027-01-02",
-"note": "day-to-day",
-"status": "Day-To-Day"
-},
 "3151137": {
 "back": "2027-02-09",
 "note": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday.",
@@ -888,8 +898,8 @@
 },
 "3904186": {
 "back": "2027-01-04",
-"note": "day-to-day",
-"status": "Day-To-Day"
+"note": "out",
+"status": "Out"
 },
 "3904188": {
 "back": "2027-02-20",
