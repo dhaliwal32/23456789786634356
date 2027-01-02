@@ -491,6 +491,18 @@
    "via": "urgent",
    "sent_at": "2027-01-02T00:48:41Z",
    "seen": "2027-01-02T00:48:41Z"
+  },
+  {
+   "k": "2027-01-02|1d63fe7ddbf4",
+   "at": "2027-01-02T15:27:59Z",
+   "title": "Fantasy GM",
+   "text": "Gritsyuk joined NJ PP1",
+   "section": "mine",
+   "urgent": true,
+   "sent": true,
+   "via": "urgent",
+   "sent_at": "2027-01-02T15:27:59Z",
+   "seen": "2027-01-02T15:27:59Z"
   }
  ],
  "sent": {
