@@ -2,7 +2,7 @@
 
 Read this first in any new session about Fantasy Islands GM. It covers everything through change 251 (Nov 9, 2026); changes 252 to 274 are described by the first line of each file in `changes/done/` and by `docs/notes/`. It adds to the Oct 11 handoff PDF, which still holds the background: league settings, data files and alert keys.
 
-**Next change number: 346.** Whoever installs a change bumps this number and adds one line to the change log at the bottom. (Changes 337 to 345 are live and are described in `docs/notes/`; their rows are not in the change log yet.)
+**Next change number: 347.** Whoever installs a change bumps this number and adds one line to the change log at the bottom. (Changes 337 to 346 are live and are described in `docs/notes/`; their rows are not in the change log yet.)
 
 ## 1. Who Kuvar is and how to talk to him
 
@@ -154,6 +154,7 @@ edit(APP, change)
 - **Applied moves:** Pickups' Apply here only changes `ft` in app state; the next sync resets it.
 - **The app can't write to the repo**, except the settings sync (073).
 - **Line data:** `gm_lines.py` reads Daily Faceoff; lines re-read every 2 hours (hourly 2 to 7 PM Pacific).
+- **Market lines (346):** `gm_market.py` runs inside `ai_engine.py` and writes `expected-today.json`, today's expected points for forwards and defencemen. See `docs/notes/change-346-market-mix.md`.
 - **NHL pages can't be embedded (184)** (`frame-ancestors`). The cloud can't reach www.nhl.com.
 - **Opening a game from anywhere (201):** use `gxOpen201(gameId)`.
 - **Tabs (213):** `go` switches inside `React.startTransition`; code after a switch should not assume it is instant. Don't put `overflow-x: hidden` back on html or body (breaks the sticky phone tab bar).
