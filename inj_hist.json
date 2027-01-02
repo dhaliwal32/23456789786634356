@@ -242,6 +242,12 @@
 "k": "back",
 "was": "2026-12-30"
 },
+"4063268": {
+"d": "2027-01-02",
+"k": "later",
+"now": "2027-01-08",
+"was": "2027-01-02"
+},
 "4063401": {
 "d": "2026-12-31",
 "k": "back",
@@ -323,13 +329,6 @@
 "d": "2026-12-31",
 "k": "back",
 "was": "2027-01-03"
-},
-"4378656": {
-"d": "2026-12-28",
-"k": "sooner",
-"nd": "2026-12-28",
-"now": "2027-01-02",
-"was": "2027-01-04"
 },
 "4392471": {
 "d": "2027-01-01",
@@ -655,6 +654,12 @@
 "k": "back",
 "was": "2027-01-06"
 },
+"5509": {
+"d": "2027-01-02",
+"k": "later",
+"now": "2027-01-30",
+"was": "2027-01-02"
+},
 "5592": {
 "d": "2026-12-26",
 "k": "back",
@@ -893,7 +898,7 @@
 "status": "Injured Reserve"
 },
 "4063268": {
-"back": "2027-01-02",
+"back": "2027-01-08",
 "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
 "status": "Injured Reserve"
 },
@@ -958,7 +963,7 @@
 "status": "Day-To-Day"
 },
 "4378656": {
-"back": "2027-01-02",
+"back": "2027-01-04",
 "note": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' offici",
 "status": "Injured Reserve"
 },
@@ -1178,7 +1183,7 @@
 "status": "Injured Reserve"
 },
 "5509": {
-"back": "2027-01-02",
+"back": "2027-01-30",
 "note": "ir",
 "status": "Injured Reserve"
 },
